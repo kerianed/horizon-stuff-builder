@@ -1,4 +1,4 @@
-/* Pure engine: explicit units, no invented game conversions. */
+/* Pure engine: verified raw bonuses + explicitly labelled classic stat model. */
 (function(root){
 const RACES={Human:0,Zumi:1,Anura:2,Ursun:3,Halfkin:4};
 const coreSlots=['weapon','offhand','head','body','waist','hands','legs','cloak','necklace','ring1','ring2','trophy1','trophy2','amulet'];
@@ -39,6 +39,20 @@ function direct(item,reported){
  if(reported&&Object.keys(item.reported_stats||{}).length)return item.reported_stats;
  return null;
 }
+const LEGACY = {"Hunter":{"rows":[[105,105,107,115,100,100,121],[98,115,105,115,100,100,123],[110,99,107,119,100,100,117],[111,101,110,115,100,100,118],[97,121,105,116,100,100,122]],"source":"https://edeneternal.fandom.com/wiki/Hunter"},"Bard":{"rows":[[111,93,100,114,112,117,100],[104,103,100,117,112,114,100],[111,93,95,112,117,126,100],[118,89,100,117,109,117,100],[101,109,100,114,112,117,100]],"source":"https://edeneternal.fandom.com/wiki/Bard"},"Thief":{"rows":[[109,97,112,124,100,100,107],[105,100,110,126,100,100,107],[111,98,109,124,100,100,110],[116,93,115,121,100,100,107],[100,113,110,125,100,100,108]],"source":"https://edeneternal.fandom.com/wiki/Thief"},"Magician":{"rows":[[97,121,100,106,125,100,112],[91,131,100,109,122,100,112],[101,114,100,106,128,100,109],[103,117,100,106,122,100,115],[90,137,100,106,125,100,112]],"source":"https://edeneternal.fandom.com/wiki/Magician"},"Knight":{"rows":[[119,77,118,118,100,100,107],[112,87,115,121,100,100,107],[123,72,113,120,100,100,110],[127,73,121,116,100,100,106],[108,93,112,120,100,100,111]],"source":"https://edeneternal.fandom.com/wiki/Knight"},"Blade Dancer":{"rows":[[115,85,115,121,100,100,107],[108,95,113,123,100,100,107],[120,79,112,121,100,100,110],[123,81,118,119,100,100,106],[105,101,113,122,100,100,108]],"source":"https://edeneternal.fandom.com/wiki/Blade_Dancer"},"Martial Artist":{"rows":[[117,81,123,115,100,100,105],[110,91,121,117,100,100,105],[121,76,120,115,100,100,108],[125,77,126,112,100,100,105],[106,97,121,116,100,100,106]],"source":"https://edeneternal.fandom.com/wiki/Martial_Artist"},"Shaman":{"rows":[[101,113,100,100,116,122,105],[95,123,100,100,116,119,108],[110,102,95,95,116,129,107],[107,109,100,100,113,124,106],[93,129,100,100,116,122,105]],"source":"https://edeneternal.fandom.com/wiki/Shaman"},"Engineer":{"rows":[[107,101,107,112,100,100,124],[100,111,105,112,100,100,126],[112,95,107,116,100,100,120],[114,97,110,112,100,100,121],[98,117,105,113,100,100,125]],"source":"https://edeneternal.fandom.com/wiki/Engineer"},"Templar":{"rows":[[121,73,122,113,100,108,100],[114,83,119,116,100,108,100],[125,68,117,114,100,112,100],[129,69,125,112,100,106,100],[109,89,116,117,100,110,100]],"source":"https://edeneternal.fandom.com/wiki/Templar"},"Illusionist":{"rows":[[95,125,100,108,120,100,115],[89,135,100,110,117,100,115],[99,118,100,108,123,100,112],[100,121,100,110,117,100,116],[89,141,100,108,120,100,115]],"source":"https://edeneternal.fandom.com/wiki/Illusionist"},"Ranger":{"rows":[[113,89,112,112,100,100,119],[106,99,110,112,100,100,121],[118,83,112,116,100,100,115],[120,85,115,112,100,100,116],[103,105,110,112,100,100,121]],"source":"https://edeneternal.fandom.com/wiki/Ranger"},"Luminary":{"rows":[[101,113,100,110,118,100,115],[97,123,100,113,115,100,115],[105,106,100,110,121,100,112],[107,109,100,112,115,100,116],[93,129,100,110,118,100,115]],"source":"https://edeneternal.fandom.com/wiki/Luminary"},"Dragon Knight":{"rows":[[120,90,100,118,100,117,108],[111,99,100,117,100,118,108],[115,95,100,116,100,115,112],[118,92,100,116,100,112,115],[110,100,100,120,100,113,100]],"source":"https://edeneternal.fandom.com/wiki/Dragon_Knight"},"Samurai":{"rows":[[119,76,117,120,100,100,106],[112,86,112,125,100,100,106],[124,70,114,119,100,100,110],[128,72,120,117,100,100,106],[108,92,115,121,100,100,107]],"source":"https://edeneternal.fandom.com/wiki/Samurai"},"Adjudicator":{"rows":[[103,109,95,95,113,135,105],[96,119,95,95,113,132,108],[108,103,95,95,113,137,103],[109,105,95,95,110,133,110],[95,125,95,95,113,135,105]],"source":"https://edeneternal.fandom.com/wiki/Adjudicator"},"Warlock":{"rows":[[99,117,100,112,122,100,109],[93,127,100,115,119,100,109],[103,110,100,112,125,100,106],[105,113,100,113,119,100,111],[92,133,100,112,122,100,109]],"source":"https://edeneternal.fandom.com/wiki/Warlock"},"Inquisitor":{"rows":[[115,85,114,120,92,92,127],[115,85,114,120,92,92,127],[115,85,114,120,92,92,127],[115,85,114,120,92,92,127],[115,85,114,120,92,92,127]],"source":"https://edeneternal.fandom.com/wiki/Inquisitor"},"Sage":{"rows":[[113,89,100,114,110,119,100],[106,99,100,116,110,117,100],[118,86,100,114,109,120,100],[120,85,100,113,108,122,100],[103,105,100,114,110,119,100]],"source":"https://edeneternal.fandom.com/wiki/Sage"},"Warrior":{"rows":[[123,69,125,114,100,100,104],[116,79,122,117,100,100,104],[127,64,120,116,100,100,107],[131,65,128,112,100,100,103],[111,85,119,116,100,100,108]],"source":"https://edeneternalbr.blogspot.com/2012/03/defense-warrior-todos-os-guerreiros-sao.html"},"Cleric":{"rows":[[103,109,100,100,113,125,105],[96,119,100,100,113,122,108],[108,103,100,100,113,127,103],[109,105,100,100,110,123,110],[95,125,100,100,113,125,105]],"source":"https://edeneternalbr.blogspot.com/2012/03/defense-warrior-todos-os-guerreiros-sao.html"}};
+const PRIME=['STR','AGI','INT','WIS','LCK'];
+const BASE_KEYS=['HP','MP',...PRIME,'P-ATK','M-ATK','DEF','ACC','EVA','Block','Parry','ATK SPD','Cast SPD','CRIT Rate','M-CRIT Rate','CRIT DMG %','M-CRIT DMG %','G-Healing','P-Healing'];
+const CONVERSIONS={STR:{'P-ATK':5,Block:1},AGI:{EVA:1,Parry:.8,'ATK SPD':.5,'Cast SPD':1},INT:{'M-ATK':5},LCK:{'CRIT Rate':.8,'M-CRIT Rate':1,ACC:1}};
+function profileKey(b){return [b.classId,b.race,b.level].join('|')}
+function baseModel(b,cls){
+ const p=b.baseProfile||{}, mode=p.mode||'classic', row=LEGACY[cls?.name]?.rows[RACES[b.race]], raw={}, source=LEGACY[cls?.name]?.source, level=Math.max(1,Number(b.level)||1);
+ let growth=finite(p.growth)&&Number(p.growth)>=1&&Number(p.growth)<=2?Number(p.growth):1;
+ if(mode==='classic'&&row){for(let i=0;i<5;i++)raw[PRIME[i]]=Math.round((10+(level-1)*growth)*row[i+2]/100)}
+ if(mode==='manual')for(let k of BASE_KEYS)if(finite(p.values?.[k])&&Number(p.values[k])>=0)raw[k]=Number(p.values[k]);
+ const derived={};if(p.conversions!==false)for(const [k,factors] of Object.entries(CONVERSIONS))if(k in raw)for(const [target,factor] of Object.entries(factors))if(!(target in raw))derived[target]=(derived[target]||0)+raw[k]*factor;
+ const status=mode==='off'?'Désactivée':mode==='manual'?(Object.keys(raw).length?'Valeurs saisies':'À renseigner'):row?'Estimation classique':'Coefficients inconnus';
+ return {raw,derived,status,mode,row,source,growth,conversions:p.conversions!==false};
+}
 function compute(b,d,reported){
  const I=d.items,C=d.classes,sets=d.sets;let t={},sources=[],issues=[],unknown=0,verified=0,estimated=0;
  function add(k,v,source){if(!finite(v))return;t[k]=(t[k]||0)+Number(v);sources.push({stat:k,value:Number(v),source});}
@@ -68,14 +82,24 @@ function compute(b,d,reported){
   for(const s of sets||[]){let ids=new Set((s.members||[]).map(m=>m.id));let n=new Set(eq.filter(id=>ids.has(id))).size;if(n>=2)object(basicStats(s.bonus2),'Set rapporté : '+s.name+' (2)');if(n>=5)object(basicStats(s.bonus5),'Set rapporté : '+s.name+' (5)')}
  }
  for(const m of b.manual||[])if(m.stat)add(m.stat,m.value,'Saisie globale');
+ // Base and equipment are computed separately. Base secondary values manually entered
+ // already include natural attributes: do not convert them again.
+ const bonus={...t},base=baseModel(b,c);
+ for(const [k,value] of Object.entries(base.raw))add(k,value,base.mode==='manual'?'Base saisie':'Base classique estimée');
+ for(const [k,value] of Object.entries(base.derived))add(k,value,'Conversion classique de la base');
+ if(base.conversions)for(const [k,factors] of Object.entries(CONVERSIONS))if(finite(bonus[k]))for(const [target,factor] of Object.entries(factors))add(target,bonus[k]*factor,'Conversion classique des bonus '+k);
+ if(base.mode==='classic'&&base.row)issues.push('Base classique indicative : croissance supposée '+base.growth+'/niveau ; coefficients Horizon et arrondis non confirmés. HP/MP naturels inconnus.');
+ if(base.mode==='classic'&&!base.row)issues.push('Coefficients de base non documentés pour cette classe ; saisir les valeurs Horizon.');
+ if(base.mode==='manual'&&PRIME.some(k=>!(k in base.raw)))issues.push('Profil naturel partiel : attributs manquants.');
+ if(base.conversions)issues.push('Conversions attributs → scores historiques, à vérifier sur Horizon ; pas de conversion en taux %.');
  // Only explicit percent units; raw CRIT DMG points are intentionally untouched.
  const capStat={};for(const k of ['CRIT DMG %','M-CRIT DMG %'])if(t[k]!=null)capStat[k]={raw:t[k],capped:Math.min(300,t[k])};
- return {t,unknown,verified,reported:estimated,issues,sources,capStat};
+ return {t,unknown,verified,reported:estimated,issues,sources,capStat,base,bonus};
 }
 function ranked(items,b,cls,slot,weights,reported){
  return items.filter(x=>x.level!==null&&compatibility(x,b,cls,slot).ok&&direct(x,reported)!==null&&Object.keys(direct(x,reported)).length)
  .map(x=>({item:x,score:Object.entries(weights).reduce((sum,[k,w])=>sum+Number(w||0)*Number(direct(x,reported)[k]||0),0)}))
  .sort((a,b)=>b.score-a.score||a.item.name.localeCompare(b.item.name));
 }
-const api={compute,ranked,compatibility,basicStats,race,direct,RACES,coreSlots};if(typeof module!=='undefined')module.exports=api;else root.Engine=api;
+const api={compute,ranked,compatibility,basicStats,race,direct,RACES,coreSlots,baseModel,profileKey,BASE_KEYS,PRIME,LEGACY,CONVERSIONS};if(typeof module!=='undefined')module.exports=api;else root.Engine=api;
 })(typeof globalThis!=='undefined'?globalThis:this);
