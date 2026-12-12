@@ -30,3 +30,13 @@ Ce document est un registre évolutif des données et mécaniques utiles au stuf
 ## À documenter
 - Familiers Chibi du lancement : https://eehorizon.com/database/items?search=chibi — liste exacte, compétences, bonus du maître, bonus propres au familier, durée/cooldown, conditions, distinction combat/prière ; comparaison PvE à compléter à réception des fiches.
 - Passifs, valeurs des compétences, progression naturelle par niveau, taux de critique et résistance, fortification, restrictions des gemmes et des enchantements.
+
+
+## Familiers Chibi du lancement — 12/12/2026
+Source : API Horizon en français. Coffret [50203](https://eehorizon.com/database/items/50203). Consultation complète : 53/53 familiers dans le coffret, 42 profils uniques (variantes cosmétiques avec effet textuel identique), 212 entrées de compétences dont passifs, 159 prières. L'ensemble des réponses JSON est conservé dans [data/chibi-pets-fr.json](data/chibi-pets-fr.json). 
+- Le coffret permet deux relances sans risque, puis une troisième à 30 % de risque de perdre coffre et récompense en attente. Aucun taux individuel par familier indiqué ; ne pas supposer équiprobabilité.
+- Comparer séparément les effets invoqués (permanents tant que le familier est actif), les compétences temporaires (uptime inconnu) et les options de prière. Ne pas additionner invoqué et prière ni les trois prières sans vérifier leur règle de coexistence. Dégâts de base et CD des compétences non indiqués dans l'API du familier ; pas de DPS exact.
+- Recommandation Ursun Agent PvE : Riven (63078) meilleur compromis proposé : ATK +4 % invoqué, buff ATK +4 % et réduction des dégâts reçus de 8 % pendant 8 s, DEF ennemi -12 % sur 12 m durant 8 s ; prière ATK +8 %, STR/AGI +7 %, résistances physiques +6 %. DEF -12 % ne signifie pas gain de dégâts de 12 %.
+- Yone (63109) très bon profil DPS et prière offensive ; Zed (63119/63120/63121) critique, buff CRIT, vulnérabilité ennemie ; Miss Fortune (63068) rush mobilité et ATK ; Aatrox (63001/63003) zone DEF -12 % et sustain ; Briar (63021/63023) sustain et buff ATK/ATK SPD.
+- Variantes de skins à compétences/prière textuellement identiques : Aatrox, Annie, Ashe, Blitzcrank, Briar, Irelia, Jhin, Jinx, Malphite (2 chacune), Zed (3). L'identité des valeurs de dégâts/cooldowns non exposées doit encore être confirmée.
+- Prières offensives à surveiller : Yone, Zed, Katarina, Briar, Irelia, Vi, Aatrox. Le taux de critique et le DMG CRIT sont distincts ; à 300 % de dégâts critiques le surplus ne profite pas au build.
