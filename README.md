@@ -35,3 +35,10 @@ Le projet demeure en développement : la database complète, les règles de fort
 - Une main secondaire ne peut accepter que les armes à une main ou les boucliers. Les boucliers sont exclus de la main principale. Les armes ne peuvent pas occuper une autre pièce d'équipement.
 - L'équipement secondaire précédent est conservé (inactif, sans aucun bonus) et rétabli si le joueur revient à une arme à une main.
 - Sources classiques : https://edeneternal.fandom.com/wiki/Category:Weapons ; https://edeneternal.fandom.com/wiki/Category:Shields ; https://eden-eternal.fandom.com/fr/wiki/Armes. Le coefficient d'attaque de 30 % de la main secondaire mentionné dans la documentation classique n'est pas appliqué tant que son équivalence Horizon n'a pas été confirmée.
+
+## V0.9 — Familiers Chibi
+- Les 53 fiches du coffret Horizon 50203, enregistrées dans `data/chibi-pets-fr.json`, sont automatiquement fusionnées au catalogue par ID (y compris les variantes).
+- L'emplacement Familier est visible parmi les équipements. Son éditeur affiche les compétences, le passif et les trois prières.
+- Modes exclusifs : invoqué, prière (une prière sélectionnée par défaut), inactif. Simuler les trois prières ensemble est une option explicitement hypothétique.
+- Les 212 entrées de passifs/prière sont interprétées en pourcentages distincts des points. Aucun multiplicateur de score ni cumul de prières n'est supposé. Les buffs temporaires, dégâts, temps de recharge et durabilité ne sont pas simulés automatiquement.
+- Les pourcentages de dégâts critiques suivent le même plafond 300 %. Les données de chaque build, mode et prière sont sauvegardées localement.
