@@ -41,6 +41,7 @@ function slotMatches(item,slot){
  return item.slot===slot;
 }
 function handConflict(item,b,items,slot){
+ if(item?.pet&&slot!=='pet')return 'Ce familier doit occuper l’emplacement Familier.';
  if(!['weapon','offhand'].includes(slot))return handKind(item)?'Les armes et boucliers doivent être équipés dans une main.':null;
  if(!slotMatches(item,slot))return slot==='offhand'?'Main secondaire : seules les armes à une main et les boucliers sont autorisés.':'Arme principale : un bouclier ne peut pas être équipé ici.';
  if(slot==='offhand'){let lock=offhandLock(b,items);if(lock)return lock.reason+'. Main secondaire indisponible.'}
@@ -156,6 +157,43 @@ function baseModel(b,cls){
  const status=mode==='off'?'Désactivée':mode==='manual'?(Object.keys(raw).length?'Valeurs saisies':'À renseigner'):row?(table.kind==='hypothetical'?'Profil hypothétique':'Estimation classique'):'Coefficients inconnus';
  return {raw,derived,status,mode,row,source,kind:table?.kind||'historical',model:table?.kind==='hypothetical'?table:null,growth,conversions:p.conversions!==false};
 }
+// Chibi passive/prayer percentages are explicit Horizon API values.
+// Keep percent bonuses separate from scores: the exact stacking rules are not known.
+const PET_PERCENT_KEYS={
+ 'ATK':['P-ATK %'],'M-ATK':['M-ATK %'],'DEF':['DEF %'],
+ 'DMG CRIT':['CRIT DMG %'],'DMG M-CRIT':['M-CRIT DMG %'],
+ 'taux CRIT':['CRIT Rate %'],'taux M-CRIT':['M-CRIT Rate %'],
+ 'HP max':['HP %'],'MP max':['MP %'],
+ "vitesse d'attaque":['ATK SPD %'],"vitesse d'incantation":['Cast SPD %'],
+ 'vitesse de déplacement':['Move SPD %'],'esquive':['EVA %'],'précision':['ACC %'],
+ 'soins prodigués':['Healing done %'],'résistances physiques':['Physical Resistance %'],
+ 'résistances élémentaires':['Elemental Resistance %'],
+ 'tous les attributs':['STR %','AGI %','INT %','WIS %','LCK %'],
+ 'FOR et AGI':['STR %','AGI %'],'INT et SAG':['INT %','WIS %'],'AGI et CHA':['AGI %','LCK %']
+};
+function petEffect(text){
+ const raw=String(text||'').split('obtient : ').pop().trim().replace(/\.$/,'');
+ let stats={},unknown=[];
+ for(const part of raw.split(',').map(p=>p.trim()).filter(Boolean)){
+  let m=part.match(/^(.+?)\s*\+(\d+(?:\.\d+)?)%$/);
+  let keys=m&&PET_PERCENT_KEYS[m[1]],val=m&&Number(m[2]);
+  if(!keys){
+   m=part.match(/^(\d+(?:\.\d+)?)% de dégâts( physiques| magiques)? subis en moins$/);
+   if(m){keys=[m[2]===' physiques'?'Physical DMG taken reduction %':m[2]===' magiques'?'Magical DMG taken reduction %':'DMG taken reduction %'];val=Number(m[1])}
+   else{m=part.match(/^(\d+(?:\.\d+)?)% des dégâts des attaques normales vous soignent$/);if(m){keys=['Normal attack lifesteal %'];val=Number(m[1])}}
+  }
+  if(keys)for(const k of keys)stats[k]=(stats[k]||0)+val;else unknown.push(part);
+ }
+ return {stats,unknown};
+}
+function petState(item,r){
+ if(!item?.pet)return null;
+ const mode=r?.petMode==='prayer'?'prayer':r?.petMode==='off'?'off':'summoned';
+ const prayerList=item.pet.prayers||[],passiveList=(item.pet.skills||[]).filter(s=>/^Passif\./i.test(s.text||''));
+ const prayerId=prayerList.some(x=>String(x.id)===String(r?.prayerId))?String(r.prayerId):String(prayerList[0]?.id??'');
+ const selected=mode==='summoned'?passiveList:mode==='prayer'?(r?.allPrayers===true?prayerList:prayerList.filter(p=>String(p.id)===prayerId)):[];
+ return {mode,prayerId,allPrayers:mode==='prayer'&&r?.allPrayers===true,selected,prayerList,passiveList,combat:(item.pet.skills||[]).filter(s=>!/^Passif\./i.test(s.text||''))};
+}
 function compute(b,d,reported){
  const I=d.items,C=d.classes,sets=d.sets;let t={},sources=[],issues=[],unknown=0,verified=0,estimated=0;
  function add(k,v,source){if(!finite(v))return;t[k]=(t[k]||0)+Number(v);sources.push({stat:k,value:Number(v),source});}
@@ -165,9 +203,19 @@ function compute(b,d,reported){
   if(!r.id)continue;const item=I[r.id];
   const lock=sid==='offhand'?offhandLock(b,I):null;
   if(lock){issues.push('Main secondaire exclue : '+lock.reason+' (objet conservé mais inactif).');continue}
+  if(item?.pet&&sid!=='pet'){issues.push('Familier exclu : emplacement incorrect.');continue}
   const handIssue=item&&handConflict(item,b,I,sid);if(handIssue){issues.push('Objet exclu : '+(item.name||r.id)+' — '+handIssue);continue}
   if(handKind(item)==='assumed-two')issues.push('Arme classée à deux mains par hypothèse : '+item.name+' ; à confirmer sur Horizon.');
   const comp=compatibility(item,b,C[b.classId],null);if(!comp.ok)issues.push((item?.name||r.id)+' : '+comp.why);
+  if(sid==='pet'&&item?.pet){
+   const ps=petState(item,r);verified++;
+   for(const skill of ps.selected){const eff=petEffect(skill.text);object(eff.stats,item.name+' · '+(ps.mode==='prayer'?'Prière':'Invoqué')+' · '+skill.name);if(eff.unknown.length)issues.push(item.name+' : effet non interprété '+eff.unknown.join(', '))}
+   if(ps.allPrayers)issues.push('Les 3 prières simultanées sont une hypothèse non confirmée.');
+   if(ps.mode==='summoned')issues.push(item.name+' : compétences temporaires décrites, non appliquées automatiquement (durée active et CD inconnus).');
+   if(ps.mode!=='off')issues.push(item.name+' : bonus en % affichés séparément des points, pas de multiplication/stacking supposé.');
+   if(ps.mode!=='off')for(const m of r.manual||[])if(m.stat)add(m.stat,m.value,'Bonus saisi familier');
+   continue;
+  }
   let include=coreSlots.includes(sid)||r.countExtra===true;
   if(include)one(r.id,sid);else issues.push((item?.name||r.id)+' : stat auxiliaire exclue par défaut');
   if((r.gems||[]).length>(r.sockets||0))issues.push('Châsses dépassées : '+sid);
@@ -209,5 +257,5 @@ function ranked(items,b,cls,slot,weights,reported){
  .map(x=>({item:x,score:Object.entries(weights).reduce((sum,[k,w])=>sum+Number(w||0)*Number(direct(x,reported)[k]||0),0)}))
  .sort((a,b)=>b.score-a.score||a.item.name.localeCompare(b.item.name));
 }
-const api={compute,ranked,compatibility,basicStats,race,direct,RACES,coreSlots,handKind,occupiesBoth,offhandLock,slotMatches,handConflict,activeEquipment,baseModel,profileKey,BASE_KEYS,PRIME,LEGACY,ESTIMATES,ESTIMATE_RULES,CONVERSIONS};if(typeof module!=='undefined')module.exports=api;else root.Engine=api;
+const api={compute,ranked,compatibility,basicStats,race,direct,RACES,coreSlots,petEffect,petState,handKind,occupiesBoth,offhandLock,slotMatches,handConflict,activeEquipment,baseModel,profileKey,BASE_KEYS,PRIME,LEGACY,ESTIMATES,ESTIMATE_RULES,CONVERSIONS};if(typeof module!=='undefined')module.exports=api;else root.Engine=api;
 })(typeof globalThis!=='undefined'?globalThis:this);
