@@ -15,3 +15,10 @@ Le catalogue public est chargé automatiquement, sans téléchargement manuel. L
 - GitHub Pages déploie automatiquement les commits de `main`.
 
 Le projet demeure en développement : la database complète, les règles de fortification, procs et le calcul exact du DPS/BiS restent à vérifier.
+
+## V0.6 — Statistiques naturelles
+- 21 classes / 105 combinaisons race-classe historiques (wiki EN et guide brésilien 2012). Les sources sont accessibles dans le panneau Base du personnage.
+- Le niveau du personnage est utilisé pour un scénario de progression réglable (10 au niveau 1, +1 à +2 par niveau avant coefficient, arrondi illustratif). Ce scénario n'est **pas** validé pour Horizon. Les HP/MP naturels restent inconnus.
+- Les profils mesurés sont saisis par combinaison classe/race/niveau, partagés entre les builds et exportés avec eux. Les scores secondaires de base explicitement saisis ne sont pas recalculés une seconde fois.
+- Les conversions classiques des attributs en scores sont désactivables. Pas de formule inventée pour les taux, les soins, les HP/MP ou le DPS. Les pourcentages explicites de dégâts critiques sont plafonnés à 300 %.
+- Sources : https://edeneternal.fandom.com/wiki/Character_stat ; https://eden-eternal.fandom.com/fr/wiki/Caract%C3%A9ristiques ; tables raciales référencées dans le moteur. L'Agent et les autres classes non documentées n'héritent pas des valeurs d'une autre classe.
