@@ -4,21 +4,14 @@ Application web non officielle de simulation d'équipement pour Eden Eternal Hor
 
 **Site :** https://kerianed.github.io/horizon-stuff-builder/
 
-## Utilisation
+Le logiciel fonctionne dans le navigateur sans serveur Python. Les builds sont conservés localement. Un catalogue initial intégré présente les références et les statistiques numériques actuellement collectées ; la couverture est partielle. Les sources rapportées et vérifiées sont distinguées. Aucun identifiant, cookie, archive HTML ou fichier SQLite ne fait partie du dépôt.
 
-Le site fonctionne directement dans le navigateur, sans serveur Python, abonnement ou compte supplémentaire. Les builds A/B sont sauvegardés localement et exportables.
+Le catalogue public est chargé automatiquement, sans téléchargement manuel. Les données complémentaires privées sont importables au format JSON pour une utilisation locale.
 
-Ce dépôt public contient uniquement le logiciel et un petit catalogue de démonstration fictif. Il ne contient pas les données collectées sur Horizon, son archive SQLite, ses fiches HTML, ses assets ou des identifiants.
-
-Le bouton **Importer catalogue privé** charge un fichier JSON compatible préparé hors ligne. Celui-ci est conservé dans IndexedDB sur cet appareil, sans transfert au serveur. L'import n'envoie aucune donnée à GitHub.
-
-## Architecture / maintenance
-
+## Maintenance
 - `index.html` : application web statique.
 - `engine.js` : moteur de calcul, unités, validation partielle et classement pondéré.
-- `catalog.json` : exemples fictifs pour tester les fonctionnalités.
-- GitHub Pages déploie la branche `main` depuis la racine. Les mises à jour du code ne nécessitent aucune réinstallation.
+- `catalog.json`, `items-*.json` : catalogue intégré compact.
+- GitHub Pages déploie automatiquement les commits de `main`.
 
-## État de développement
-
-Sommes directes, répétition de gemmes, plafond explicite de 300 % de dégâts critiques supplémentaires et classement pondéré. Les règles complètes de fortification, talents, procs, formules PvE/PvP et BiS restent à vérifier. Les valeurs brutes et les pourcentages ne sont pas confondus. Aucune valeur manquante de jeu n'est inventée.
+Le projet demeure en développement : la database complète, les règles de fortification, procs et le calcul exact du DPS/BiS restent à vérifier.
