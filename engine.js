@@ -12,10 +12,47 @@ function basicStats(text){
   if(m)result[norm(m[1].trim())+(m[3]==='%'?' %':'')]=Number(m[2]);
  }return result;
 }
+// Horizon taxonomy from the archived item-type list (IDs 17–37).
+// Classic equipment rules: https://edeneternal.fandom.com/wiki/Category:Weapons
+// Dual pistols classified as two-handed conservatively, pending direct Horizon confirmation.
+const HAND_IDS={17:'one',18:'one',19:'one',20:'two',21:'two',22:'two',23:'assumed-two',24:'one',25:'one',26:'one',27:'two',28:'assumed-two',29:'two',30:'two',31:'assumed-two',32:'assumed-two',33:'assumed-two',34:'two',35:'two',36:'two',37:'shield'};
+const HAND_NAMES={
+ dagger:'one',rapier:'one',onehandedsword:'one',sword:'one',scepters:'one',scepter:'one',mace:'one',gauntlets:'one',gauntlet:'one',cestus:'one',claw:'one',metalclub:'one',club:'one',
+ katana:'two',greatsword:'two',greataxe:'two',axe:'two',greathammer:'two',hammer:'two',bow:'two',cannon:'two',artillerygun:'two',gun:'two',guitar:'two',staff:'two',spellbook:'two',grimoire:'two',
+ pike:'assumed-two',nunchaku:'assumed-two',sickleshot:'assumed-two',dualpistols:'assumed-two',dualpistol:'assumed-two',dualguns:'assumed-two',shuriken:'assumed-two',shield:'shield'
+};
+function handKind(item){
+ if(!item||!['weapon','offhand'].includes(item.slot))return null;
+ const n=String(item.type||'').toLowerCase().replace(/[^a-z0-9]/g,'');
+ return HAND_IDS[item.type_id]||HAND_IDS[item.raw?.typeId]||HAND_NAMES[n]||(item.slot==='offhand'?'unknown':'unknown');
+}
+function occupiesBoth(item){return ['two','assumed-two'].includes(handKind(item))}
+function offhandLock(b,items){
+ const id=b.equipment?.weapon?.id;if(!id)return null;
+ const x=items[id],kind=handKind(x);
+ if(!x||kind==='unknown'||!kind)return {reason:'Type de l’arme principale à vérifier',kind:'unknown'};
+ if(occupiesBoth(x))return {reason:'Occupée par '+x.name,kind,weapon:x};
+ return null;
+}
+function slotMatches(item,slot){
+ if(!item)return false;
+ if(slot==='weapon')return item.slot==='weapon'&&handKind(item)!=='shield';
+ if(slot==='offhand')return ['one','shield'].includes(handKind(item));
+ return item.slot===slot;
+}
+function handConflict(item,b,items,slot){
+ if(!['weapon','offhand'].includes(slot))return handKind(item)?'Les armes et boucliers doivent être équipés dans une main.':null;
+ if(!slotMatches(item,slot))return slot==='offhand'?'Main secondaire : seules les armes à une main et les boucliers sont autorisés.':'Arme principale : un bouclier ne peut pas être équipé ici.';
+ if(slot==='offhand'){let lock=offhandLock(b,items);if(lock)return lock.reason+'. Main secondaire indisponible.'}
+ return null;
+}
+function activeEquipment(b,items){
+ return Object.entries(b.equipment||{}).filter(([slot,r])=>r.id&&!(slot==='offhand'&&offhandLock(b,items))&&(!items[r.id]||!handConflict(items[r.id],b,items,slot)));
+}
 function compatibility(item,b,cls,expectedSlot){
  if(!item)return {ok:false,why:'Référence absente'};
  if(item.level!=null&&item.level>b.level)return {ok:false,why:'Niveau insuffisant'};
- if(expectedSlot&&item.slot!==expectedSlot)return {ok:false,why:'Type différent'};
+ if(expectedSlot&&!slotMatches(item,expectedSlot))return {ok:false,why:'Type différent'};
  const raw=cls?.raw;
  if(Array.isArray(item.classes)&&item.classes.length){
   const valid=item.classes.some(x=>String(x?.id??x?.classId??x)===String(b.classId)||String(x?.name??x).toLowerCase()===String(cls?.name||'').toLowerCase());
@@ -126,6 +163,10 @@ function compute(b,d,reported){
  function one(id,source){let item=I[id],v=direct(item,reported);if(v===null){unknown++;issues.push('Stats manquantes : '+(item?.name||id));return}if(item.source==='index')estimated++;else verified++;object(v,source+' : '+item.name)}
  for(const [sid,r] of Object.entries(b.equipment||{})){
   if(!r.id)continue;const item=I[r.id];
+  const lock=sid==='offhand'?offhandLock(b,I):null;
+  if(lock){issues.push('Main secondaire exclue : '+lock.reason+' (objet conservé mais inactif).');continue}
+  const handIssue=item&&handConflict(item,b,I,sid);if(handIssue){issues.push('Objet exclu : '+(item.name||r.id)+' — '+handIssue);continue}
+  if(handKind(item)==='assumed-two')issues.push('Arme classée à deux mains par hypothèse : '+item.name+' ; à confirmer sur Horizon.');
   const comp=compatibility(item,b,C[b.classId],null);if(!comp.ok)issues.push((item?.name||r.id)+' : '+comp.why);
   let include=coreSlots.includes(sid)||r.countExtra===true;
   if(include)one(r.id,sid);else issues.push((item?.name||r.id)+' : stat auxiliaire exclue par défaut');
@@ -144,7 +185,7 @@ function compute(b,d,reported){
   if(row)for(const v of row.stats||[])add(norm(v.key),v.value,'Expertise choisie Nv '+row.level);
  }
  if(b.autoSet&&reported){
-  let eq=Object.values(b.equipment||{}).map(r=>r.id).filter(Boolean);
+  let eq=activeEquipment(b,I).map(([,r])=>r.id);
   for(const s of sets||[]){let ids=new Set((s.members||[]).map(m=>m.id));let n=new Set(eq.filter(id=>ids.has(id))).size;if(n>=2)object(basicStats(s.bonus2),'Set rapporté : '+s.name+' (2)');if(n>=5)object(basicStats(s.bonus5),'Set rapporté : '+s.name+' (5)')}
  }
  for(const m of b.manual||[])if(m.stat)add(m.stat,m.value,'Saisie globale');
@@ -168,5 +209,5 @@ function ranked(items,b,cls,slot,weights,reported){
  .map(x=>({item:x,score:Object.entries(weights).reduce((sum,[k,w])=>sum+Number(w||0)*Number(direct(x,reported)[k]||0),0)}))
  .sort((a,b)=>b.score-a.score||a.item.name.localeCompare(b.item.name));
 }
-const api={compute,ranked,compatibility,basicStats,race,direct,RACES,coreSlots,baseModel,profileKey,BASE_KEYS,PRIME,LEGACY,ESTIMATES,ESTIMATE_RULES,CONVERSIONS};if(typeof module!=='undefined')module.exports=api;else root.Engine=api;
+const api={compute,ranked,compatibility,basicStats,race,direct,RACES,coreSlots,handKind,occupiesBoth,offhandLock,slotMatches,handConflict,activeEquipment,baseModel,profileKey,BASE_KEYS,PRIME,LEGACY,ESTIMATES,ESTIMATE_RULES,CONVERSIONS};if(typeof module!=='undefined')module.exports=api;else root.Engine=api;
 })(typeof globalThis!=='undefined'?globalThis:this);
