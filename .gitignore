@@ -1,0 +1,10 @@
+*.sqlite
+*.sqlite3
+*.db
+*.sqlite-*
+*.har
+*.zip
+catalog-prive.json
+.horizon_browser_profile/
+__pycache__/
+.env
