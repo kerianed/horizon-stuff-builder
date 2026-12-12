@@ -28,3 +28,10 @@ Le projet demeure en développement : la database complète, les règles de fort
 - `ESTIMATE_RULES` dans le moteur définit pour chaque classe non documentée les classes de référence pondérées et les 7 ajustements en points de coefficient (HP, MP, STR, AGI, INT, WIS, LCK).
 - Ces hypothèses utilisent les archétypes et les différences raciales déjà présentes dans les tables de référence. Elles ne sont ni extraites de Horizon ni validées en jeu. Le modèle et les coefficients sont visibles dans le panneau Base du personnage, et remplaçables par des valeurs saisies.
 - Les HP/MP absolus restent inconnus (seuls leurs coefficients sont disponibles), et les taux de critique ne sont pas déduits des scores sans formule confirmée.
+
+## V0.8 — Occupation des mains
+- Les armes classiques à deux mains désactivent la main secondaire, y compris dans les calculs, les sets et la liste de farm.
+- Les Dual Pistols (type Horizon 32), Pike, Nunchaku, Sickleshot et Shuriken sont traités à titre conservateur comme deux mains, avec mention explicite « à confirmer ». La catégorie des Dual Pistols est attestée par l'archive Horizon ; le nombre de mains n'a pas été vérifié directement en jeu.
+- Une main secondaire ne peut accepter que les armes à une main ou les boucliers. Les boucliers sont exclus de la main principale. Les armes ne peuvent pas occuper une autre pièce d'équipement.
+- L'équipement secondaire précédent est conservé (inactif, sans aucun bonus) et rétabli si le joueur revient à une arme à une main.
+- Sources classiques : https://edeneternal.fandom.com/wiki/Category:Weapons ; https://edeneternal.fandom.com/wiki/Category:Shields ; https://eden-eternal.fandom.com/fr/wiki/Armes. Le coefficient d'attaque de 30 % de la main secondaire mentionné dans la documentation classique n'est pas appliqué tant que son équivalence Horizon n'a pas été confirmée.
