@@ -2,8 +2,15 @@
 
 Ce document est un registre évolutif des données et mécaniques utiles au stuff builder. Chaque entrée distingue les données de Horizon, les indications du joueur, les règles historiques et les hypothèses. Ne pas traiter une hypothèse comme une mesure. Conserver les liens vers les fiches et les références aux captures (sans publier de captures privées).
 
+## Règle permanente — enrichissement du builder à chaque analyse
+
+- À chaque comparaison, recherche ou analyse Horizon, intégrer dans le même tour les données nouvelles vérifiées au projet, avec l'identifiant de la fiche, son URL, les valeurs brutes, les unités, les effets conditionnels et les sources disponibles. Dédupliquer et mettre à jour les entrées existantes plutôt que les écraser avec des données moins complètes.
+- Corriger simultanément le catalogue et, lorsque nécessaire, le moteur de calcul et les affichages. Distinguer les points de score, les points de pourcentage, les multiplicateurs, les dégâts élémentaires fixes, les déclenchements et les caps. Ne jamais convertir des scores en pourcentages sans relation vérifiée.
+- Conserver les données de référence séparément des hypothèses et des observations en jeu ; ne pas publier les captures, identifiants de personnage ni données personnelles du joueur.
+- Valider les fichiers modifiés et la cohérence des données, puis publier la mise à jour dans ce dépôt. Si l'accès, la validation ou la publication échoue, signaler explicitement ce qui reste à intégrer ; ne jamais annoncer une mise à jour non réalisée.
+
 ## Priorité de simulation PvE
-- Serveur Horizon, cap initial niveau 60 ; personnage Ursun Agent, orientation dégâts physiques et farm PvE.
+- Serveur Horizon, cap initial niveau 60 ; personnage Ursun, Agent et Ninja (Ninja actuellement), orientation dégâts physiques et farm PvE.
 - Préférer une comparaison de builds à niveau, classe, race et conditions de combat identiques.
 - Prendre en compte les statistiques naturelles, le stuff, les gemmes, enchantements, améliorations, sets, talents, compétences, familiers, passifs et buffs, ainsi que l'uptime et les caps lorsqu'ils sont connus.
 
@@ -46,3 +53,9 @@ Source : API Horizon en français. Coffret [50203](https://eehorizon.com/databas
 - Pour un Agent PvE orienté DPS/rush, les résistances personnelles ne sont pas un critère offensif. Elles ne servent qu'à maintenir la survie/uptime.
 - Révision du classement attaque (indicatif, CD/dégâts et impact vitesse d'attaque sur combos non établis) : Riven ; Miss Fortune ; Yone ; Tristana ; Zed ; Aatrox ; Akali ; Briar ; Caitlyn ; Irelia. Tristana (63097) : précision +3 %, ATK SPD +3 % permanents, ATK SPD +12 % pendant 8 s, compétences physiques 4 m / 6 m, renversement sans effet boss ; prières ATK SPD +10 %, CRIT +6 %, précision +9 %. Ne pas écarter Tristana lors d'un tirage.
 - En prière : comparer les options seules selon manque du build (ATK +8 %, taux CRIT +6 %, ATK SPD +10 %, DMG CRIT +12 % sous plafond, précision +9 % si nécessaire). Briar, Irelia, Yone, Tristana et Yasuo offrent une bonne flexibilité. Ne pas traiter les trois options comme un cumul confirmé.
+
+## Correction vérifiée — collier Aziz (ID 35441)
+- CRIT DMG +8 et CRIT +18 : points bruts de fiche, pas +8 % multiplicatifs ni +18 points de pourcentage de chance critique. La conversion en valeur affichée en jeu reste à mesurer.
+- Effet 54686 : +63 dégâts sacrés lors de l'attaque (l'anglais précise Holy DMG ; le français affiche seulement DMG). Ni +63 P-ATK, ni +63 %. Fréquence d'application et interactions avec les attaques multiples non confirmées.
+- Source : https://eehorizon.com/database/items/35441 ; réponses JSON anglaise et française conservées dans le catalogue.
+- Pour évaluer une amélioration, comparer les statistiques affichées avant/après, toutes conditions étant égales, et tenir compte du taux critique, des procs et de l'équipement remplacé.
