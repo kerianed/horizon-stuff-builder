@@ -4656,6 +4656,12 @@
       30382,
       30380
     ],
-    "notes": "One-handed hands=1 on all 36. Offhand contribution and proc eligibility/cumulation not verified. Assess accuracy vs opponent, guaranteed damage vs conditional proc, and acquisition."
+    "notes": "One-handed hands=1 on all 36. Offhand contribution and proc eligibility/cumulation not verified. Assess accuracy vs opponent, guaranteed damage vs conditional proc, and acquisition.",
+    "duelBurst": {
+      "primary": 30382,
+      "secondary": 30390,
+      "alternativeSecondary": 65025,
+      "conditions": "Mutation pour burst sous contrôle si précision effective suffisante, Lustre contre builds EVA ou ratés, Horizon statistiques permanentes/sustain. Les trois P-ATK de référence sont égaux (7246); le proc Mutation est STR +132 points et dégâts foudre +130 points, pas +130 ATK ni 132% STR. Proc 5% pendant 10s; chance illustrative d'au moins un proc en 10 essais indépendants: 1-0.95^10 = 40.1%. Aucun proc garanti pendant stun/anti-soin. Effets de main secondaire et interactions avec Suppress/cap critique non confirmées. Choix de la paire orienté duel offensif et distinct de la recommandation polyvalente précédente."
+    }
   }
 }
