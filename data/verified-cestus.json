@@ -1,0 +1,4661 @@
+{
+  "schema": "horizon-verified-gear-v1",
+  "coverage": {
+    "type": 25,
+    "total": 36,
+    "details": 36,
+    "rawCompleteness": "Partial transcription of all details; full Martial Artist class guide. 3 special unavailable/limited items kept in catalogue but not weapon slots."
+  },
+  "items": [
+    {
+      "id": "65025",
+      "name": "Devourer's Fists Horizon",
+      "nameFr": "Poings du Dévoreur Horizon",
+      "level": 60,
+      "quality": 8,
+      "type": "Gauntlets",
+      "type_id": 25,
+      "slot": "weapon",
+      "source": "JSON Horizon",
+      "classes": [],
+      "stats": {
+        "P-ATK": 7246,
+        "M-ATK": 3985,
+        "STR": 62,
+        "AGI": 36,
+        "LCK": 26,
+        "ACC": 40,
+        "CRIT Rate": 24
+      },
+      "effects": [
+        {
+          "id": 21425,
+          "name": "Devourer's Fists Horizon",
+          "text": "On attack, 5% chance to gain life steal 3% and ATK SPD +8% for 7 s."
+        }
+      ],
+      "acquisition": "Forge Horizon, plan 65047, 25 noyaux 65038, 500 po, 50 %. Forgeron du Nexus Aven X304 Y373.",
+      "description": "",
+      "raw": {
+        "id": 65025,
+        "name": "Devourer's Fists Horizon",
+        "type": 25,
+        "typeName": "Gauntlets",
+        "level": 60,
+        "quality": 8,
+        "hands": 1,
+        "attackSpeed": 1.7,
+        "classes": [],
+        "icon": "https://eehorizon.com/game-assets/icons/item/wh2501.png",
+        "stats": [
+          {
+            "key": "patk",
+            "value": 7246
+          },
+          {
+            "key": "matk",
+            "value": 3985
+          },
+          {
+            "key": "str",
+            "value": 62
+          },
+          {
+            "key": "agi",
+            "value": 36
+          },
+          {
+            "key": "lck",
+            "value": 26
+          },
+          {
+            "key": "acc",
+            "value": 40
+          },
+          {
+            "key": "crit",
+            "value": 24
+          }
+        ],
+        "flags": [
+          "tradable",
+          "bindOnEquip",
+          "canUnbind",
+          "discardable",
+          "storable"
+        ],
+        "effects": [
+          {
+            "id": 21425,
+            "name": "Devourer's Fists Horizon",
+            "text": "On attack, 5% chance to gain life steal 3% and ATK SPD +8% for 7 s."
+          }
+        ],
+        "sourceURL": "https://eehorizon.com/api/v1/database/items/65025?lang=en",
+        "partialTranscription": true,
+        "recipes": [
+          {
+            "id": 5121,
+            "materials": [
+              {
+                "id": 65047,
+                "quantity": 1
+              },
+              {
+                "id": 65038,
+                "quantity": 25
+              }
+            ],
+            "kind": "pattern",
+            "cost": 500000,
+            "rate": 50
+          }
+        ]
+      }
+    },
+    {
+      "id": "26374",
+      "name": "Temple Knights- Mutation",
+      "nameFr": "Chevaliers du Temple- Mutation",
+      "level": 60,
+      "quality": 5,
+      "type": "Gauntlets",
+      "type_id": 25,
+      "slot": "weapon",
+      "source": "JSON Horizon",
+      "classes": [],
+      "stats": {
+        "P-ATK": 7246,
+        "M-ATK": 3985,
+        "STR": 54,
+        "AGI": 31,
+        "LCK": 23,
+        "ACC": 35,
+        "CRIT Rate": 21,
+        "ATK SPD": 35
+      },
+      "effects": [],
+      "acquisition": "Elite 1 H Weapon Chest (51142).",
+      "description": "",
+      "raw": {
+        "id": 26374,
+        "name": "Temple Knights- Mutation",
+        "type": 25,
+        "typeName": "Gauntlets",
+        "level": 60,
+        "quality": 5,
+        "hands": 1,
+        "attackSpeed": 1.7,
+        "classes": [],
+        "icon": "https://eehorizon.com/game-assets/icons/item/w31602.png",
+        "stats": [
+          {
+            "key": "patk",
+            "value": 7246
+          },
+          {
+            "key": "matk",
+            "value": 3985
+          },
+          {
+            "key": "str",
+            "value": 54
+          },
+          {
+            "key": "agi",
+            "value": 31
+          },
+          {
+            "key": "lck",
+            "value": 23
+          },
+          {
+            "key": "acc",
+            "value": 35
+          },
+          {
+            "key": "crit",
+            "value": 21
+          },
+          {
+            "key": "atkSpd",
+            "value": 35
+          }
+        ],
+        "flags": [
+          "noTrade",
+          "discardable",
+          "storable"
+        ],
+        "effects": [],
+        "sourceURL": "https://eehorizon.com/api/v1/database/items/26374?lang=en",
+        "partialTranscription": true,
+        "fromChests": [
+          {
+            "id": 51142,
+            "name": "Elite 1 H Weapon Chest",
+            "quantity": 1
+          }
+        ]
+      }
+    },
+    {
+      "id": "30382",
+      "name": "Mutation",
+      "nameFr": "Mutation",
+      "level": 60,
+      "quality": 5,
+      "type": "Gauntlets",
+      "type_id": 25,
+      "slot": "weapon",
+      "source": "JSON Horizon",
+      "classes": [],
+      "stats": {
+        "P-ATK": 7246,
+        "M-ATK": 3985,
+        "STR": 54,
+        "AGI": 31,
+        "LCK": 23,
+        "ACC": 35,
+        "CRIT Rate": 21
+      },
+      "effects": [
+        {
+          "id": 53306,
+          "name": "Mutation",
+          "text": "Attacking has a 5% chance to increase STR +132 points and deal Lightning DMG +130 points; lasts 10 sec."
+        }
+      ],
+      "acquisition": "Craft or Tuka Tufa (59363), Trial Crimson X218 Y174.",
+      "description": "",
+      "raw": {
+        "id": 30382,
+        "name": "Mutation",
+        "type": 25,
+        "typeName": "Gauntlets",
+        "level": 60,
+        "quality": 5,
+        "hands": 1,
+        "attackSpeed": 1.7,
+        "classes": [],
+        "icon": "https://eehorizon.com/game-assets/icons/item/w31602.png",
+        "stats": [
+          {
+            "key": "patk",
+            "value": 7246
+          },
+          {
+            "key": "matk",
+            "value": 3985
+          },
+          {
+            "key": "str",
+            "value": 54
+          },
+          {
+            "key": "agi",
+            "value": 31
+          },
+          {
+            "key": "lck",
+            "value": 23
+          },
+          {
+            "key": "acc",
+            "value": 35
+          },
+          {
+            "key": "crit",
+            "value": 21
+          }
+        ],
+        "flags": [
+          "tradable",
+          "bindOnEquip",
+          "canUnbind",
+          "discardable",
+          "storable"
+        ],
+        "effects": [
+          {
+            "id": 53306,
+            "name": "Mutation",
+            "text": "Attacking has a 5% chance to increase STR +132 points and deal Lightning DMG +130 points; lasts 10 sec."
+          }
+        ],
+        "sourceURL": "https://eehorizon.com/api/v1/database/items/30382?lang=en",
+        "partialTranscription": true,
+        "recipes": [
+          {
+            "id": 217,
+            "materials": [
+              {
+                "id": 31181,
+                "quantity": 1
+              },
+              {
+                "id": 30379,
+                "quantity": 1
+              },
+              {
+                "id": 30060,
+                "quantity": 1
+              },
+              {
+                "id": 30100,
+                "quantity": 30
+              }
+            ],
+            "kind": "pattern",
+            "cost": 14600,
+            "rate": 20
+          },
+          {
+            "id": 1453,
+            "materials": [
+              {
+                "id": 20439,
+                "quantity": 1
+              },
+              {
+                "id": 30379,
+                "quantity": 1
+              },
+              {
+                "id": 30060,
+                "quantity": 1
+              },
+              {
+                "id": 30100,
+                "quantity": 30
+              }
+            ],
+            "kind": "pattern",
+            "cost": 292000,
+            "rate": 70
+          }
+        ],
+        "droppedBy": [
+          {
+            "id": 59363,
+            "name": "<Bloodtooth Steward> Tuka Tufa",
+            "level": 60
+          }
+        ]
+      },
+      "dropLocations": [
+        {
+          "mapId": 609,
+          "mapName": "Trial: Crimson",
+          "x": 218,
+          "y": 174,
+          "count": 1
+        }
+      ]
+    },
+    {
+      "id": "30390",
+      "name": "Fist Soul: Luster",
+      "nameFr": "Soul de poing: lustre",
+      "level": 60,
+      "quality": 5,
+      "type": "Gauntlets",
+      "type_id": 25,
+      "slot": "weapon",
+      "source": "JSON Horizon",
+      "classes": [],
+      "stats": {
+        "P-ATK": 7246,
+        "M-ATK": 3985,
+        "STR": 54,
+        "AGI": 31,
+        "LCK": 23,
+        "ACC": 35,
+        "CRIT Rate": 21,
+        "ATK SPD": 35
+      },
+      "effects": [
+        {
+          "id": 53314,
+          "name": "Fist Soul: Luster",
+          "text": "When attacking, there is a 5% chance to increase ACC by 417 points for 10 seconds."
+        }
+      ],
+      "acquisition": "Craft or Scion (59364), Trial Crimson X154 Y28, also Royal Weapon Chest Guard 59079 (level61).",
+      "description": "",
+      "raw": {
+        "id": 30390,
+        "name": "Fist Soul: Luster",
+        "type": 25,
+        "typeName": "Gauntlets",
+        "level": 60,
+        "quality": 5,
+        "hands": 1,
+        "attackSpeed": 1.7,
+        "classes": [],
+        "icon": "https://eehorizon.com/game-assets/icons/item/w31501.png",
+        "stats": [
+          {
+            "key": "patk",
+            "value": 7246
+          },
+          {
+            "key": "matk",
+            "value": 3985
+          },
+          {
+            "key": "str",
+            "value": 54
+          },
+          {
+            "key": "agi",
+            "value": 31
+          },
+          {
+            "key": "lck",
+            "value": 23
+          },
+          {
+            "key": "acc",
+            "value": 35
+          },
+          {
+            "key": "crit",
+            "value": 21
+          },
+          {
+            "key": "atkSpd",
+            "value": 35
+          }
+        ],
+        "flags": [
+          "tradable",
+          "bindOnEquip",
+          "canUnbind",
+          "discardable",
+          "storable"
+        ],
+        "effects": [
+          {
+            "id": 53314,
+            "name": "Fist Soul: Luster",
+            "text": "When attacking, there is a 5% chance to increase ACC by 417 points for 10 seconds."
+          }
+        ],
+        "sourceURL": "https://eehorizon.com/api/v1/database/items/30390?lang=en",
+        "partialTranscription": true,
+        "recipes": [
+          {
+            "id": 225,
+            "materials": [
+              {
+                "id": 31189,
+                "quantity": 1
+              },
+              {
+                "id": 30387,
+                "quantity": 1
+              },
+              {
+                "id": 30030,
+                "quantity": 1
+              },
+              {
+                "id": 30108,
+                "quantity": 30
+              }
+            ],
+            "kind": "pattern",
+            "cost": 14600,
+            "rate": 20
+          },
+          {
+            "id": 1456,
+            "materials": [
+              {
+                "id": 20442,
+                "quantity": 1
+              },
+              {
+                "id": 30387,
+                "quantity": 1
+              },
+              {
+                "id": 30030,
+                "quantity": 1
+              },
+              {
+                "id": 30108,
+                "quantity": 30
+              }
+            ],
+            "kind": "pattern",
+            "cost": 292000,
+            "rate": 70
+          }
+        ],
+        "droppedBy": [
+          {
+            "id": 59364,
+            "name": "<Bloodtooth Fighter> Scion",
+            "level": 60
+          },
+          {
+            "id": 59079,
+            "name": "Royal Weapon Chest Guard",
+            "level": 61
+          }
+        ]
+      },
+      "dropLocations": [
+        {
+          "mapId": 609,
+          "mapName": "Trial: Crimson",
+          "x": 154,
+          "y": 28,
+          "count": 1
+        }
+      ]
+    },
+    {
+      "id": "30381",
+      "name": "Ruthless Render",
+      "level": 55,
+      "quality": 5,
+      "type": "Gauntlets",
+      "type_id": 25,
+      "slot": "weapon",
+      "source": "JSON Horizon",
+      "classes": [],
+      "stats": {
+        "P-ATK": 6343,
+        "M-ATK": 3489,
+        "STR": 51,
+        "AGI": 29,
+        "LCK": 22,
+        "ACC": 33,
+        "CRIT Rate": 20
+      },
+      "effects": [
+        {
+          "id": 53305,
+          "name": "Ruthless Render",
+          "text": "Attacking has a 5% chance to increase ATK +1533 points; lasts 10 sec."
+        }
+      ],
+      "acquisition": "Craft; Hans 59342 or Malice Ruins Weapon Chest Guard 59076.",
+      "description": "",
+      "raw": {
+        "id": 30381,
+        "name": "Ruthless Render",
+        "type": 25,
+        "typeName": "Gauntlets",
+        "level": 55,
+        "quality": 5,
+        "hands": 1,
+        "attackSpeed": 1.7,
+        "classes": [],
+        "icon": "https://eehorizon.com/game-assets/icons/item/w31606.png",
+        "stats": [
+          {
+            "key": "patk",
+            "value": 6343
+          },
+          {
+            "key": "matk",
+            "value": 3489
+          },
+          {
+            "key": "str",
+            "value": 51
+          },
+          {
+            "key": "agi",
+            "value": 29
+          },
+          {
+            "key": "lck",
+            "value": 22
+          },
+          {
+            "key": "acc",
+            "value": 33
+          },
+          {
+            "key": "crit",
+            "value": 20
+          }
+        ],
+        "flags": [
+          "tradable",
+          "bindOnEquip",
+          "canUnbind",
+          "discardable",
+          "storable"
+        ],
+        "effects": [
+          {
+            "id": 53305,
+            "name": "Ruthless Render",
+            "text": "Attacking has a 5% chance to increase ATK +1533 points; lasts 10 sec."
+          }
+        ],
+        "sourceURL": "https://eehorizon.com/api/v1/database/items/30381?lang=en",
+        "partialTranscription": true
+      }
+    },
+    {
+      "id": "30389",
+      "name": "Flaming Arm Blade",
+      "level": 55,
+      "quality": 5,
+      "type": "Gauntlets",
+      "type_id": 25,
+      "slot": "weapon",
+      "source": "JSON Horizon",
+      "classes": [],
+      "stats": {
+        "P-ATK": 6343,
+        "M-ATK": 3489,
+        "STR": 51,
+        "AGI": 29,
+        "LCK": 22,
+        "CRIT Rate": 20,
+        "ATK SPD": 33
+      },
+      "effects": [
+        {
+          "id": 53313,
+          "name": "Flaming Arm Blade",
+          "text": "When attacking, there is a 5% chance to increase LCK by 227 points for 10 seconds."
+        }
+      ],
+      "acquisition": "Craft; Angela 59348.",
+      "description": "",
+      "raw": {
+        "id": 30389,
+        "name": "Flaming Arm Blade",
+        "type": 25,
+        "typeName": "Gauntlets",
+        "level": 55,
+        "quality": 5,
+        "hands": 1,
+        "attackSpeed": 1.7,
+        "classes": [],
+        "icon": "https://eehorizon.com/game-assets/icons/item/w31504.png",
+        "stats": [
+          {
+            "key": "patk",
+            "value": 6343
+          },
+          {
+            "key": "matk",
+            "value": 3489
+          },
+          {
+            "key": "str",
+            "value": 51
+          },
+          {
+            "key": "agi",
+            "value": 29
+          },
+          {
+            "key": "lck",
+            "value": 22
+          },
+          {
+            "key": "crit",
+            "value": 20
+          },
+          {
+            "key": "atkSpd",
+            "value": 33
+          }
+        ],
+        "flags": [
+          "tradable",
+          "bindOnEquip",
+          "canUnbind",
+          "discardable",
+          "storable"
+        ],
+        "effects": [
+          {
+            "id": 53313,
+            "name": "Flaming Arm Blade",
+            "text": "When attacking, there is a 5% chance to increase LCK by 227 points for 10 seconds."
+          }
+        ],
+        "sourceURL": "https://eehorizon.com/api/v1/database/items/30389?lang=en",
+        "partialTranscription": true
+      }
+    },
+    {
+      "id": "26358",
+      "name": "Temple Knights- Wild Arrogance",
+      "level": 50,
+      "quality": 5,
+      "type": "Gauntlets",
+      "type_id": 25,
+      "slot": "weapon",
+      "source": "JSON Horizon",
+      "classes": [],
+      "stats": {
+        "P-ATK": 5488,
+        "M-ATK": 3018,
+        "STR": 46,
+        "AGI": 26,
+        "LCK": 20,
+        "ACC": 30,
+        "CRIT Rate": 18,
+        "ATK SPD": 30
+      },
+      "effects": [],
+      "acquisition": "1 H Weapon Chest 51139.",
+      "description": "",
+      "raw": {
+        "id": 26358,
+        "name": "Temple Knights- Wild Arrogance",
+        "type": 25,
+        "typeName": "Gauntlets",
+        "level": 50,
+        "quality": 5,
+        "hands": 1,
+        "attackSpeed": 1.7,
+        "classes": [],
+        "icon": "https://eehorizon.com/game-assets/icons/item/w31605.png",
+        "stats": [
+          {
+            "key": "patk",
+            "value": 5488
+          },
+          {
+            "key": "matk",
+            "value": 3018
+          },
+          {
+            "key": "str",
+            "value": 46
+          },
+          {
+            "key": "agi",
+            "value": 26
+          },
+          {
+            "key": "lck",
+            "value": 20
+          },
+          {
+            "key": "acc",
+            "value": 30
+          },
+          {
+            "key": "crit",
+            "value": 18
+          },
+          {
+            "key": "atkSpd",
+            "value": 30
+          }
+        ],
+        "flags": [
+          "noTrade",
+          "discardable",
+          "storable"
+        ],
+        "effects": [],
+        "sourceURL": "https://eehorizon.com/api/v1/database/items/26358?lang=en",
+        "partialTranscription": true
+      }
+    },
+    {
+      "id": "30380",
+      "name": "Wild Arrogance",
+      "nameFr": "Arrogance sauvage",
+      "level": 50,
+      "quality": 5,
+      "type": "Gauntlets",
+      "type_id": 25,
+      "slot": "weapon",
+      "source": "JSON Horizon",
+      "classes": [],
+      "stats": {
+        "P-ATK": 5488,
+        "M-ATK": 3018,
+        "STR": 46,
+        "AGI": 26,
+        "LCK": 20,
+        "ACC": 30,
+        "CRIT Rate": 18
+      },
+      "effects": [
+        {
+          "id": 53304,
+          "name": "Wild Arrogance",
+          "text": "Attacking has a 5% chance of causing the target to receive 2x damage."
+        }
+      ],
+      "acquisition": "Craft; Charles 59334.",
+      "description": "",
+      "raw": {
+        "id": 30380,
+        "name": "Wild Arrogance",
+        "type": 25,
+        "typeName": "Gauntlets",
+        "level": 50,
+        "quality": 5,
+        "hands": 1,
+        "attackSpeed": 1.7,
+        "classes": [],
+        "icon": "https://eehorizon.com/game-assets/icons/item/w31605.png",
+        "stats": [
+          {
+            "key": "patk",
+            "value": 5488
+          },
+          {
+            "key": "matk",
+            "value": 3018
+          },
+          {
+            "key": "str",
+            "value": 46
+          },
+          {
+            "key": "agi",
+            "value": 26
+          },
+          {
+            "key": "lck",
+            "value": 20
+          },
+          {
+            "key": "acc",
+            "value": 30
+          },
+          {
+            "key": "crit",
+            "value": 18
+          }
+        ],
+        "flags": [
+          "tradable",
+          "bindOnEquip",
+          "canUnbind",
+          "discardable",
+          "storable"
+        ],
+        "effects": [
+          {
+            "id": 53304,
+            "name": "Wild Arrogance",
+            "text": "Attacking has a 5% chance of causing the target to receive 2x damage."
+          }
+        ],
+        "sourceURL": "https://eehorizon.com/api/v1/database/items/30380?lang=en",
+        "partialTranscription": true,
+        "recipes": [
+          {
+            "id": 215,
+            "materials": [
+              {
+                "id": 31179,
+                "quantity": 1
+              },
+              {
+                "id": 30377,
+                "quantity": 1
+              },
+              {
+                "id": 30058,
+                "quantity": 1
+              },
+              {
+                "id": 30098,
+                "quantity": 10
+              }
+            ],
+            "kind": "pattern",
+            "cost": 10100,
+            "rate": 30
+          },
+          {
+            "id": 1451,
+            "materials": [
+              {
+                "id": 20437,
+                "quantity": 1
+              },
+              {
+                "id": 30377,
+                "quantity": 1
+              },
+              {
+                "id": 30058,
+                "quantity": 1
+              },
+              {
+                "id": 30098,
+                "quantity": 10
+              }
+            ],
+            "kind": "pattern",
+            "cost": 202000,
+            "rate": 70
+          }
+        ]
+      }
+    },
+    {
+      "id": "30388",
+      "name": "Frozen Touch",
+      "level": 50,
+      "quality": 5,
+      "type": "Gauntlets",
+      "type_id": 25,
+      "slot": "weapon",
+      "source": "JSON Horizon",
+      "classes": [],
+      "stats": {
+        "P-ATK": 5488,
+        "M-ATK": 3018,
+        "STR": 46,
+        "AGI": 26,
+        "LCK": 20,
+        "CRIT Rate": 18,
+        "ATK SPD": 30
+      },
+      "effects": [
+        {
+          "id": 53312,
+          "name": "Frozen Touch",
+          "text": "Attacking has a 5% chance to decrease the target's ATK SPD -20%; lasts 10 sec. Doesn't affect Bosses."
+        }
+      ],
+      "acquisition": "Craft; Mori Mori 59329 or Vileshark Weapon Chest Guard 59073.",
+      "description": "",
+      "raw": {
+        "id": 30388,
+        "name": "Frozen Touch",
+        "type": 25,
+        "typeName": "Gauntlets",
+        "level": 50,
+        "quality": 5,
+        "hands": 1,
+        "attackSpeed": 1.7,
+        "classes": [],
+        "icon": "https://eehorizon.com/game-assets/icons/item/w31502.png",
+        "stats": [
+          {
+            "key": "patk",
+            "value": 5488
+          },
+          {
+            "key": "matk",
+            "value": 3018
+          },
+          {
+            "key": "str",
+            "value": 46
+          },
+          {
+            "key": "agi",
+            "value": 26
+          },
+          {
+            "key": "lck",
+            "value": 20
+          },
+          {
+            "key": "crit",
+            "value": 18
+          },
+          {
+            "key": "atkSpd",
+            "value": 30
+          }
+        ],
+        "flags": [
+          "tradable",
+          "bindOnEquip",
+          "canUnbind",
+          "discardable",
+          "storable"
+        ],
+        "effects": [
+          {
+            "id": 53312,
+            "name": "Frozen Touch",
+            "text": "Attacking has a 5% chance to decrease the target's ATK SPD -20%; lasts 10 sec. Doesn't affect Bosses."
+          }
+        ],
+        "sourceURL": "https://eehorizon.com/api/v1/database/items/30388?lang=en",
+        "partialTranscription": true
+      }
+    },
+    {
+      "id": "2235",
+      "name": "Return‧Divine Impact of the Magic Realm",
+      "level": 40,
+      "quality": 5,
+      "type": "Gauntlets",
+      "type_id": 25,
+      "slot": "special",
+      "source": "JSON Horizon",
+      "classes": [],
+      "stats": {},
+      "effects": [
+        {
+          "id": 15047,
+          "name": "Return‧Divine Impact of the Magic Realm",
+          "text": "Casting a skill always triggers a triple hit and restores 5% HP every second for 5 seconds. Also reduces damage taken by 75%."
+        }
+      ],
+      "acquisition": "Return Hero Weapon Box 2243; time-limited returning-player growth weapon, availability unverified.",
+      "description": "Return Hero Weapon Box 2243; time-limited returning-player growth weapon, availability unverified.",
+      "raw": {
+        "id": 2235,
+        "name": "Return‧Divine Impact of the Magic Realm",
+        "type": 25,
+        "typeName": "Gauntlets",
+        "level": 40,
+        "quality": 5,
+        "hands": 1,
+        "attackSpeed": 1.7,
+        "classes": [],
+        "icon": "https://eehorizon.com/game-assets/icons/item/w32806.png",
+        "stats": [],
+        "flags": [
+          "noTrade",
+          "discardable",
+          "noStorage",
+          "noRepair"
+        ],
+        "effects": [
+          {
+            "id": 15047,
+            "name": "Return‧Divine Impact of the Magic Realm",
+            "text": "Casting a skill always triggers a triple hit and restores 5% HP every second for 5 seconds. Also reduces damage taken by 75%."
+          }
+        ],
+        "sourceURL": "https://eehorizon.com/api/v1/database/items/2235?lang=en",
+        "partialTranscription": true,
+        "fromChests": [
+          {
+            "id": 2243,
+            "name": "Return‧Hero Weapon Box",
+            "quantity": 1
+          }
+        ]
+      }
+    },
+    {
+      "id": "23130",
+      "name": "Hanga's Weeding Gloves",
+      "level": 30,
+      "quality": 5,
+      "type": "Gauntlets",
+      "type_id": 25,
+      "slot": "weapon",
+      "source": "JSON Horizon",
+      "classes": [],
+      "stats": {
+        "P-ATK": 2215,
+        "M-ATK": 2215,
+        "AGI": 25,
+        "LCK": 25
+      },
+      "effects": [
+        {
+          "id": 56874,
+          "name": "Hanga's Weeding Gloves",
+          "text": "15% chance to take down monster and cause 5000 DMG. Only triggered once every 15 seconds. (Invalid against Boss Monster)"
+        }
+      ],
+      "acquisition": "Arcane Box Rare Formula Item collection ref 23129; no direct source in item; monster-only proc.",
+      "description": "",
+      "raw": {
+        "id": 23130,
+        "name": "Hanga's Weeding Gloves",
+        "type": 25,
+        "typeName": "Gauntlets",
+        "level": 30,
+        "quality": 5,
+        "hands": 1,
+        "attackSpeed": 1.9,
+        "classes": [],
+        "icon": "https://eehorizon.com/game-assets/icons/item/w24201.png",
+        "stats": [
+          {
+            "key": "patk",
+            "value": 2215
+          },
+          {
+            "key": "matk",
+            "value": 2215
+          },
+          {
+            "key": "agi",
+            "value": 25
+          },
+          {
+            "key": "lck",
+            "value": 25
+          }
+        ],
+        "flags": [
+          "noTrade",
+          "discardable",
+          "storable"
+        ],
+        "effects": [
+          {
+            "id": 56874,
+            "name": "Hanga's Weeding Gloves",
+            "text": "15% chance to take down monster and cause 5000 DMG. Only triggered once every 15 seconds. (Invalid against Boss Monster)"
+          }
+        ],
+        "sourceURL": "https://eehorizon.com/api/v1/database/items/23130?lang=en",
+        "partialTranscription": true
+      }
+    },
+    {
+      "id": "23718",
+      "name": "Fist Soul - Ron",
+      "level": 0,
+      "quality": 5,
+      "type": "Gauntlets",
+      "type_id": 25,
+      "slot": "special",
+      "source": "JSON Horizon",
+      "classes": [],
+      "stats": {
+        "P-ATK": 20000,
+        "M-ATK": 20000,
+        "HP": 10000,
+        "MP": 10000
+      },
+      "effects": [
+        {
+          "id": 58653,
+          "name": "Fist Soul - Ron",
+          "text": "Increases movement speed by 20%."
+        }
+      ],
+      "acquisition": "No listed acquisition; cannot enhance; availability not confirmed.",
+      "description": "No listed acquisition; cannot enhance; availability not confirmed.",
+      "raw": {
+        "id": 23718,
+        "name": "Fist Soul - Ron",
+        "type": 25,
+        "typeName": "Gauntlets",
+        "level": 0,
+        "quality": 5,
+        "hands": 1,
+        "attackSpeed": 1.7,
+        "classes": [],
+        "icon": "https://eehorizon.com/game-assets/icons/item/w31902.png",
+        "stats": [
+          {
+            "key": "patk",
+            "value": 20000
+          },
+          {
+            "key": "matk",
+            "value": 20000
+          },
+          {
+            "key": "hp",
+            "value": 10000
+          },
+          {
+            "key": "mp",
+            "value": 10000
+          }
+        ],
+        "flags": [
+          "noTrade",
+          "discardable",
+          "storable",
+          "noEnhance"
+        ],
+        "effects": [
+          {
+            "id": 58653,
+            "name": "Fist Soul - Ron",
+            "text": "Increases movement speed by 20%."
+          }
+        ],
+        "sourceURL": "https://eehorizon.com/api/v1/database/items/23718?lang=en",
+        "partialTranscription": true
+      }
+    },
+    {
+      "id": "33802",
+      "name": "Jala's Red Ant Bite",
+      "level": 60,
+      "quality": 4,
+      "type": "Gauntlets",
+      "type_id": 25,
+      "slot": "weapon",
+      "source": "JSON Horizon",
+      "classes": [],
+      "stats": {
+        "P-ATK": 7076,
+        "M-ATK": 3892,
+        "STR": 43,
+        "AGI": 32,
+        "LCK": 21,
+        "CRIT Rate": 20,
+        "ATK SPD": 36,
+        "EVA": 25
+      },
+      "effects": [],
+      "acquisition": "Jala 59323 or Taylor 51071.",
+      "description": "",
+      "raw": {
+        "id": 33802,
+        "name": "Jala's Red Ant Bite",
+        "type": 25,
+        "typeName": "Gauntlets",
+        "level": 60,
+        "quality": 4,
+        "hands": 1,
+        "attackSpeed": 1.7,
+        "classes": [],
+        "icon": "https://eehorizon.com/game-assets/icons/item/w31306.png",
+        "stats": [
+          {
+            "key": "patk",
+            "value": 7076
+          },
+          {
+            "key": "matk",
+            "value": 3892
+          },
+          {
+            "key": "str",
+            "value": 43
+          },
+          {
+            "key": "agi",
+            "value": 32
+          },
+          {
+            "key": "lck",
+            "value": 21
+          },
+          {
+            "key": "crit",
+            "value": 20
+          },
+          {
+            "key": "atkSpd",
+            "value": 36
+          },
+          {
+            "key": "eva",
+            "value": 25
+          }
+        ],
+        "flags": [
+          "noTrade",
+          "discardable",
+          "storable"
+        ],
+        "effects": [],
+        "sourceURL": "https://eehorizon.com/api/v1/database/items/33802?lang=en",
+        "partialTranscription": true
+      }
+    },
+    {
+      "id": "33850",
+      "name": "Galt's Exploration Hand",
+      "level": 57,
+      "quality": 4,
+      "type": "Gauntlets",
+      "type_id": 25,
+      "slot": "weapon",
+      "source": "JSON Horizon",
+      "classes": [],
+      "stats": {
+        "P-ATK": 6388,
+        "M-ATK": 3513,
+        "STR": 40,
+        "AGI": 30,
+        "LCK": 20,
+        "ACC": 34,
+        "CRIT Rate": 19,
+        "CRIT DMG": 7
+      },
+      "effects": [],
+      "acquisition": "Galt 59045 or Rossa 51070; quest 1753 level62.",
+      "description": "",
+      "raw": {
+        "id": 33850,
+        "name": "Galt's Exploration Hand",
+        "type": 25,
+        "typeName": "Gauntlets",
+        "level": 57,
+        "quality": 4,
+        "hands": 1,
+        "attackSpeed": 1.7,
+        "classes": [],
+        "icon": "https://eehorizon.com/game-assets/icons/item/w31406.png",
+        "stats": [
+          {
+            "key": "patk",
+            "value": 6388
+          },
+          {
+            "key": "matk",
+            "value": 3513
+          },
+          {
+            "key": "str",
+            "value": 40
+          },
+          {
+            "key": "agi",
+            "value": 30
+          },
+          {
+            "key": "lck",
+            "value": 20
+          },
+          {
+            "key": "acc",
+            "value": 34
+          },
+          {
+            "key": "crit",
+            "value": 19
+          },
+          {
+            "key": "critDmg",
+            "value": 7
+          }
+        ],
+        "flags": [
+          "noTrade",
+          "discardable",
+          "storable"
+        ],
+        "effects": [],
+        "sourceURL": "https://eehorizon.com/api/v1/database/items/33850?lang=en",
+        "partialTranscription": true
+      }
+    },
+    {
+      "id": "33622",
+      "name": "Rose Elegant Fist Sword",
+      "level": 55,
+      "quality": 4,
+      "type": "Gauntlets",
+      "type_id": 25,
+      "slot": "weapon",
+      "source": "JSON Horizon",
+      "classes": [],
+      "stats": {
+        "P-ATK": 5890,
+        "M-ATK": 3670,
+        "STR": 39,
+        "AGI": 29,
+        "LCK": 19,
+        "ACC": 33,
+        "CRIT Rate": 18,
+        "CRIT DMG": 7
+      },
+      "effects": [],
+      "acquisition": "Quest 1427 level58.",
+      "description": "",
+      "raw": {
+        "id": 33622,
+        "name": "Rose Elegant Fist Sword",
+        "type": 25,
+        "typeName": "Gauntlets",
+        "level": 55,
+        "quality": 4,
+        "hands": 1,
+        "attackSpeed": 1.7,
+        "classes": [],
+        "icon": "https://eehorizon.com/game-assets/icons/item/w31503.png",
+        "stats": [
+          {
+            "key": "patk",
+            "value": 5890
+          },
+          {
+            "key": "matk",
+            "value": 3670
+          },
+          {
+            "key": "str",
+            "value": 39
+          },
+          {
+            "key": "agi",
+            "value": 29
+          },
+          {
+            "key": "lck",
+            "value": 19
+          },
+          {
+            "key": "acc",
+            "value": 33
+          },
+          {
+            "key": "crit",
+            "value": 18
+          },
+          {
+            "key": "critDmg",
+            "value": 7
+          }
+        ],
+        "flags": [
+          "noTrade",
+          "discardable",
+          "storable"
+        ],
+        "effects": [],
+        "sourceURL": "https://eehorizon.com/api/v1/database/items/33622?lang=en",
+        "partialTranscription": true
+      }
+    },
+    {
+      "id": "33629",
+      "name": "Bloody Beast Cestus",
+      "level": 55,
+      "quality": 4,
+      "type": "Gauntlets",
+      "type_id": 25,
+      "slot": "weapon",
+      "source": "JSON Horizon",
+      "classes": [],
+      "stats": {
+        "P-ATK": 5890,
+        "M-ATK": 3670,
+        "STR": 39,
+        "AGI": 29,
+        "LCK": 19,
+        "ACC": 33,
+        "CRIT Rate": 18,
+        "CRIT DMG": 7
+      },
+      "effects": [],
+      "acquisition": "Quest 2528 level56.",
+      "description": "",
+      "raw": {
+        "id": 33629,
+        "name": "Bloody Beast Cestus",
+        "type": 25,
+        "typeName": "Gauntlets",
+        "level": 55,
+        "quality": 4,
+        "hands": 1,
+        "attackSpeed": 1.7,
+        "classes": [],
+        "icon": "https://eehorizon.com/game-assets/icons/item/w31601.png",
+        "stats": [
+          {
+            "key": "patk",
+            "value": 5890
+          },
+          {
+            "key": "matk",
+            "value": 3670
+          },
+          {
+            "key": "str",
+            "value": 39
+          },
+          {
+            "key": "agi",
+            "value": 29
+          },
+          {
+            "key": "lck",
+            "value": 19
+          },
+          {
+            "key": "acc",
+            "value": 33
+          },
+          {
+            "key": "crit",
+            "value": 18
+          },
+          {
+            "key": "critDmg",
+            "value": 7
+          }
+        ],
+        "flags": [
+          "noTrade",
+          "discardable",
+          "storable"
+        ],
+        "effects": [],
+        "sourceURL": "https://eehorizon.com/api/v1/database/items/33629?lang=en",
+        "partialTranscription": true
+      }
+    },
+    {
+      "id": "33616",
+      "name": "Spirit of Battle Fist",
+      "level": 51,
+      "quality": 4,
+      "type": "Gauntlets",
+      "type_id": 25,
+      "slot": "weapon",
+      "source": "JSON Horizon",
+      "classes": [],
+      "stats": {
+        "P-ATK": 5096,
+        "M-ATK": 3175,
+        "STR": 35,
+        "AGI": 26,
+        "LCK": 17,
+        "ACC": 30,
+        "CRIT Rate": 16,
+        "CRIT DMG": 7
+      },
+      "effects": [],
+      "acquisition": "Quest source listed; ID not transcribed.",
+      "description": "",
+      "raw": {
+        "id": 33616,
+        "name": "Spirit of Battle Fist",
+        "type": 25,
+        "typeName": "Gauntlets",
+        "level": 51,
+        "quality": 4,
+        "hands": 1,
+        "attackSpeed": 1.7,
+        "classes": [],
+        "icon": "https://eehorizon.com/game-assets/icons/item/w31304.png",
+        "stats": [
+          {
+            "key": "patk",
+            "value": 5096
+          },
+          {
+            "key": "matk",
+            "value": 3175
+          },
+          {
+            "key": "str",
+            "value": 35
+          },
+          {
+            "key": "agi",
+            "value": 26
+          },
+          {
+            "key": "lck",
+            "value": 17
+          },
+          {
+            "key": "acc",
+            "value": 30
+          },
+          {
+            "key": "crit",
+            "value": 16
+          },
+          {
+            "key": "critDmg",
+            "value": 7
+          }
+        ],
+        "flags": [
+          "noTrade",
+          "discardable",
+          "storable"
+        ],
+        "effects": [],
+        "sourceURL": "https://eehorizon.com/api/v1/database/items/33616?lang=en",
+        "partialTranscription": true
+      }
+    },
+    {
+      "id": "33792",
+      "name": "Tuka Tufa's Bug Pupa Cestus",
+      "level": 50,
+      "quality": 4,
+      "type": "Gauntlets",
+      "type_id": 25,
+      "slot": "weapon",
+      "source": "JSON Horizon",
+      "classes": [],
+      "stats": {
+        "P-ATK": 5251,
+        "M-ATK": 2888,
+        "STR": 36,
+        "AGI": 27,
+        "LCK": 18,
+        "ACC": 31,
+        "CRIT Rate": 17,
+        "CRIT DMG": 4
+      },
+      "effects": [],
+      "acquisition": "Drop, chest and shop sources listed.",
+      "description": "",
+      "raw": {
+        "id": 33792,
+        "name": "Tuka Tufa's Bug Pupa Cestus",
+        "type": 25,
+        "typeName": "Gauntlets",
+        "level": 50,
+        "quality": 4,
+        "hands": 1,
+        "attackSpeed": 1.7,
+        "classes": [],
+        "icon": "https://eehorizon.com/game-assets/icons/item/w31405.png",
+        "stats": [
+          {
+            "key": "patk",
+            "value": 5251
+          },
+          {
+            "key": "matk",
+            "value": 2888
+          },
+          {
+            "key": "str",
+            "value": 36
+          },
+          {
+            "key": "agi",
+            "value": 27
+          },
+          {
+            "key": "lck",
+            "value": 18
+          },
+          {
+            "key": "acc",
+            "value": 31
+          },
+          {
+            "key": "crit",
+            "value": 17
+          },
+          {
+            "key": "critDmg",
+            "value": 4
+          }
+        ],
+        "flags": [
+          "noTrade",
+          "discardable",
+          "storable"
+        ],
+        "effects": [],
+        "sourceURL": "https://eehorizon.com/api/v1/database/items/33792?lang=en",
+        "partialTranscription": true
+      }
+    },
+    {
+      "id": "33610",
+      "name": "Hero Fang",
+      "level": 41,
+      "quality": 4,
+      "type": "Gauntlets",
+      "type_id": 25,
+      "slot": "weapon",
+      "source": "JSON Horizon",
+      "classes": [],
+      "stats": {
+        "P-ATK": 3649,
+        "M-ATK": 2274,
+        "STR": 28,
+        "AGI": 21,
+        "LCK": 14,
+        "ACC": 25,
+        "CRIT Rate": 13,
+        "CRIT DMG": 7
+      },
+      "effects": [],
+      "acquisition": "Quest source listed.",
+      "description": "",
+      "raw": {
+        "id": 33610,
+        "name": "Hero Fang",
+        "type": 25,
+        "typeName": "Gauntlets",
+        "level": 41,
+        "quality": 4,
+        "hands": 1,
+        "attackSpeed": 1.7,
+        "classes": [],
+        "icon": "https://eehorizon.com/game-assets/icons/item/w31503.png",
+        "stats": [
+          {
+            "key": "patk",
+            "value": 3649
+          },
+          {
+            "key": "matk",
+            "value": 2274
+          },
+          {
+            "key": "str",
+            "value": 28
+          },
+          {
+            "key": "agi",
+            "value": 21
+          },
+          {
+            "key": "lck",
+            "value": 14
+          },
+          {
+            "key": "acc",
+            "value": 25
+          },
+          {
+            "key": "crit",
+            "value": 13
+          },
+          {
+            "key": "critDmg",
+            "value": 7
+          }
+        ],
+        "flags": [
+          "noTrade",
+          "discardable",
+          "storable"
+        ],
+        "effects": [],
+        "sourceURL": "https://eehorizon.com/api/v1/database/items/33610?lang=en",
+        "partialTranscription": true
+      }
+    },
+    {
+      "id": "33893",
+      "name": "Haslett's Doom Touch",
+      "level": 40,
+      "quality": 4,
+      "type": "Gauntlets",
+      "type_id": 25,
+      "slot": "weapon",
+      "source": "JSON Horizon",
+      "classes": [],
+      "stats": {
+        "P-ATK": 3923,
+        "M-ATK": 2158,
+        "STR": 29,
+        "AGI": 22,
+        "LCK": 15,
+        "ACC": 26,
+        "CRIT Rate": 14,
+        "CRIT DMG": 4
+      },
+      "effects": [],
+      "acquisition": "Drop, chest and shop sources listed.",
+      "description": "",
+      "raw": {
+        "id": 33893,
+        "name": "Haslett's Doom Touch",
+        "type": 25,
+        "typeName": "Gauntlets",
+        "level": 40,
+        "quality": 4,
+        "hands": 1,
+        "attackSpeed": 1.7,
+        "classes": [],
+        "icon": "https://eehorizon.com/game-assets/icons/item/w31403.png",
+        "stats": [
+          {
+            "key": "patk",
+            "value": 3923
+          },
+          {
+            "key": "matk",
+            "value": 2158
+          },
+          {
+            "key": "str",
+            "value": 29
+          },
+          {
+            "key": "agi",
+            "value": 22
+          },
+          {
+            "key": "lck",
+            "value": 15
+          },
+          {
+            "key": "acc",
+            "value": 26
+          },
+          {
+            "key": "crit",
+            "value": 14
+          },
+          {
+            "key": "critDmg",
+            "value": 4
+          }
+        ],
+        "flags": [
+          "noTrade",
+          "discardable",
+          "storable"
+        ],
+        "effects": [],
+        "sourceURL": "https://eehorizon.com/api/v1/database/items/33893?lang=en",
+        "partialTranscription": true
+      }
+    },
+    {
+      "id": "30379",
+      "name": "Catastrophe",
+      "level": 60,
+      "quality": 3,
+      "type": "Gauntlets",
+      "type_id": 25,
+      "slot": "weapon",
+      "source": "JSON Horizon",
+      "classes": [],
+      "stats": {
+        "P-ATK": 6211,
+        "M-ATK": 3416,
+        "STR": 47,
+        "AGI": 31,
+        "LCK": 16,
+        "ACC": 35,
+        "CRIT Rate": 20
+      },
+      "effects": [
+        {
+          "id": 53303,
+          "name": "Catastrophe",
+          "text": "Attacking has a 5% chance to increase STR +132 points and deal Lightning DMG +130 points; lasts 10 sec."
+        }
+      ],
+      "acquisition": "Craft blueprint 31178.",
+      "description": "",
+      "raw": {
+        "id": 30379,
+        "name": "Catastrophe",
+        "type": 25,
+        "typeName": "Gauntlets",
+        "level": 60,
+        "quality": 3,
+        "hands": 1,
+        "attackSpeed": 1.7,
+        "classes": [],
+        "icon": "https://eehorizon.com/game-assets/icons/item/w31604.png",
+        "stats": [
+          {
+            "key": "patk",
+            "value": 6211
+          },
+          {
+            "key": "matk",
+            "value": 3416
+          },
+          {
+            "key": "str",
+            "value": 47
+          },
+          {
+            "key": "agi",
+            "value": 31
+          },
+          {
+            "key": "lck",
+            "value": 16
+          },
+          {
+            "key": "acc",
+            "value": 35
+          },
+          {
+            "key": "crit",
+            "value": 20
+          }
+        ],
+        "flags": [
+          "tradable",
+          "bindOnEquip",
+          "canUnbind",
+          "discardable",
+          "storable"
+        ],
+        "effects": [
+          {
+            "id": 53303,
+            "name": "Catastrophe",
+            "text": "Attacking has a 5% chance to increase STR +132 points and deal Lightning DMG +130 points; lasts 10 sec."
+          }
+        ],
+        "sourceURL": "https://eehorizon.com/api/v1/database/items/30379?lang=en",
+        "partialTranscription": true,
+        "recipes": [
+          {
+            "id": 214,
+            "materials": [
+              {
+                "id": 31178,
+                "quantity": 1
+              },
+              {
+                "id": 30037,
+                "quantity": 70
+              },
+              {
+                "id": 30057,
+                "quantity": 7
+              },
+              {
+                "id": 30105,
+                "quantity": 7
+              }
+            ],
+            "kind": "pattern",
+            "cost": 14600,
+            "rate": 50
+          }
+        ]
+      }
+    },
+    {
+      "id": "30387",
+      "name": "Fist Soul: Lusterless",
+      "nameFr": "L'âme du poing : sans élan",
+      "level": 60,
+      "quality": 3,
+      "type": "Gauntlets",
+      "type_id": 25,
+      "slot": "weapon",
+      "source": "JSON Horizon",
+      "classes": [],
+      "stats": {
+        "P-ATK": 6211,
+        "M-ATK": 3416,
+        "STR": 47,
+        "AGI": 31,
+        "LCK": 16,
+        "CRIT Rate": 20,
+        "ATK SPD": 35
+      },
+      "effects": [
+        {
+          "id": 53311,
+          "name": "Fist Soul: Lusterless",
+          "text": "When attacking, there is a 5% chance to increase ACC by 417 points for 10 seconds."
+        }
+      ],
+      "acquisition": "Craft blueprint 31186.",
+      "description": "",
+      "raw": {
+        "id": 30387,
+        "name": "Fist Soul: Lusterless",
+        "type": 25,
+        "typeName": "Gauntlets",
+        "level": 60,
+        "quality": 3,
+        "hands": 1,
+        "attackSpeed": 1.7,
+        "classes": [],
+        "icon": "https://eehorizon.com/game-assets/icons/item/w31506.png",
+        "stats": [
+          {
+            "key": "patk",
+            "value": 6211
+          },
+          {
+            "key": "matk",
+            "value": 3416
+          },
+          {
+            "key": "str",
+            "value": 47
+          },
+          {
+            "key": "agi",
+            "value": 31
+          },
+          {
+            "key": "lck",
+            "value": 16
+          },
+          {
+            "key": "crit",
+            "value": 20
+          },
+          {
+            "key": "atkSpd",
+            "value": 35
+          }
+        ],
+        "flags": [
+          "tradable",
+          "bindOnEquip",
+          "canUnbind",
+          "discardable",
+          "storable"
+        ],
+        "effects": [
+          {
+            "id": 53311,
+            "name": "Fist Soul: Lusterless",
+            "text": "When attacking, there is a 5% chance to increase ACC by 417 points for 10 seconds."
+          }
+        ],
+        "sourceURL": "https://eehorizon.com/api/v1/database/items/30387?lang=en",
+        "partialTranscription": true,
+        "recipes": [
+          {
+            "id": 222,
+            "materials": [
+              {
+                "id": 31186,
+                "quantity": 1
+              },
+              {
+                "id": 30037,
+                "quantity": 70
+              },
+              {
+                "id": 30024,
+                "quantity": 7
+              },
+              {
+                "id": 30114,
+                "quantity": 7
+              }
+            ],
+            "kind": "pattern",
+            "cost": 14600,
+            "rate": 50
+          }
+        ]
+      }
+    },
+    {
+      "id": "30378",
+      "name": "Cruel Crasher",
+      "level": 55,
+      "quality": 3,
+      "type": "Gauntlets",
+      "type_id": 25,
+      "slot": "weapon",
+      "source": "JSON Horizon",
+      "classes": [],
+      "stats": {
+        "P-ATK": 5437,
+        "M-ATK": 2990,
+        "STR": 44,
+        "AGI": 29,
+        "LCK": 15,
+        "ACC": 33,
+        "CRIT Rate": 18
+      },
+      "effects": [
+        {
+          "id": 53302,
+          "name": "Cruel Crasher",
+          "text": "Attacking has a 5% chance to increase ATK +1533 points; lasts 10 sec."
+        }
+      ],
+      "acquisition": "Craft.",
+      "description": "",
+      "raw": {
+        "id": 30378,
+        "name": "Cruel Crasher",
+        "type": 25,
+        "typeName": "Gauntlets",
+        "level": 55,
+        "quality": 3,
+        "hands": 1,
+        "attackSpeed": 1.7,
+        "classes": [],
+        "icon": "https://eehorizon.com/game-assets/icons/item/w31402.png",
+        "stats": [
+          {
+            "key": "patk",
+            "value": 5437
+          },
+          {
+            "key": "matk",
+            "value": 2990
+          },
+          {
+            "key": "str",
+            "value": 44
+          },
+          {
+            "key": "agi",
+            "value": 29
+          },
+          {
+            "key": "lck",
+            "value": 15
+          },
+          {
+            "key": "acc",
+            "value": 33
+          },
+          {
+            "key": "crit",
+            "value": 18
+          }
+        ],
+        "flags": [
+          "tradable",
+          "bindOnEquip",
+          "canUnbind",
+          "discardable",
+          "storable"
+        ],
+        "effects": [
+          {
+            "id": 53302,
+            "name": "Cruel Crasher",
+            "text": "Attacking has a 5% chance to increase ATK +1533 points; lasts 10 sec."
+          }
+        ],
+        "sourceURL": "https://eehorizon.com/api/v1/database/items/30378?lang=en",
+        "partialTranscription": true
+      }
+    },
+    {
+      "id": "30386",
+      "name": "Freezing Arm Blade",
+      "level": 55,
+      "quality": 3,
+      "type": "Gauntlets",
+      "type_id": 25,
+      "slot": "weapon",
+      "source": "JSON Horizon",
+      "classes": [],
+      "stats": {
+        "P-ATK": 5437,
+        "M-ATK": 2990,
+        "STR": 44,
+        "AGI": 29,
+        "LCK": 15,
+        "CRIT Rate": 18,
+        "ATK SPD": 33
+      },
+      "effects": [
+        {
+          "id": 53310,
+          "name": "Freezing Arm Blade",
+          "text": "When attacking, there is a 5% chance to increase LCK by 227 points for 10 seconds."
+        }
+      ],
+      "acquisition": "Craft.",
+      "description": "",
+      "raw": {
+        "id": 30386,
+        "name": "Freezing Arm Blade",
+        "type": 25,
+        "typeName": "Gauntlets",
+        "level": 55,
+        "quality": 3,
+        "hands": 1,
+        "attackSpeed": 1.7,
+        "classes": [],
+        "icon": "https://eehorizon.com/game-assets/icons/item/w31305.png",
+        "stats": [
+          {
+            "key": "patk",
+            "value": 5437
+          },
+          {
+            "key": "matk",
+            "value": 2990
+          },
+          {
+            "key": "str",
+            "value": 44
+          },
+          {
+            "key": "agi",
+            "value": 29
+          },
+          {
+            "key": "lck",
+            "value": 15
+          },
+          {
+            "key": "crit",
+            "value": 18
+          },
+          {
+            "key": "atkSpd",
+            "value": 33
+          }
+        ],
+        "flags": [
+          "tradable",
+          "bindOnEquip",
+          "canUnbind",
+          "discardable",
+          "storable"
+        ],
+        "effects": [
+          {
+            "id": 53310,
+            "name": "Freezing Arm Blade",
+            "text": "When attacking, there is a 5% chance to increase LCK by 227 points for 10 seconds."
+          }
+        ],
+        "sourceURL": "https://eehorizon.com/api/v1/database/items/30386?lang=en",
+        "partialTranscription": true
+      }
+    },
+    {
+      "id": "30377",
+      "name": "Platinum Pride",
+      "level": 50,
+      "quality": 3,
+      "type": "Gauntlets",
+      "type_id": 25,
+      "slot": "weapon",
+      "source": "JSON Horizon",
+      "classes": [],
+      "stats": {
+        "P-ATK": 4704,
+        "M-ATK": 2587,
+        "STR": 39,
+        "AGI": 26,
+        "LCK": 13,
+        "ACC": 30,
+        "CRIT Rate": 16
+      },
+      "effects": [
+        {
+          "id": 53301,
+          "name": "Platinum Pride",
+          "text": "Attacking has a 5% chance of causing the target to receive 2x damage."
+        }
+      ],
+      "acquisition": "Craft.",
+      "description": "",
+      "raw": {
+        "id": 30377,
+        "name": "Platinum Pride",
+        "type": 25,
+        "typeName": "Gauntlets",
+        "level": 50,
+        "quality": 3,
+        "hands": 1,
+        "attackSpeed": 1.7,
+        "classes": [],
+        "icon": "https://eehorizon.com/game-assets/icons/item/w31405.png",
+        "stats": [
+          {
+            "key": "patk",
+            "value": 4704
+          },
+          {
+            "key": "matk",
+            "value": 2587
+          },
+          {
+            "key": "str",
+            "value": 39
+          },
+          {
+            "key": "agi",
+            "value": 26
+          },
+          {
+            "key": "lck",
+            "value": 13
+          },
+          {
+            "key": "acc",
+            "value": 30
+          },
+          {
+            "key": "crit",
+            "value": 16
+          }
+        ],
+        "flags": [
+          "tradable",
+          "bindOnEquip",
+          "canUnbind",
+          "discardable",
+          "storable"
+        ],
+        "effects": [
+          {
+            "id": 53301,
+            "name": "Platinum Pride",
+            "text": "Attacking has a 5% chance of causing the target to receive 2x damage."
+          }
+        ],
+        "sourceURL": "https://eehorizon.com/api/v1/database/items/30377?lang=en",
+        "partialTranscription": true
+      }
+    },
+    {
+      "id": "30385",
+      "name": "Ice Cold Touch",
+      "level": 50,
+      "quality": 3,
+      "type": "Gauntlets",
+      "type_id": 25,
+      "slot": "weapon",
+      "source": "JSON Horizon",
+      "classes": [],
+      "stats": {
+        "P-ATK": 4704,
+        "M-ATK": 2587,
+        "STR": 39,
+        "AGI": 26,
+        "LCK": 13,
+        "CRIT Rate": 16,
+        "ATK SPD": 30
+      },
+      "effects": [
+        {
+          "id": 53309,
+          "name": "Ice Cold Touch",
+          "text": "Attacking has a 5% chance to decrease target's ATK SPD -20%; lasts 10 sec. Doesn't affect Bosses."
+        }
+      ],
+      "acquisition": "Craft.",
+      "description": "",
+      "raw": {
+        "id": 30385,
+        "name": "Ice Cold Touch",
+        "type": 25,
+        "typeName": "Gauntlets",
+        "level": 50,
+        "quality": 3,
+        "hands": 1,
+        "attackSpeed": 1.7,
+        "classes": [],
+        "icon": "https://eehorizon.com/game-assets/icons/item/w31302.png",
+        "stats": [
+          {
+            "key": "patk",
+            "value": 4704
+          },
+          {
+            "key": "matk",
+            "value": 2587
+          },
+          {
+            "key": "str",
+            "value": 39
+          },
+          {
+            "key": "agi",
+            "value": 26
+          },
+          {
+            "key": "lck",
+            "value": 13
+          },
+          {
+            "key": "crit",
+            "value": 16
+          },
+          {
+            "key": "atkSpd",
+            "value": 30
+          }
+        ],
+        "flags": [
+          "tradable",
+          "bindOnEquip",
+          "canUnbind",
+          "discardable",
+          "storable"
+        ],
+        "effects": [
+          {
+            "id": 53309,
+            "name": "Ice Cold Touch",
+            "text": "Attacking has a 5% chance to decrease target's ATK SPD -20%; lasts 10 sec. Doesn't affect Bosses."
+          }
+        ],
+        "sourceURL": "https://eehorizon.com/api/v1/database/items/30385?lang=en",
+        "partialTranscription": true
+      }
+    },
+    {
+      "id": "30376",
+      "name": "Cruel Pincer Gauntlets",
+      "level": 45,
+      "quality": 3,
+      "type": "Gauntlets",
+      "type_id": 25,
+      "slot": "weapon",
+      "source": "JSON Horizon",
+      "classes": [],
+      "stats": {
+        "P-ATK": 4014,
+        "M-ATK": 2208,
+        "STR": 36,
+        "AGI": 24,
+        "LCK": 12,
+        "ACC": 27,
+        "CRIT Rate": 15
+      },
+      "effects": [
+        {
+          "id": 53300,
+          "name": "Cruel Pincer Gauntlets",
+          "text": "Attacks deal Fire damage +42 points."
+        }
+      ],
+      "acquisition": "Craft.",
+      "description": "",
+      "raw": {
+        "id": 30376,
+        "name": "Cruel Pincer Gauntlets",
+        "type": 25,
+        "typeName": "Gauntlets",
+        "level": 45,
+        "quality": 3,
+        "hands": 1,
+        "attackSpeed": 1.7,
+        "classes": [],
+        "icon": "https://eehorizon.com/game-assets/icons/item/w31404.png",
+        "stats": [
+          {
+            "key": "patk",
+            "value": 4014
+          },
+          {
+            "key": "matk",
+            "value": 2208
+          },
+          {
+            "key": "str",
+            "value": 36
+          },
+          {
+            "key": "agi",
+            "value": 24
+          },
+          {
+            "key": "lck",
+            "value": 12
+          },
+          {
+            "key": "acc",
+            "value": 27
+          },
+          {
+            "key": "crit",
+            "value": 15
+          }
+        ],
+        "flags": [
+          "tradable",
+          "bindOnEquip",
+          "canUnbind",
+          "discardable",
+          "storable"
+        ],
+        "effects": [
+          {
+            "id": 53300,
+            "name": "Cruel Pincer Gauntlets",
+            "text": "Attacks deal Fire damage +42 points."
+          }
+        ],
+        "sourceURL": "https://eehorizon.com/api/v1/database/items/30376?lang=en",
+        "partialTranscription": true
+      }
+    },
+    {
+      "id": "30384",
+      "name": "Blazing Soul",
+      "level": 45,
+      "quality": 3,
+      "type": "Gauntlets",
+      "type_id": 25,
+      "slot": "weapon",
+      "source": "JSON Horizon",
+      "classes": [],
+      "stats": {
+        "P-ATK": 4014,
+        "M-ATK": 2208,
+        "STR": 36,
+        "AGI": 24,
+        "LCK": 12,
+        "CRIT Rate": 15,
+        "ATK SPD": 27
+      },
+      "effects": [
+        {
+          "id": 53308,
+          "name": "Blazing Soul",
+          "text": "When attacking, there is a 5% chance to increase attack speed by 480 points for 10 seconds."
+        }
+      ],
+      "acquisition": "Craft.",
+      "description": "",
+      "raw": {
+        "id": 30384,
+        "name": "Blazing Soul",
+        "type": 25,
+        "typeName": "Gauntlets",
+        "level": 45,
+        "quality": 3,
+        "hands": 1,
+        "attackSpeed": 1.7,
+        "classes": [],
+        "icon": "https://eehorizon.com/game-assets/icons/item/w31303.png",
+        "stats": [
+          {
+            "key": "patk",
+            "value": 4014
+          },
+          {
+            "key": "matk",
+            "value": 2208
+          },
+          {
+            "key": "str",
+            "value": 36
+          },
+          {
+            "key": "agi",
+            "value": 24
+          },
+          {
+            "key": "lck",
+            "value": 12
+          },
+          {
+            "key": "crit",
+            "value": 15
+          },
+          {
+            "key": "atkSpd",
+            "value": 27
+          }
+        ],
+        "flags": [
+          "tradable",
+          "bindOnEquip",
+          "canUnbind",
+          "discardable",
+          "storable"
+        ],
+        "effects": [
+          {
+            "id": 53308,
+            "name": "Blazing Soul",
+            "text": "When attacking, there is a 5% chance to increase attack speed by 480 points for 10 seconds."
+          }
+        ],
+        "sourceURL": "https://eehorizon.com/api/v1/database/items/30384?lang=en",
+        "partialTranscription": true
+      }
+    },
+    {
+      "id": "30375",
+      "name": "Nail Skull Gauntlets",
+      "level": 40,
+      "quality": 3,
+      "type": "Gauntlets",
+      "type_id": 25,
+      "slot": "weapon",
+      "source": "JSON Horizon",
+      "classes": [],
+      "stats": {
+        "P-ATK": 3368,
+        "M-ATK": 1853,
+        "STR": 32,
+        "AGI": 21,
+        "LCK": 11,
+        "ACC": 25,
+        "CRIT Rate": 13
+      },
+      "effects": [
+        {
+          "id": 53299,
+          "name": "Nail Skull Gauntlets",
+          "text": "Attacks deal Fire damage +35 points."
+        }
+      ],
+      "acquisition": "Craft.",
+      "description": "",
+      "raw": {
+        "id": 30375,
+        "name": "Nail Skull Gauntlets",
+        "type": 25,
+        "typeName": "Gauntlets",
+        "level": 40,
+        "quality": 3,
+        "hands": 1,
+        "attackSpeed": 1.7,
+        "classes": [],
+        "icon": "https://eehorizon.com/game-assets/icons/item/w31401.png",
+        "stats": [
+          {
+            "key": "patk",
+            "value": 3368
+          },
+          {
+            "key": "matk",
+            "value": 1853
+          },
+          {
+            "key": "str",
+            "value": 32
+          },
+          {
+            "key": "agi",
+            "value": 21
+          },
+          {
+            "key": "lck",
+            "value": 11
+          },
+          {
+            "key": "acc",
+            "value": 25
+          },
+          {
+            "key": "crit",
+            "value": 13
+          }
+        ],
+        "flags": [
+          "tradable",
+          "bindOnEquip",
+          "canUnbind",
+          "discardable",
+          "storable"
+        ],
+        "effects": [
+          {
+            "id": 53299,
+            "name": "Nail Skull Gauntlets",
+            "text": "Attacks deal Fire damage +35 points."
+          }
+        ],
+        "sourceURL": "https://eehorizon.com/api/v1/database/items/30375?lang=en",
+        "partialTranscription": true
+      }
+    },
+    {
+      "id": "30383",
+      "name": "Turbine Energy Ripsaw",
+      "level": 40,
+      "quality": 3,
+      "type": "Gauntlets",
+      "type_id": 25,
+      "slot": "weapon",
+      "source": "JSON Horizon",
+      "classes": [],
+      "stats": {
+        "P-ATK": 3368,
+        "M-ATK": 1853,
+        "STR": 32,
+        "AGI": 21,
+        "LCK": 11,
+        "CRIT Rate": 13,
+        "ATK SPD": 25
+      },
+      "effects": [
+        {
+          "id": 53307,
+          "name": "Turbine Energy Ripsaw",
+          "text": "When attacking, there is a 5% chance to increase attack speed by 432 points for 10 seconds."
+        }
+      ],
+      "acquisition": "Craft.",
+      "description": "",
+      "raw": {
+        "id": 30383,
+        "name": "Turbine Energy Ripsaw",
+        "type": 25,
+        "typeName": "Gauntlets",
+        "level": 40,
+        "quality": 3,
+        "hands": 1,
+        "attackSpeed": 1.7,
+        "classes": [],
+        "icon": "https://eehorizon.com/game-assets/icons/item/w31301.png",
+        "stats": [
+          {
+            "key": "patk",
+            "value": 3368
+          },
+          {
+            "key": "matk",
+            "value": 1853
+          },
+          {
+            "key": "str",
+            "value": 32
+          },
+          {
+            "key": "agi",
+            "value": 21
+          },
+          {
+            "key": "lck",
+            "value": 11
+          },
+          {
+            "key": "crit",
+            "value": 13
+          },
+          {
+            "key": "atkSpd",
+            "value": 25
+          }
+        ],
+        "flags": [
+          "tradable",
+          "bindOnEquip",
+          "canUnbind",
+          "discardable",
+          "storable"
+        ],
+        "effects": [
+          {
+            "id": 53307,
+            "name": "Turbine Energy Ripsaw",
+            "text": "When attacking, there is a 5% chance to increase attack speed by 432 points for 10 seconds."
+          }
+        ],
+        "sourceURL": "https://eehorizon.com/api/v1/database/items/30383?lang=en",
+        "partialTranscription": true
+      }
+    },
+    {
+      "id": "37031",
+      "name": "For Glove Manufacture Appearance",
+      "level": 0,
+      "quality": 3,
+      "type": "Gauntlets",
+      "type_id": 25,
+      "slot": "special",
+      "source": "JSON Horizon",
+      "classes": [],
+      "stats": {
+        "P-ATK": 3368,
+        "M-ATK": 1853,
+        "STR": 32,
+        "AGI": 21,
+        "LCK": 11,
+        "ACC": 25,
+        "CRIT Rate": 13
+      },
+      "effects": [],
+      "acquisition": "No acquisition listed; appearance manufacturing item.",
+      "description": "No acquisition listed; appearance manufacturing item.",
+      "raw": {
+        "id": 37031,
+        "name": "For Glove Manufacture Appearance",
+        "type": 25,
+        "typeName": "Gauntlets",
+        "level": 0,
+        "quality": 3,
+        "hands": 1,
+        "attackSpeed": 1.7,
+        "classes": [],
+        "icon": "https://eehorizon.com/game-assets/icons/item/w32901.png",
+        "stats": [
+          {
+            "key": "patk",
+            "value": 3368
+          },
+          {
+            "key": "matk",
+            "value": 1853
+          },
+          {
+            "key": "str",
+            "value": 32
+          },
+          {
+            "key": "agi",
+            "value": 21
+          },
+          {
+            "key": "lck",
+            "value": 11
+          },
+          {
+            "key": "acc",
+            "value": 25
+          },
+          {
+            "key": "crit",
+            "value": 13
+          }
+        ],
+        "flags": [
+          "tradable",
+          "bindOnEquip",
+          "canUnbind",
+          "discardable",
+          "storable"
+        ],
+        "effects": [],
+        "sourceURL": "https://eehorizon.com/api/v1/database/items/37031?lang=en",
+        "partialTranscription": true
+      }
+    },
+    {
+      "id": "32062",
+      "name": "Fang Beast Leader",
+      "level": 60,
+      "quality": 1,
+      "type": "Gauntlets",
+      "type_id": 25,
+      "slot": "weapon",
+      "source": "JSON Horizon",
+      "classes": [],
+      "stats": {
+        "P-ATK": 5176,
+        "M-ATK": 2847
+      },
+      "effects": [],
+      "acquisition": "10 monster sources listed.",
+      "description": "",
+      "raw": {
+        "id": 32062,
+        "name": "Fang Beast Leader",
+        "type": 25,
+        "typeName": "Gauntlets",
+        "level": 60,
+        "quality": 1,
+        "hands": 1,
+        "attackSpeed": 1.7,
+        "classes": [],
+        "icon": "https://eehorizon.com/game-assets/icons/item/w31603.png",
+        "stats": [
+          {
+            "key": "patk",
+            "value": 5176
+          },
+          {
+            "key": "matk",
+            "value": 2847
+          }
+        ],
+        "flags": [
+          "tradable",
+          "bindOnEquip",
+          "canUnbind",
+          "discardable",
+          "storable",
+          "combineable"
+        ],
+        "effects": [],
+        "sourceURL": "https://eehorizon.com/api/v1/database/items/32062?lang=en",
+        "partialTranscription": true
+      }
+    },
+    {
+      "id": "32061",
+      "name": "Sharp Blade Bracers",
+      "level": 55,
+      "quality": 1,
+      "type": "Gauntlets",
+      "type_id": 25,
+      "slot": "weapon",
+      "source": "JSON Horizon",
+      "classes": [],
+      "stats": {
+        "P-ATK": 4531,
+        "M-ATK": 2492
+      },
+      "effects": [],
+      "acquisition": "38 monster sources listed.",
+      "description": "",
+      "raw": {
+        "id": 32061,
+        "name": "Sharp Blade Bracers",
+        "type": 25,
+        "typeName": "Gauntlets",
+        "level": 55,
+        "quality": 1,
+        "hands": 1,
+        "attackSpeed": 1.7,
+        "classes": [],
+        "icon": "https://eehorizon.com/game-assets/icons/item/w31505.png",
+        "stats": [
+          {
+            "key": "patk",
+            "value": 4531
+          },
+          {
+            "key": "matk",
+            "value": 2492
+          }
+        ],
+        "flags": [
+          "tradable",
+          "bindOnEquip",
+          "canUnbind",
+          "discardable",
+          "storable",
+          "combineable"
+        ],
+        "effects": [],
+        "sourceURL": "https://eehorizon.com/api/v1/database/items/32061?lang=en",
+        "partialTranscription": true
+      }
+    },
+    {
+      "id": "32060",
+      "name": "Flame Steel Cestus",
+      "level": 50,
+      "quality": 1,
+      "type": "Gauntlets",
+      "type_id": 25,
+      "slot": "weapon",
+      "source": "JSON Horizon",
+      "classes": [],
+      "stats": {
+        "P-ATK": 3920,
+        "M-ATK": 2156
+      },
+      "effects": [],
+      "acquisition": "18 monster sources listed.",
+      "description": "",
+      "raw": {
+        "id": 32060,
+        "name": "Flame Steel Cestus",
+        "type": 25,
+        "typeName": "Gauntlets",
+        "level": 50,
+        "quality": 1,
+        "hands": 1,
+        "attackSpeed": 1.7,
+        "classes": [],
+        "icon": "https://eehorizon.com/game-assets/icons/item/w31303.png",
+        "stats": [
+          {
+            "key": "patk",
+            "value": 3920
+          },
+          {
+            "key": "matk",
+            "value": 2156
+          }
+        ],
+        "flags": [
+          "tradable",
+          "bindOnEquip",
+          "canUnbind",
+          "discardable",
+          "storable",
+          "combineable"
+        ],
+        "effects": [],
+        "sourceURL": "https://eehorizon.com/api/v1/database/items/32060?lang=en",
+        "partialTranscription": true
+      }
+    },
+    {
+      "id": "32059",
+      "name": "Cone Fist",
+      "level": 45,
+      "quality": 1,
+      "type": "Gauntlets",
+      "type_id": 25,
+      "slot": "weapon",
+      "source": "JSON Horizon",
+      "classes": [],
+      "stats": {
+        "P-ATK": 3345,
+        "M-ATK": 1840
+      },
+      "effects": [],
+      "acquisition": "9 monster sources listed.",
+      "description": "",
+      "raw": {
+        "id": 32059,
+        "name": "Cone Fist",
+        "type": 25,
+        "typeName": "Gauntlets",
+        "level": 45,
+        "quality": 1,
+        "hands": 1,
+        "attackSpeed": 1.7,
+        "classes": [],
+        "icon": "https://eehorizon.com/game-assets/icons/item/w31401.png",
+        "stats": [
+          {
+            "key": "patk",
+            "value": 3345
+          },
+          {
+            "key": "matk",
+            "value": 1840
+          }
+        ],
+        "flags": [
+          "tradable",
+          "bindOnEquip",
+          "canUnbind",
+          "discardable",
+          "storable",
+          "combineable"
+        ],
+        "effects": [],
+        "sourceURL": "https://eehorizon.com/api/v1/database/items/32059?lang=en",
+        "partialTranscription": true
+      }
+    },
+    {
+      "id": "32058",
+      "name": "Impulse Cestus",
+      "level": 40,
+      "quality": 1,
+      "type": "Gauntlets",
+      "type_id": 25,
+      "slot": "weapon",
+      "source": "JSON Horizon",
+      "classes": [],
+      "stats": {
+        "P-ATK": 2807,
+        "M-ATK": 1544
+      },
+      "effects": [],
+      "acquisition": "4 monster sources listed.",
+      "description": "",
+      "raw": {
+        "id": 32058,
+        "name": "Impulse Cestus",
+        "type": 25,
+        "typeName": "Gauntlets",
+        "level": 40,
+        "quality": 1,
+        "hands": 1,
+        "attackSpeed": 1.7,
+        "classes": [],
+        "icon": "https://eehorizon.com/game-assets/icons/item/w31301.png",
+        "stats": [
+          {
+            "key": "patk",
+            "value": 2807
+          },
+          {
+            "key": "matk",
+            "value": 1544
+          }
+        ],
+        "flags": [
+          "tradable",
+          "bindOnEquip",
+          "canUnbind",
+          "discardable",
+          "storable",
+          "combineable"
+        ],
+        "effects": [],
+        "sourceURL": "https://eehorizon.com/api/v1/database/items/32058?lang=en",
+        "partialTranscription": true
+      }
+    }
+  ],
+  "classes": [
+    {
+      "id": "9",
+      "name": "Martial Artist",
+      "raw": {
+        "id": 9,
+        "name": "Martial Artist",
+        "icon": "https://eehorizon.com/game-assets/icons/class/j017.png",
+        "description": "Martial Artists train fervently, conditioning their bodies to be the only weapon they'll ever need.",
+        "tree": {
+          "name": "Martial Arts",
+          "text": "The study of Martial Arts builds astounding strength and agility and enables one to easily break enemies' defenses. Practicioners can channel their chi to repel attacks or focus chi to deliver critical hits."
+        },
+        "armor": 2,
+        "armorPieces": [
+          {
+            "id": 2,
+            "name": "Light head armor"
+          },
+          {
+            "id": 5,
+            "name": "Light body armor"
+          },
+          {
+            "id": 8,
+            "name": "Light waist armor"
+          },
+          {
+            "id": 11,
+            "name": "Light hands armor"
+          },
+          {
+            "id": 14,
+            "name": "Light legs armor"
+          }
+        ],
+        "gear": {
+          "armorSets": [
+            {
+              "id": 17,
+              "name": "Cleaver Set",
+              "level": 23,
+              "quality": 3,
+              "pieces": 5,
+              "sources": [
+                "craft"
+              ]
+            },
+            {
+              "id": 25,
+              "name": "Shadow Set",
+              "level": 23,
+              "quality": 3,
+              "pieces": 5,
+              "sources": [
+                "craft"
+              ]
+            },
+            {
+              "id": 188,
+              "name": "Growth Leather Set Eff.",
+              "level": 31,
+              "quality": 4,
+              "pieces": 5,
+              "sources": [
+                "chest"
+              ]
+            },
+            {
+              "id": 18,
+              "name": "Wild Flame Set",
+              "level": 33,
+              "quality": 3,
+              "pieces": 5,
+              "sources": [
+                "craft"
+              ]
+            },
+            {
+              "id": 26,
+              "name": "Fire Lizard Set",
+              "level": 33,
+              "quality": 3,
+              "pieces": 5,
+              "sources": [
+                "craft"
+              ]
+            },
+            {
+              "id": 19,
+              "name": "White Wolf Set",
+              "level": 43,
+              "quality": 3,
+              "pieces": 5,
+              "sources": [
+                "craft"
+              ]
+            },
+            {
+              "id": 27,
+              "name": "Nature's Power Set",
+              "level": 43,
+              "quality": 3,
+              "pieces": 5,
+              "sources": [
+                "craft"
+              ]
+            },
+            {
+              "id": 55,
+              "name": "Tracker Set",
+              "level": 43,
+              "quality": 3,
+              "pieces": 5,
+              "sources": [
+                "shop"
+              ]
+            },
+            {
+              "id": 61,
+              "name": "Dancing Heart Set",
+              "level": 43,
+              "quality": 3,
+              "pieces": 5,
+              "sources": [
+                "chest"
+              ]
+            },
+            {
+              "id": 67,
+              "name": "Life Prayer Set",
+              "level": 43,
+              "quality": 3,
+              "pieces": 5,
+              "sources": [
+                "chest"
+              ]
+            },
+            {
+              "id": 20,
+              "name": "Bloody Knife Set",
+              "level": 48,
+              "quality": 3,
+              "pieces": 5,
+              "sources": [
+                "craft"
+              ]
+            },
+            {
+              "id": 28,
+              "name": "Rebel Set",
+              "level": 48,
+              "quality": 3,
+              "pieces": 5,
+              "sources": [
+                "craft"
+              ]
+            },
+            {
+              "id": 56,
+              "name": "Secret Claw Set",
+              "level": 48,
+              "quality": 3,
+              "pieces": 5,
+              "sources": [
+                "shop"
+              ]
+            },
+            {
+              "id": 62,
+              "name": "Storm Flame Set",
+              "level": 48,
+              "quality": 3,
+              "pieces": 5,
+              "sources": [
+                "chest"
+              ]
+            },
+            {
+              "id": 68,
+              "name": "Sunrise Set",
+              "level": 48,
+              "quality": 3,
+              "pieces": 5,
+              "sources": [
+                "chest"
+              ]
+            },
+            {
+              "id": 287,
+              "name": "Temple Knights - First Dawn",
+              "level": 50,
+              "quality": 5,
+              "pieces": 5,
+              "sources": [
+                "chest"
+              ]
+            },
+            {
+              "id": 193,
+              "name": "Flame Eagle - Clandestine Claw",
+              "level": 50,
+              "quality": 3,
+              "pieces": 5,
+              "sources": [
+                "craft"
+              ]
+            },
+            {
+              "id": 196,
+              "name": "Flame Eagle - Tempest Furyblaze",
+              "level": 50,
+              "quality": 3,
+              "pieces": 5,
+              "sources": [
+                "craft"
+              ]
+            },
+            {
+              "id": 197,
+              "name": "Flame Eagle - Sunrise",
+              "level": 50,
+              "quality": 3,
+              "pieces": 5,
+              "sources": [
+                "craft"
+              ]
+            },
+            {
+              "id": 21,
+              "name": "Vainglorious Set",
+              "level": 53,
+              "quality": 3,
+              "pieces": 5,
+              "sources": [
+                "craft"
+              ]
+            },
+            {
+              "id": 29,
+              "name": "Elemental Hunt Set",
+              "level": 53,
+              "quality": 3,
+              "pieces": 5,
+              "sources": [
+                "craft"
+              ]
+            },
+            {
+              "id": 57,
+              "name": "Sojourn Set",
+              "level": 53,
+              "quality": 3,
+              "pieces": 5,
+              "sources": [
+                "shop"
+              ]
+            },
+            {
+              "id": 63,
+              "name": "Party Spirit Set",
+              "level": 53,
+              "quality": 3,
+              "pieces": 5,
+              "sources": [
+                "chest"
+              ]
+            },
+            {
+              "id": 69,
+              "name": "Iron Mind Set",
+              "level": 53,
+              "quality": 3,
+              "pieces": 5,
+              "sources": [
+                "chest"
+              ]
+            },
+            {
+              "id": 22,
+              "name": "Wyrmfang Set",
+              "level": 58,
+              "quality": 3,
+              "pieces": 5,
+              "sources": [
+                "craft"
+              ]
+            },
+            {
+              "id": 30,
+              "name": "Dark Wing Set",
+              "level": 58,
+              "quality": 3,
+              "pieces": 5,
+              "sources": [
+                "craft"
+              ]
+            },
+            {
+              "id": 58,
+              "name": "Deadly Breath Set",
+              "level": 58,
+              "quality": 3,
+              "pieces": 5,
+              "sources": [
+                "shop"
+              ]
+            },
+            {
+              "id": 64,
+              "name": "Magic Twitter Set",
+              "level": 58,
+              "quality": 3,
+              "pieces": 5,
+              "sources": [
+                "chest"
+              ]
+            },
+            {
+              "id": 70,
+              "name": "Redemption Set",
+              "level": 58,
+              "quality": 3,
+              "pieces": 5,
+              "sources": [
+                "chest"
+              ]
+            },
+            {
+              "id": 24,
+              "name": "Doomsday Set",
+              "level": 60,
+              "quality": 5,
+              "pieces": 5,
+              "sources": [
+                "craft",
+                "drop"
+              ]
+            },
+            {
+              "id": 32,
+              "name": "Savage Root Set",
+              "level": 60,
+              "quality": 5,
+              "pieces": 5,
+              "sources": [
+                "craft"
+              ]
+            },
+            {
+              "id": 60,
+              "name": "Sean Storm Set",
+              "level": 60,
+              "quality": 5,
+              "pieces": 5,
+              "sources": [
+                "craft",
+                "drop"
+              ]
+            },
+            {
+              "id": 66,
+              "name": "Star Rule Set",
+              "level": 60,
+              "quality": 5,
+              "pieces": 5,
+              "sources": [
+                "craft",
+                "quest"
+              ]
+            },
+            {
+              "id": 72,
+              "name": "Miracle Set",
+              "level": 60,
+              "quality": 5,
+              "pieces": 5,
+              "sources": [
+                "craft"
+              ]
+            },
+            {
+              "id": 290,
+              "name": "Temple Knights - Doomsday",
+              "level": 60,
+              "quality": 5,
+              "pieces": 5,
+              "sources": [
+                "chest"
+              ]
+            },
+            {
+              "id": 23,
+              "name": "Jormungand Set",
+              "level": 60,
+              "quality": 3,
+              "pieces": 5,
+              "sources": [
+                "craft"
+              ]
+            },
+            {
+              "id": 31,
+              "name": "Savage Shell Set",
+              "level": 60,
+              "quality": 3,
+              "pieces": 5,
+              "sources": [
+                "craft"
+              ]
+            },
+            {
+              "id": 59,
+              "name": "Cruel Sean Set",
+              "level": 60,
+              "quality": 3,
+              "pieces": 5,
+              "sources": [
+                "shop"
+              ]
+            },
+            {
+              "id": 65,
+              "name": "Starlight Power Set",
+              "level": 60,
+              "quality": 3,
+              "pieces": 5,
+              "sources": [
+                "chest"
+              ]
+            },
+            {
+              "id": 71,
+              "name": "Miracle Healing Set",
+              "level": 60,
+              "quality": 3,
+              "pieces": 5,
+              "sources": [
+                "chest"
+              ]
+            },
+            {
+              "id": 194,
+              "name": "Flame Eagle - Peryn Storm",
+              "level": 60,
+              "quality": 3,
+              "pieces": 5,
+              "sources": [
+                "craft"
+              ]
+            },
+            {
+              "id": 198,
+              "name": "Flame Eagle - Star Rule",
+              "level": 60,
+              "quality": 3,
+              "pieces": 5,
+              "sources": [
+                "craft"
+              ]
+            },
+            {
+              "id": 199,
+              "name": "Flame Eagle - Miracle Circle",
+              "level": 60,
+              "quality": 3,
+              "pieces": 5,
+              "sources": [
+                "craft"
+              ]
+            }
+          ],
+          "weapons": [
+            {
+              "type": {
+                "id": 25,
+                "name": "Gauntlets"
+              },
+              "items": [
+                {
+                  "id": 65025,
+                  "name": "Devourer's Fists Horizon",
+                  "icon": "https://eehorizon.com/game-assets/icons/item/wh2501.png",
+                  "quality": 8,
+                  "level": 60,
+                  "attack": 7246,
+                  "sources": [
+                    "craft"
+                  ]
+                },
+                {
+                  "id": 26374,
+                  "name": "Temple Knights- Mutation",
+                  "icon": "https://eehorizon.com/game-assets/icons/item/w31602.png",
+                  "quality": 5,
+                  "level": 60,
+                  "attack": 7246,
+                  "sources": [
+                    "chest"
+                  ]
+                },
+                {
+                  "id": 30382,
+                  "name": "Mutation",
+                  "icon": "https://eehorizon.com/game-assets/icons/item/w31602.png",
+                  "quality": 5,
+                  "level": 60,
+                  "attack": 7246,
+                  "sources": [
+                    "craft",
+                    "drop"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": {
+                "id": 26,
+                "name": "Metal Club"
+              },
+              "items": [
+                {
+                  "id": 65026,
+                  "name": "Ivory Bastion Horizon",
+                  "icon": "https://eehorizon.com/game-assets/icons/item/wh2601.png",
+                  "quality": 8,
+                  "level": 60,
+                  "attack": 7525,
+                  "sources": [
+                    "craft"
+                  ]
+                },
+                {
+                  "id": 65067,
+                  "name": "Brawler Mace Horizon",
+                  "icon": "https://eehorizon.com/game-assets/icons/item/wh4301.png",
+                  "quality": 8,
+                  "level": 60,
+                  "attack": 7525,
+                  "sources": [
+                    "craft"
+                  ]
+                },
+                {
+                  "id": 26375,
+                  "name": "Temple Knights- Star Torch",
+                  "icon": "https://eehorizon.com/game-assets/icons/item/w31106.png",
+                  "quality": 5,
+                  "level": 60,
+                  "attack": 7525,
+                  "sources": [
+                    "chest"
+                  ]
+                }
+              ]
+            }
+          ],
+          "others": [
+            {
+              "type": {
+                "id": 16,
+                "name": "Cloak"
+              },
+              "tiers": [
+                {
+                  "min": 21,
+                  "max": 30,
+                  "count": 1,
+                  "quality": 2
+                },
+                {
+                  "min": 31,
+                  "max": 40,
+                  "count": 18,
+                  "quality": 4
+                },
+                {
+                  "min": 41,
+                  "max": 50,
+                  "count": 32,
+                  "quality": 5
+                },
+                {
+                  "min": 51,
+                  "max": 60,
+                  "count": 54,
+                  "quality": 8
+                }
+              ]
+            },
+            {
+              "type": {
+                "id": 38,
+                "name": "Necklace"
+              },
+              "tiers": [
+                {
+                  "min": 1,
+                  "max": 10,
+                  "count": 2,
+                  "quality": 4
+                },
+                {
+                  "min": 11,
+                  "max": 20,
+                  "count": 9,
+                  "quality": 4
+                },
+                {
+                  "min": 21,
+                  "max": 30,
+                  "count": 9,
+                  "quality": 4
+                },
+                {
+                  "min": 31,
+                  "max": 40,
+                  "count": 13,
+                  "quality": 4
+                },
+                {
+                  "min": 41,
+                  "max": 50,
+                  "count": 28,
+                  "quality": 5
+                },
+                {
+                  "min": 51,
+                  "max": 60,
+                  "count": 50,
+                  "quality": 8
+                }
+              ]
+            },
+            {
+              "type": {
+                "id": 39,
+                "name": "Ring"
+              },
+              "tiers": [
+                {
+                  "min": 1,
+                  "max": 10,
+                  "count": 10,
+                  "quality": 4
+                },
+                {
+                  "min": 11,
+                  "max": 20,
+                  "count": 18,
+                  "quality": 4
+                },
+                {
+                  "min": 21,
+                  "max": 30,
+                  "count": 14,
+                  "quality": 4
+                },
+                {
+                  "min": 31,
+                  "max": 40,
+                  "count": 21,
+                  "quality": 4
+                },
+                {
+                  "min": 41,
+                  "max": 50,
+                  "count": 33,
+                  "quality": 5
+                },
+                {
+                  "min": 51,
+                  "max": 60,
+                  "count": 58,
+                  "quality": 8
+                }
+              ]
+            },
+            {
+              "type": {
+                "id": 40,
+                "name": "Loot"
+              },
+              "tiers": [
+                {
+                  "min": 1,
+                  "max": 10,
+                  "count": 7,
+                  "quality": 5
+                },
+                {
+                  "min": 11,
+                  "max": 20,
+                  "count": 9,
+                  "quality": 5
+                },
+                {
+                  "min": 21,
+                  "max": 30,
+                  "count": 15,
+                  "quality": 5
+                },
+                {
+                  "min": 31,
+                  "max": 40,
+                  "count": 16,
+                  "quality": 5
+                },
+                {
+                  "min": 41,
+                  "max": 50,
+                  "count": 37,
+                  "quality": 5
+                },
+                {
+                  "min": 51,
+                  "max": 60,
+                  "count": 87,
+                  "quality": 5
+                }
+              ]
+            }
+          ]
+        },
+        "weapons": [
+          {
+            "id": 25,
+            "name": "Gauntlets"
+          },
+          {
+            "id": 26,
+            "name": "Metal Club"
+          },
+          {
+            "id": 37,
+            "name": "Shield"
+          }
+        ],
+        "charLevel": 40,
+        "requires": {
+          "classes": [
+            {
+              "id": 5,
+              "name": "Thief",
+              "icon": "https://eehorizon.com/game-assets/icons/class/j015.png"
+            }
+          ],
+          "level": 25
+        },
+        "races": [
+          {
+            "race": 0,
+            "passives": [
+              {
+                "id": 50209,
+                "name": "Concussive Impact",
+                "icon": "https://eehorizon.com/game-assets/icons/skill/j524.png",
+                "classId": 9,
+                "className": "Martial Artist",
+                "level": 1,
+                "description": "Has a 2% chance to Stun an enemy for 3 seconds."
+              },
+              {
+                "id": 50210,
+                "name": "Cestus Expert",
+                "icon": "https://eehorizon.com/game-assets/icons/skill/j525.png",
+                "classId": 9,
+                "className": "Martial Artist",
+                "level": 1,
+                "description": "Increases P-ATK and M-ATK +15% when equipped with a Cestus."
+              },
+              {
+                "id": 50232,
+                "name": "Light Armor Mastery",
+                "icon": "https://eehorizon.com/game-assets/icons/skill/j577.png",
+                "level": 1,
+                "description": "Can wear Light Armor. Check equipment type in the armor's description."
+              },
+              {
+                "id": 50269,
+                "name": "Jewel Fusion",
+                "icon": "https://eehorizon.com/game-assets/icons/skill/j594.png",
+                "level": 1,
+                "description": "Capable of fusing various gems into advanced special materials.\n\nHuman only.\n(Unavailable)"
+              }
+            ],
+            "weapons": [
+              {
+                "id": 25,
+                "name": "Gauntlets"
+              }
+            ]
+          },
+          {
+            "race": 1,
+            "passives": [
+              {
+                "id": 50247,
+                "name": "Strong Build",
+                "icon": "https://eehorizon.com/game-assets/icons/skill/j583.png",
+                "classId": 9,
+                "className": "Martial Artist",
+                "level": 1,
+                "description": "Increases ATK SPD +10% when equipped with a 1H Blunt Weapon."
+              },
+              {
+                "id": 50248,
+                "name": "Cetus Expert",
+                "icon": "https://eehorizon.com/game-assets/icons/skill/j525.png",
+                "classId": 9,
+                "className": "Martial Artist",
+                "level": 1,
+                "description": "Increases P-ATK and M-ATK +15% when equipped with a cestus."
+              },
+              {
+                "id": 50232,
+                "name": "Light Armor Mastery",
+                "icon": "https://eehorizon.com/game-assets/icons/skill/j577.png",
+                "level": 1,
+                "description": "Can wear Light Armor. Check equipment type in the armor's description."
+              },
+              {
+                "id": 50270,
+                "name": "Engineering",
+                "icon": "https://eehorizon.com/game-assets/icons/skill/j595.png",
+                "level": 1,
+                "description": "Capable of producing machines with special uses.\nZumi only.\n(Unavailable)"
+              }
+            ],
+            "weapons": [
+              {
+                "id": 25,
+                "name": "Gauntlets"
+              }
+            ]
+          },
+          {
+            "race": 2,
+            "passives": [
+              {
+                "id": 50280,
+                "name": "Marsh Style",
+                "icon": "https://eehorizon.com/game-assets/icons/skill/j601.png",
+                "classId": 9,
+                "className": "Martial Artist",
+                "level": 1,
+                "description": "Increases Double Hit Rate +2%, but each strike deals less damage than the last."
+              },
+              {
+                "id": 50281,
+                "name": "Cestus Expert",
+                "icon": "https://eehorizon.com/game-assets/icons/skill/j525.png",
+                "classId": 9,
+                "className": "Martial Artist",
+                "level": 1,
+                "description": "Increases P-ATK and M-ATK +15% when equipped with a Cestus."
+              },
+              {
+                "id": 50232,
+                "name": "Light Armor Mastery",
+                "icon": "https://eehorizon.com/game-assets/icons/skill/j577.png",
+                "level": 1,
+                "description": "Can wear Light Armor. Check equipment type in the armor's description."
+              },
+              {
+                "id": 50271,
+                "name": "Alchemy",
+                "icon": "https://eehorizon.com/game-assets/icons/skill/j596.png",
+                "level": 1,
+                "description": "Use different raw materials in the alchemy process to create ground-breaking medicine. Only Anura know the secret."
+              }
+            ],
+            "weapons": [
+              {
+                "id": 25,
+                "name": "Gauntlets"
+              }
+            ]
+          },
+          {
+            "race": 3,
+            "passives": [
+              {
+                "id": 50314,
+                "name": "Way of Heavy Punch",
+                "icon": "https://eehorizon.com/game-assets/icons/skill/j626.png",
+                "classId": 9,
+                "className": "Martial Artist",
+                "level": 1,
+                "description": "Attacks have a 2% chance to grant Mundane effect on target, effective 6 seconds. Has no effect on Boss Monsters."
+              },
+              {
+                "id": 50315,
+                "name": "Cestus Expert",
+                "icon": "https://eehorizon.com/game-assets/icons/skill/j525.png",
+                "classId": 9,
+                "className": "Martial Artist",
+                "level": 1,
+                "description": "Increases P-ATK and M-ATK +15% when equipped with a Cestus."
+              },
+              {
+                "id": 50232,
+                "name": "Light Armor Mastery",
+                "icon": "https://eehorizon.com/game-assets/icons/skill/j577.png",
+                "level": 1,
+                "description": "Can wear Light Armor. Check equipment type in the armor's description."
+              },
+              {
+                "id": 50370,
+                "name": "Engraving Skill",
+                "icon": "https://eehorizon.com/game-assets/icons/skill/j652.png",
+                "level": 1,
+                "description": "Longtime scholars of ancient writings, Ursuns have a strong faith in the power of nature. They are able call on this power and lock it within enchanted glyphs using characters of the ancient languages. Ursun race only."
+              }
+            ],
+            "weapons": [
+              {
+                "id": 25,
+                "name": "Gauntlets"
+              }
+            ]
+          },
+          {
+            "race": 4,
+            "passives": [
+              {
+                "id": 50346,
+                "name": "Martial Art Talent",
+                "icon": "https://eehorizon.com/game-assets/icons/skill/j630.png",
+                "classId": 9,
+                "className": "Martial Artist",
+                "level": 1,
+                "description": "ACC +30%"
+              },
+              {
+                "id": 50347,
+                "name": "Cestus Expert",
+                "icon": "https://eehorizon.com/game-assets/icons/skill/j525.png",
+                "classId": 9,
+                "className": "Martial Artist",
+                "level": 1,
+                "description": "Increases P-ATK and M-ATK +15% when equipped with a Cestus."
+              },
+              {
+                "id": 50232,
+                "name": "Light Armor Mastery",
+                "icon": "https://eehorizon.com/game-assets/icons/skill/j577.png",
+                "level": 1,
+                "description": "Can wear Light Armor. Check equipment type in the armor's description."
+              },
+              {
+                "id": 50371,
+                "name": "Embroidery Skill",
+                "icon": "https://eehorizon.com/game-assets/icons/skill/j651.png",
+                "level": 1,
+                "description": "In the hands of a gifted craftsman with Embroidery skills, needle and thread can strengthen delicate clothing, improving not only the garment's look, but also raising the wearer's attributes. Halfkin race only."
+              }
+            ],
+            "weapons": [
+              {
+                "id": 25,
+                "name": "Gauntlets"
+              }
+            ]
+          }
+        ],
+        "skills": [
+          {
+            "id": 50064,
+            "name": "Collapsing Blow",
+            "icon": "https://eehorizon.com/game-assets/icons/skill/e0054.png",
+            "classId": 9,
+            "className": "Martial Artist",
+            "level": 15,
+            "description": "Cooldown: 4 seconds\nInstant\nDeals physical damage to an enemy and reduces the enemy's Block and Parry -15 points. Lasts 12 seconds."
+          },
+          {
+            "id": 50065,
+            "name": "Suppress",
+            "icon": "https://eehorizon.com/game-assets/icons/skill/e0055.png",
+            "classId": 9,
+            "className": "Martial Artist",
+            "level": 20,
+            "description": "Cooldown: 6 seconds\nInstant\nDeals physical damage to an enemy and increases the enemy's received CRIT DMG +100%. Lasts 4 seconds."
+          },
+          {
+            "id": 50066,
+            "name": "Charging Assault",
+            "icon": "https://eehorizon.com/game-assets/icons/skill/e0056.png",
+            "classId": 9,
+            "className": "Martial Artist",
+            "level": 25,
+            "description": "Cooldown: 8 seconds\nInstant\nDeals physical damage. Target charges an enemy and Stuns the enemy for 3 seconds."
+          },
+          {
+            "id": 50067,
+            "name": "Vajra Roars",
+            "icon": "https://eehorizon.com/game-assets/icons/skill/e0057.png",
+            "classId": 9,
+            "className": "Martial Artist",
+            "level": 40,
+            "description": "Cooldown: 60 seconds\nInstant\nReduces received P-DMG +2 points for 30 seconds and reflects 30% damage back to attacker."
+          },
+          {
+            "id": 50068,
+            "name": "Defender's Strength",
+            "icon": "https://eehorizon.com/game-assets/icons/skill/e0058.png",
+            "classId": 9,
+            "className": "Martial Artist",
+            "level": 10,
+            "description": "Cooldown: 60 seconds\nInstant\nSpell lasts 18 seconds. Each time you attack an enemy, increases your DEF +31 points and EVA +4 points for 10 seconds. Cannot stack with Incite."
+          },
+          {
+            "id": 50069,
+            "name": "Charge",
+            "icon": "https://eehorizon.com/game-assets/icons/skill/e0059.png",
+            "classId": 9,
+            "className": "Martial Artist",
+            "level": 5,
+            "description": "Cooldown: 60 seconds\nInstant\nLasts 18 seconds. Each time you attack an enemy, increases your ATK +22 and ATK SPD +7 points for 10 seconds. Cannot stack with Defender's Strength."
+          },
+          {
+            "id": 50070,
+            "name": "Spirit Scar",
+            "icon": "https://eehorizon.com/game-assets/icons/skill/e0060.png",
+            "classId": 9,
+            "className": "Martial Artist",
+            "level": 30,
+            "description": "Cooldown: 20 seconds\nInstant\nDeals physical damage to an enemy and randomly removes one buff. The enemy cannot be healed for 6 seconds.\nNo effect on boss monsters."
+          },
+          {
+            "id": 50160,
+            "name": "Energy Control",
+            "icon": "https://eehorizon.com/game-assets/icons/skill/e0257.png",
+            "classId": 9,
+            "className": "Martial Artist",
+            "level": 50,
+            "description": "Cooldown: 30 seconds\nInstant\nReceives HP +16 points every second for 12 seconds and reduces Move SPD -30%. Effect ends if you attack."
+          },
+          {
+            "id": 50159,
+            "name": "Persistent Intent",
+            "icon": "https://eehorizon.com/game-assets/icons/skill/e0256.png",
+            "classId": 9,
+            "className": "Martial Artist",
+            "level": 60,
+            "description": "Cooldown: 30 seconds\nInstant\nFor 12 seconds, ACC +14 and EVA +8. Not affected by Immobilized status."
+          }
+        ],
+        "talents": [
+          [
+            {
+              "id": 52610,
+              "name": "Art of Boxing",
+              "icon": "https://eehorizon.com/game-assets/icons/skill/e0169.png",
+              "tier": 0,
+              "max": 20,
+              "points": 0,
+              "text": "For each level up, when equipped with a Cestus, the weapon's ATK & M-ATK +1%\n\n\"Punch up your punches with smashing results!\""
+            },
+            {
+              "id": 52605,
+              "name": "Martial Art",
+              "icon": "https://eehorizon.com/game-assets/icons/skill/e0164.png",
+              "tier": 1,
+              "max": 20,
+              "points": 0,
+              "text": "For each level up, CRIT Rate +1%\n\n\"Switching up your martial art styles all the time, your enemies never know where the next strike will come from.\""
+            },
+            {
+              "id": 54744,
+              "name": "God of War",
+              "icon": "https://eehorizon.com/game-assets/icons/skill/e0328.png",
+              "tier": 2,
+              "max": 5,
+              "points": 0,
+              "text": "For each level up, DMG from Charging Assault +3%\n\n\"Suppress the enemy with chi, and deliver a crushing impact once there is an openning.\"",
+              "requires": {
+                "id": 52605,
+                "name": "Martial Art",
+                "level": 10
+              }
+            },
+            {
+              "id": 54753,
+              "name": "Adjusted Pace",
+              "icon": "https://eehorizon.com/game-assets/icons/skill/e0337.png",
+              "tier": 4,
+              "max": 10,
+              "points": 20,
+              "text": "For each level up, all EVA +1%\n\n\"Adjust the rhyme of movement\""
+            },
+            {
+              "id": 54746,
+              "name": "Defense Technique",
+              "icon": "https://eehorizon.com/game-assets/icons/skill/e0330.png",
+              "tier": 5,
+              "max": 1,
+              "points": 25,
+              "text": "When using Defenders Strength, DEF & EVA bonuses +10%\n\n\"Open up the body's acupuncture points to stimulate your natural defensive ability.\"",
+              "requires": {
+                "id": 54753,
+                "name": "Adjusted Pace",
+                "level": 5
+              }
+            }
+          ],
+          [
+            {
+              "id": 52608,
+              "name": "Physical Martial Art",
+              "icon": "https://eehorizon.com/game-assets/icons/skill/e0167.png",
+              "tier": 0,
+              "max": 20,
+              "points": 0,
+              "text": "For each level up, Max HP +1%\n\n\"You've broken your own boundaries, and taught yourself how to survive.\""
+            },
+            {
+              "id": 54747,
+              "name": "Charging Technique",
+              "icon": "https://eehorizon.com/game-assets/icons/skill/e0331.png",
+              "tier": 1,
+              "max": 1,
+              "points": 0,
+              "text": "When using Charge, ATK & ATK SPD bonuses +10%\n\n\"Open up the body's acupuncture points to stimulate your natural offensive ability.\"",
+              "requires": {
+                "id": 52608,
+                "name": "Physical Martial Art",
+                "level": 10
+              }
+            },
+            {
+              "id": 52607,
+              "name": "Silky Soft",
+              "icon": "https://eehorizon.com/game-assets/icons/skill/e0166.png",
+              "tier": 2,
+              "max": 20,
+              "points": 0,
+              "text": "For each level up, DEF +1%\n\n\"Move through the air like flying silk to avoid being hit.\""
+            },
+            {
+              "id": 54745,
+              "name": "Strength Technique",
+              "icon": "https://eehorizon.com/game-assets/icons/skill/e0329.png",
+              "tier": 4,
+              "max": 1,
+              "points": 20,
+              "text": "When using Vajra Roar, P-DMG received reduced by an additional 20%, reflected DMG +20%\n\n\"Muscle and chi - both can turn aside an enemy's attacks.\"",
+              "requires": {
+                "id": 52607,
+                "name": "Silky Soft",
+                "level": 10
+              }
+            },
+            {
+              "id": 54752,
+              "name": "Aikido",
+              "icon": "https://eehorizon.com/game-assets/icons/skill/e0336.png",
+              "tier": 5,
+              "max": 10,
+              "points": 25,
+              "text": "For each level up, CRIT DMG received -1%\n\n\"Balance the power of Ying and Yan.\""
+            },
+            {
+              "id": 54749,
+              "name": "One Mind",
+              "icon": "https://eehorizon.com/game-assets/icons/skill/e0333.png",
+              "tier": 6,
+              "max": 1,
+              "points": 30,
+              "text": "When using Persistent Intent, ACC & EVA bonuses +20%, duration +2 sec.\n\n\"Mind and body exist separately, but should act as one.\"",
+              "requires": {
+                "id": 54752,
+                "name": "Aikido",
+                "level": 5
+              }
+            },
+            {
+              "id": 54750,
+              "name": "Controlled Breathing",
+              "icon": "https://eehorizon.com/game-assets/icons/skill/e0334.png",
+              "tier": 7,
+              "max": 1,
+              "points": 35,
+              "text": "When using Energy Control, HP Regen. +20% each second, Slow effect -20%\n\n\"At the intersection of heart, body, and soul, the greatest healing occurrs.\""
+            }
+          ],
+          [
+            {
+              "id": 52606,
+              "name": "Rock Hard",
+              "icon": "https://eehorizon.com/game-assets/icons/skill/e0165.png",
+              "tier": 0,
+              "max": 20,
+              "points": 0,
+              "text": "For each level up, CRIT DMG+2%\n\n\"Powerful attacks can shatter the enemy's defenses.\""
+            },
+            {
+              "id": 54742,
+              "name": "Strike Weakness",
+              "icon": "https://eehorizon.com/game-assets/icons/skill/e0326.png",
+              "tier": 1,
+              "max": 5,
+              "points": 0,
+              "text": "For each level up, DMG from Collapsing Blow +3%\n\n\"Observe the enemy's movements and attack their weak points with everything you can muster.\"",
+              "requires": {
+                "id": 52606,
+                "name": "Rock Hard",
+                "level": 10
+              }
+            },
+            {
+              "id": 52609,
+              "name": "Martial Art Mind Game",
+              "icon": "https://eehorizon.com/game-assets/icons/skill/e0168.png",
+              "tier": 2,
+              "max": 20,
+              "points": 0,
+              "text": "For each level up, ACC +2%\n\n\"Your focused mind gives you a 6th sense for hitting weak points.\""
+            },
+            {
+              "id": 54743,
+              "name": "Fierce Power",
+              "icon": "https://eehorizon.com/game-assets/icons/skill/e0327.png",
+              "tier": 3,
+              "max": 5,
+              "points": 15,
+              "text": "For each level up, DMG caused Suppress +3%\n\n\"Circulate your inner strength within your body in order to scare off the enemy.\"",
+              "requires": {
+                "id": 52609,
+                "name": "Martial Art Mind Game",
+                "level": 10
+              }
+            },
+            {
+              "id": 54751,
+              "name": "Fightning Technique",
+              "icon": "https://eehorizon.com/game-assets/icons/skill/e0335.png",
+              "tier": 6,
+              "max": 10,
+              "points": 30,
+              "text": "For each level up, STR +1%\n\n\"It's time to puuuuump. Youuuu. Uuuup!\""
+            },
+            {
+              "id": 54748,
+              "name": "Power and Mind",
+              "icon": "https://eehorizon.com/game-assets/icons/skill/e0332.png",
+              "tier": 7,
+              "max": 5,
+              "points": 35,
+              "text": "For each level up, DMG from Spirit Scar +2%\n\n\"Win the fight by first taking control of it.\"",
+              "requires": {
+                "id": 54751,
+                "name": "Fightning Technique",
+                "level": 5
+              }
+            }
+          ]
+        ],
+        "expertise": [
+          {
+            "level": 5,
+            "stats": [
+              {
+                "key": "hp",
+                "value": 30
+              },
+              {
+                "key": "patk",
+                "value": 47
+              }
+            ]
+          },
+          {
+            "level": 10,
+            "stats": [
+              {
+                "key": "hp",
+                "value": 46
+              },
+              {
+                "key": "patk",
+                "value": 78
+              }
+            ]
+          },
+          {
+            "level": 15,
+            "stats": [
+              {
+                "key": "hp",
+                "value": 62
+              },
+              {
+                "key": "patk",
+                "value": 109
+              }
+            ]
+          },
+          {
+            "level": 20,
+            "stats": [
+              {
+                "key": "hp",
+                "value": 78
+              },
+              {
+                "key": "patk",
+                "value": 140
+              }
+            ]
+          },
+          {
+            "level": 25,
+            "stats": [
+              {
+                "key": "hp",
+                "value": 94
+              },
+              {
+                "key": "patk",
+                "value": 171
+              }
+            ]
+          },
+          {
+            "level": 30,
+            "stats": [
+              {
+                "key": "hp",
+                "value": 110
+              },
+              {
+                "key": "patk",
+                "value": 202
+              }
+            ]
+          },
+          {
+            "level": 35,
+            "stats": [
+              {
+                "key": "hp",
+                "value": 126
+              },
+              {
+                "key": "patk",
+                "value": 233
+              }
+            ]
+          },
+          {
+            "level": 40,
+            "stats": [
+              {
+                "key": "hp",
+                "value": 142
+              },
+              {
+                "key": "patk",
+                "value": 264
+              }
+            ]
+          },
+          {
+            "level": 45,
+            "stats": [
+              {
+                "key": "hp",
+                "value": 158
+              },
+              {
+                "key": "patk",
+                "value": 295
+              }
+            ]
+          },
+          {
+            "level": 50,
+            "stats": [
+              {
+                "key": "hp",
+                "value": 190
+              },
+              {
+                "key": "patk",
+                "value": 357
+              }
+            ]
+          },
+          {
+            "level": 55,
+            "stats": [
+              {
+                "key": "hp",
+                "value": 206
+              },
+              {
+                "key": "patk",
+                "value": 388
+              }
+            ]
+          },
+          {
+            "level": 60,
+            "stats": [
+              {
+                "key": "hp",
+                "value": 254
+              },
+              {
+                "key": "patk",
+                "value": 481
+              }
+            ]
+          },
+          {
+            "level": 65,
+            "stats": [
+              {
+                "key": "hp",
+                "value": 270
+              },
+              {
+                "key": "patk",
+                "value": 512
+              }
+            ]
+          },
+          {
+            "level": 70,
+            "stats": [
+              {
+                "key": "hp",
+                "value": 318
+              },
+              {
+                "key": "patk",
+                "value": 605
+              }
+            ]
+          },
+          {
+            "level": 75,
+            "stats": [
+              {
+                "key": "hp",
+                "value": 334
+              },
+              {
+                "key": "patk",
+                "value": 636
+              }
+            ]
+          },
+          {
+            "level": 80,
+            "stats": [
+              {
+                "key": "hp",
+                "value": 367
+              },
+              {
+                "key": "patk",
+                "value": 700
+              }
+            ]
+          },
+          {
+            "level": 85,
+            "stats": [
+              {
+                "key": "hp",
+                "value": 385
+              },
+              {
+                "key": "patk",
+                "value": 735
+              }
+            ]
+          },
+          {
+            "level": 90,
+            "stats": [
+              {
+                "key": "hp",
+                "value": 424
+              },
+              {
+                "key": "patk",
+                "value": 809
+              }
+            ]
+          },
+          {
+            "level": 95,
+            "stats": [
+              {
+                "key": "hp",
+                "value": 445
+              },
+              {
+                "key": "patk",
+                "value": 849
+              }
+            ]
+          },
+          {
+            "level": 100,
+            "stats": [
+              {
+                "key": "hp",
+                "value": 490
+              },
+              {
+                "key": "patk",
+                "value": 934
+              }
+            ]
+          }
+        ],
+        "awakenings": [
+          {
+            "id": 37,
+            "name": "Asura",
+            "icon": "https://eehorizon.com/game-assets/icons/class/j076.png",
+            "description": "Asuras are Martial Artists who built every part of their bodies into weapons. They are their enemies' worst nightmare. Fear and despair are their nicknames."
+          },
+          {
+            "id": 38,
+            "name": "Rakshasa",
+            "icon": "https://eehorizon.com/game-assets/icons/class/j077.png",
+            "description": "It is rumored that the Rakshasas' footsteps are ghostly silent, and their fighting skills are fierce. Many live in fear of the name Rakshasa, but the truth is, no one can really give a detailed description of them - because none who have seen them ever escape."
+          }
+        ],
+        "unlocks": [
+          {
+            "id": 14,
+            "name": "Ranger",
+            "icon": "https://eehorizon.com/game-assets/icons/class/j025.png",
+            "level": 50
+          },
+          {
+            "id": 16,
+            "name": "Samurai",
+            "icon": "https://eehorizon.com/game-assets/icons/class/j039.png",
+            "level": 45
+          }
+        ]
+      }
+    }
+  ],
+  "sets": [],
+  "materials": [
+    {
+      "id": 65047,
+      "name": "Plan de forge de Poings du Dévoreur Horizon",
+      "soldBy": [
+        {
+          "id": 54818,
+          "name": "Forgeron du Nexus",
+          "mapId": 1,
+          "mapName": "Aven",
+          "x": 304,
+          "y": 373
+        }
+      ]
+    },
+    {
+      "id": 65038,
+      "name": "Noyau de raffinage Horizon",
+      "description": "Quotidienne Nexus, cinq boss, deux noyaux; liste de drop Keristrasza enragée 59293."
+    }
+  ],
+  "recommendation": {
+    "pvp": [
+      30390,
+      65025
+    ],
+    "progression": [
+      26374,
+      30390
+    ],
+    "altBurst": [
+      30382,
+      30380
+    ],
+    "notes": "One-handed hands=1 on all 36. Offhand contribution and proc eligibility/cumulation not verified. Assess accuracy vs opponent, guaranteed damage vs conditional proc, and acquisition."
+  }
+}
