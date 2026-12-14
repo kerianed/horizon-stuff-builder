@@ -4661,7 +4661,8 @@
       "primary": 30382,
       "secondary": 30390,
       "alternativeSecondary": 65025,
-      "conditions": "Mutation pour burst sous contrôle si précision effective suffisante, Lustre contre builds EVA ou ratés, Horizon statistiques permanentes/sustain. Les trois P-ATK de référence sont égaux (7246); le proc Mutation est STR +132 points et dégâts foudre +130 points, pas +130 ATK ni 132% STR. Proc 5% pendant 10s; chance illustrative d'au moins un proc en 10 essais indépendants: 1-0.95^10 = 40.1%. Aucun proc garanti pendant stun/anti-soin. Effets de main secondaire et interactions avec Suppress/cap critique non confirmées. Choix de la paire orienté duel offensif et distinct de la recommandation polyvalente précédente."
+      "conditions": "Mutation pour burst sous contrôle si précision effective suffisante, Lustre contre builds EVA ou ratés, Horizon statistiques permanentes/sustain. Les trois P-ATK de référence sont égaux (7246); le proc Mutation est STR +132 points et dégâts foudre +130 points, pas +130 ATK ni 132% STR. Proc 5% pendant 10s; chance illustrative d'au moins un proc en 10 essais indépendants: 1-0.95^10 = 40.1%. Aucun proc garanti pendant stun/anti-soin. Effets de main secondaire et interactions avec Suppress/cap critique non confirmées. Choix de la paire orienté duel offensif et distinct de la recommandation polyvalente précédente.",
+      "confidence": "Proposition de duo offensif accessible, pas BiS démontré. Toutes les armes de référence niveau 60 comparées ont 7246 P-ATK. Horizon gagne +8 STR/+5 AGI/+3 LCK/+5 ACC/+3 CRIT permanents contre Mutation/Lustre. Lustre a +35 ATK SPD permanent. Sans précision et temps d'exécution mesurés en Artiste martial, aucune certitude sur le meilleur duo. Proc de 5% sur 3/5/10/20 essais indépendants: 14.3/22.6/40.1/64.2%. Tester orientation des armes, proc sur compétences et cumul. Les variantes Temple Knights Mutation n'ont pas le proc STR."
     }
   }
 }
