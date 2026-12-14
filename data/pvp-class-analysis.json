@@ -821,5 +821,46 @@
       "Rank is a qualitative assessment, not measured DPS and not a universal win claim.",
       "Ninja easier immediate upgrade because existing player kit; Inquisitor new weapon needed; Wyvern requires magic armor/build."
     ]
+  },
+  "duelAssessment": {
+    "mode": "Ursun niveau 60 — duel 1v1 orienté contrôle, buff/debuff et contre-jeu",
+    "weightsHeuristic": {
+      "hardControl": 30,
+      "immunitiesAndCleanse": 25,
+      "offensiveDispelAntiHealVulnerability": 20,
+      "burstWindow": 15,
+      "mobilitySurvival": 10
+    },
+    "orderedClassIds": [
+      13,
+      9,
+      8,
+      65,
+      17,
+      68,
+      18,
+      10,
+      7,
+      5
+    ],
+    "inquisitor": "Lower priority in control-centric duels: root and knockback are not equivalent to stun or silence; still strong ranged DPS/kiting.",
+    "recommendations": {
+      "blindPick": 13,
+      "aggressiveKill": 9,
+      "rangedControl": 8,
+      "magicControl": 65,
+      "antiDebuff": 17,
+      "existingGear": 68
+    },
+    "limitations": [
+      "Heuristic priority weights are not assigned numerical per-class scores; not measured wins.",
+      "Control durations in player combat, post-control immunity, cleanse availability while controlled, CC sharing, targeting, resistances, damage formulas, direct coefficients and PvP antiheal behavior need in-game confirmation.",
+      "Templar Ursun immune to stun only, not assumed immune to knockdown, silence, sleep or fear.",
+      "Engineer nominal stun 3s/4s=75% theoretical pre-immunity and other delays; not permanent lock.",
+      "Martial Artist +100% incoming crit damage is target debuff; interaction with 300% crit damage cap not established.",
+      "Sage immunities mutually exclusive; no assumption that True Grit can be cast while stunned or silenced.",
+      "Illusionist sleep breaks on damage; not equivalent to 12s uninterrupted burst.",
+      "Wyvern knockdown duration unknown; antiheal requires 10 Flaw stacks and five-second vulnerability window; stun requires airborne."
+    ]
   }
 }
