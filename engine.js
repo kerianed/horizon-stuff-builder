@@ -63,7 +63,7 @@ function compatibility(item,b,cls,expectedSlot){
  if(['head','body','waist','hands','legs'].includes(item.slot)&&Array.isArray(armor)&&armor.length&&item.type_id!=null){
   if(!armor.some(x=>x.id===item.type_id))return {ok:false,why:'Armure incompatible (JSON)'};
  }
- if(item.slot==='weapon'&&raw?.weapons?.length&&item.type_id!=null&&!raw.weapons.some(x=>x.id===item.type_id))return {ok:false,why:'Arme incompatible (JSON)'};
+ if(item.slot==='weapon'&&expectedSlot!=='offhand'&&raw?.weapons?.length&&item.type_id!=null&&!raw.weapons.some(x=>x.id===item.type_id))return {ok:false,why:'Arme incompatible (JSON)'};
  if(!raw&&cls?.reported_gear){
   const g=cls.reported_gear;
   if(item.slot==='weapon'&&g.weapon&&/Dual Pistols/i.test(g.weapon)&&!(/dual.pistol/i.test(item.type)))return {ok:false,why:'Arme différente des Dual Pistols rapportés'};
@@ -206,7 +206,7 @@ function compute(b,d,reported){
   if(item?.pet&&sid!=='pet'){issues.push('Familier exclu : emplacement incorrect.');continue}
   const handIssue=item&&handConflict(item,b,I,sid);if(handIssue){issues.push('Objet exclu : '+(item.name||r.id)+' — '+handIssue);continue}
   if(handKind(item)==='assumed-two')issues.push('Arme classée à deux mains par hypothèse : '+item.name+' ; à confirmer sur Horizon.');
-  const comp=compatibility(item,b,C[b.classId],null);if(!comp.ok)issues.push((item?.name||r.id)+' : '+comp.why);
+  const comp=compatibility(item,b,C[b.classId],sid==='offhand'?'offhand':null);if(!comp.ok)issues.push((item?.name||r.id)+' : '+comp.why);
   if(sid==='pet'&&item?.pet){
    const ps=petState(item,r);verified++;
    for(const skill of ps.selected){const eff=petEffect(skill.text);object(eff.stats,item.name+' · '+(ps.mode==='prayer'?'Prière':'Invoqué')+' · '+skill.name);if(eff.unknown.length)issues.push(item.name+' : effet non interprété '+eff.unknown.join(', '))}
