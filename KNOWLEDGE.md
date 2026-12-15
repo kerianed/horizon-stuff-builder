@@ -195,3 +195,8 @@ Le joueur confirme que les 55 KP de la capture étaient une prévisualisation no
 
 ## 2026-12-15 — contraintes actuelles de recommandations
 - Le joueur confirme que seuls les accessoires Horizon sont disponibles actuellement. Écarter les armes et armures Horizon des recommandations immédiates. Équipement d'arène reporté pour raisons de budget. Ne supprimer aucune fiche; privilégier alternatives accessibles (drops, réputation et armure classique), limiter les dépenses transitoires. Les anciennes propositions restent des pistes à long terme, pas un plan actuel.
+
+
+## 2026-12-15 — règle générale du builder et disponibilité réelle
+- Le builder est une base universelle : toutes classes, races, niveaux, PvE/PvP, objets, améliorations et possibilités documentées doivent être conservés, indépendamment du build personnel, du budget ou de la disponibilité actuelle. Les contraintes de recommandations immédiates résident dans le profil personnel et ne constituent jamais des filtres globaux implicites.
+- Distinguer existence dans la base de données, disponibilité confirmée sur le serveur, indisponibilité confirmée et disponibilité non vérifiée. Le craft n'est pas forcément déployé : une recette présente dans la DB ne prouve pas qu'on puisse la fabriquer actuellement. Vérifier chaque filière (recette, accès, matériaux) et dater/sourcer les confirmations, sans exclure les données documentées.
