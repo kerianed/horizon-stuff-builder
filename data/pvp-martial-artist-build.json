@@ -15047,6 +15047,77 @@
       ],
       "evidence": "Reinspected in-game video 20261215-1538-33.2285393.mp4, timestamps on nodes; selected all nodes have verified effects and prerequisites, exact combined KP not yet tested in game",
       "status": "recommended, not validated in game"
+    },
+    "ninjaSoloTrialKPAttackSpeed": {
+      "objective": "Balanced solo trial alternative including attack speed, with special emphasis on activating Horizon on-attack effects",
+      "rankGrid": [
+        [
+          4,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          10,
+          5,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          5,
+          10,
+          10,
+          1
+        ]
+      ],
+      "estimatedKP": 60,
+      "allocation": [
+        {
+          "slot": "r1c1",
+          "rank": 4,
+          "kp": 4
+        },
+        {
+          "slot": "r2c1",
+          "rank": 10,
+          "kp": 15
+        },
+        {
+          "slot": "r2c2",
+          "rank": 5,
+          "kp": 5
+        },
+        {
+          "slot": "r3c3",
+          "rank": 5,
+          "kp": 5
+        },
+        {
+          "slot": "r3c4",
+          "rank": 10,
+          "kp": 15
+        },
+        {
+          "slot": "r3c5",
+          "rank": 10,
+          "kp": 15
+        },
+        {
+          "slot": "r3c6",
+          "rank": 1,
+          "kp": 1
+        }
+      ],
+      "tradeoff": "Compared with the first Lotus configuration, saves 4 KP by reducing Lame de claquement from 7 to 5 (-4 percentage points of parry nominally) and 1 KP by reducing Technique de lancement from 5 to 4 (-1% critical rating), reallocated to 5 ranks of the attack-speed node. Keeps all energy and Cœur Remnant mechanics.",
+      "speedNotes": "Observed 41.41% ASPD is from prior build which already included rank 5 in this node and active pet prayer. Do not add its bonus again to this baseline. Exact node effect and displayed percentage conversion, attack speed cap, animation interaction and proc rules are not verified on Horizon. Attack speed affects normal attack frequency; do not assume cooldown or skill animation reduction. More eligible attacks per second can increase on-attack proc frequency, subject to internal cooldown/trigger rules.",
+      "status": "recommended alternative conditional on current tooltip; not tested in game",
+      "test": "Compare 60s auto attack counts and DPS, then identical solo Trial or same boss with unchanged gear, pets and buffs. Track clear time, HP/MP and deaths. If already spent reset currency, do not reset solely for this hypothesis."
     }
   },
   "historicalSources": [
@@ -16952,9 +17023,12 @@
           },
           {
             "slot": "r3c1",
-            "name": "Instant Flash",
+            "name": "Flash instantané",
             "rank": 0,
-            "effect": null
+            "effect": "Global EVA rating +1% per rank",
+            "maxRank": 20,
+            "nextRankCostObserved": 1,
+            "sourceTimeSec": 12.5
           },
           {
             "slot": "r3c2",
