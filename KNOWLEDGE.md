@@ -191,3 +191,7 @@ Le joueur confirme que les 55 KP de la capture étaient une prévisualisation no
 - Anneau Hurricane Ring (35439) : ACC31 CRIT17, STR11 AGI7 LCK4 PV/PM304; 5 % sur attaques ou compétences, soin 364/s pendant 10 s. Horizon autre anneau Dévoué 147 %, collier Rapide 132 %, cape Attaquant 118 % (+40 CRIT physique contre +22 de la cape Dévoué de l'utilisateur). Variantes et 5 Prismes archivés séparément dans data/pvp-martial-artist-build.json. Effets de résistances non isolés.
 - Trophées : Bob Johnson 34163 (AGI41, 5 % +246 score CRIT 10 s) et Guillaume's Soul Essence 35517 (Trial: Morticora, X74 Y52; LCK42; 5 % +3054 ATK 10 s; 5 % +120 glace par attaque 10 s); remplace Banks 34164 (+62 bloc, 5 % +2560 ATK 10 s) pour burst offensif; pas de garantie de proc en duel. Les trois fiches et Hurricane sont déjà dans verified-gear.json.
 - Important : les infobulles « Matériel actuel » correspondent à l'équipement du joueur qui inspecte et non à la cible. Aucun pseudonyme de la cible ni vidéo archivé. Le profil de comparaison n'écrase pas le profil utilisateur.
+
+
+## 2026-12-15 — contraintes actuelles de recommandations
+- Le joueur confirme que seuls les accessoires Horizon sont disponibles actuellement. Écarter les armes et armures Horizon des recommandations immédiates. Équipement d'arène reporté pour raisons de budget. Ne supprimer aucune fiche; privilégier alternatives accessibles (drops, réputation et armure classique), limiter les dépenses transitoires. Les anciennes propositions restent des pistes à long terme, pas un plan actuel.
