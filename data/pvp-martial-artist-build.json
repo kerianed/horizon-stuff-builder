@@ -87,12 +87,21 @@
     },
     "talents": {
       "available": 56,
-      "spent": 0,
-      "remaining": 56,
-      "observedRanks": {},
-      "observedRankTotal": 0,
+      "spent": 56,
+      "remaining": 0,
+      "observedRanks": {
+        "52605": 10,
+        "52607": 10,
+        "52608": 5,
+        "52609": 7,
+        "52610": 5,
+        "54745": 1,
+        "54749": 1,
+        "54752": 5
+      },
+      "observedRankTotal": 44,
       "costModel": {
-        "status": "Historical tier model exactly reproduces observed 55 KP; individual rank 16-20 costs and special talent variations not independently measured on Horizon.",
+        "status": "Historical cost tiers exactly reproduce both previous 55 KP preview and observed 56 KP allocation; ranks 16-20 still not measured. Individual special talent prices are not independently isolated.",
         "tiers": [
           {
             "from": 1,
@@ -176,7 +185,7 @@
         "reason": "Earlier 1 rank = 1 KP assumption invalid; excluded from current recommendations."
       },
       "source": "Horizon class guide + anonymized in-game capture; allocation is a proposal, not measured optimum",
-      "notes": "Unconfirmed preview: all 56 KP can be reallocated before confirmation. PvP balanced draft 56: prioritize Strength Technique, Aikido/One Mind, ACC rank 7. Level 60: Mind Game ranks 8 and 9 costing 2 KP each. Validate all actual costs and thresholds in game before clicking Confirm. One Mind only helps once Persistent Intent unlocked at 60. Do not equate score-percent modifiers with final chance percentage points.",
+      "notes": "Observed allocation at class level 56 matches proposed 56 KP plan exactly; at 60, proposal Mind Game ranks 8 and 9 costing 2 KP each. One Mind helps Persistent Intent unlocked at 60. Do not equate score-percent modifiers with final chance percentage points.",
       "observedPreview": {
         "allocation": {
           "52605": 15,
@@ -211,6 +220,23 @@
           "54752": 5
         },
         "reason": "User clarified 55 KP were only a preview, not validated; free reallocation possible."
+      },
+      "appliedAllocationObservation": {
+        "date": "2026-12-15",
+        "allocation": {
+          "52605": 10,
+          "52607": 10,
+          "52608": 5,
+          "52609": 7,
+          "52610": 5,
+          "54745": 1,
+          "54749": 1,
+          "54752": 5
+        },
+        "rankTotal": 44,
+        "spent": 56,
+        "remaining": 0,
+        "status": "All ranks and displayed budget confirmed by in-game capture; corresponding before/after stats consistent with application. Optimality and isolated skill-specific effects not determined."
       }
     },
     "certificates": {
@@ -353,7 +379,146 @@
       ],
       "proposedStatus": "Rank II upgrades and exact orange bonus values pending inspection; 4-orange link pending. Alternatives: Engineer stun, Blade Dancer crit, Dragon Knight damage reduction; all Horizon values to verify."
     },
-    "goals": "Full PvP 1v1; player accepts leveling other classes and Trials without restriction."
+    "goals": "Full PvP 1v1; player accepts leveling other classes and Trials without restriction.",
+    "statSnapshots": {
+      "date": "2026-12-15",
+      "source": "Anonymized user in-game screenshots, unchanged visible gear and certificate layout",
+      "beforeTalents": {
+        "STR": 533,
+        "AGI": 572,
+        "INT": 303,
+        "WIS": 294,
+        "LCK": 323,
+        "ACC": 506.5,
+        "ACCPercent": 21.26,
+        "moveSpeedPercent": 109,
+        "PATK": 17700,
+        "ATKSPD": 412,
+        "ATKSPDPercent": 26.48,
+        "physicalCrit": 373.98,
+        "physicalCritPercent": 17.96,
+        "physicalCritDamagePercent": 195,
+        "MATK": 10434,
+        "castSpeed": 628,
+        "castSpeedPercent": 25.12,
+        "magicCrit": 351.9,
+        "magicCritPercent": 17.08,
+        "magicCritDamagePercent": 195,
+        "healingPercentDisplayed": [
+          24.11,
+          11.76
+        ],
+        "DEF": 5464,
+        "EVA": 624,
+        "EVAPercent": 29.96,
+        "parry": 457.6,
+        "parryPercent": 18.3,
+        "block": 595,
+        "blockPercent": 23.8,
+        "physicalResists": [
+          0,
+          0,
+          0
+        ],
+        "elementalResists": [
+          20,
+          20,
+          20,
+          20,
+          20,
+          20
+        ]
+      },
+      "afterTalents": {
+        "STR": 533,
+        "AGI": 572,
+        "INT": 303,
+        "WIS": 294,
+        "LCK": 323,
+        "ACC": 577.4,
+        "ACCPercent": 24.1,
+        "moveSpeedPercent": 109,
+        "PATK": 18236,
+        "ATKSPD": 412,
+        "ATKSPDPercent": 26.48,
+        "physicalCrit": 406.22,
+        "physicalCritPercent": 19.25,
+        "physicalCritDamagePercent": 195,
+        "MATK": 10745,
+        "castSpeed": 628,
+        "castSpeedPercent": 25.12,
+        "magicCrit": 351.9,
+        "magicCritPercent": 17.08,
+        "magicCritDamagePercent": 195,
+        "healingPercentDisplayed": [
+          24.11,
+          11.76
+        ],
+        "DEF": 6010,
+        "EVA": 624,
+        "EVAPercent": 29.96,
+        "parry": 457.6,
+        "parryPercent": 18.3,
+        "block": 595,
+        "blockPercent": 23.8,
+        "physicalResists": [
+          0,
+          0,
+          0
+        ],
+        "elementalResists": [
+          20,
+          20,
+          20,
+          20,
+          20,
+          20
+        ]
+      },
+      "observations": [
+        {
+          "talentId": 52609,
+          "rank": 7,
+          "stat": "ACC",
+          "absoluteDelta": 70.9,
+          "relativePercent": 14,
+          "shownChancePercentagePointDelta": 2.84,
+          "interpretation": "Consistent with +2% ACC score per rank, not +2 points hit chance per rank."
+        },
+        {
+          "talentId": 52607,
+          "rank": 10,
+          "stat": "DEF",
+          "absoluteDelta": 546,
+          "relativePercent": 9.99,
+          "interpretation": "Consistent with +10% DEF."
+        },
+        {
+          "talentId": 52605,
+          "rank": 10,
+          "stat": "physicalCrit",
+          "absoluteDelta": 32.24,
+          "relativePercent": 8.62,
+          "shownChancePercentagePointDelta": 1.29,
+          "interpretation": "Not +10 percentage points or +10% of the preceding full displayed score. An additive bonus on a lower underlying score is consistent, not proven."
+        },
+        {
+          "talentId": 52610,
+          "rank": 5,
+          "stat": "PATK/MATK",
+          "absoluteDeltas": [
+            536,
+            311
+          ],
+          "relativePercents": [
+            3.03,
+            2.98
+          ],
+          "interpretation": "Consistent with a bonus to a weapon-related attack pool rather than +5% to total sheet values. Exact formula unisolated."
+        }
+      ],
+      "limitations": "Assumes no unseen changes during comparison. HP/MP not shown. Strength Technique, Aikido and One Mind effects not isolated. Two sheet snapshots cannot establish universal stat formula, effective PvP hit/crit chance or mitigation."
+    }
   },
   "recommendations": {
     "mainHand": [
