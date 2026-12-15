@@ -6,10 +6,11 @@
     "observedCertificates": 32,
     "observedLinkTooltips": 4,
     "description": "Anonymized in-game observations; historical references and proposed allocations separated.",
-    "observedAvailableCertificates": 26,
+    "observedAvailableCertificates": 49,
     "additionalSets": 19,
     "newLiveJSONItems": 48,
-    "comparisonProfiles": 1
+    "comparisonProfiles": 1,
+    "additionalBuildProfiles": 1
   },
   "items": [
     {
@@ -13595,7 +13596,15 @@
           "color": "yellow",
           "effect": "P-DMG received -3%",
           "timeSec": 4,
-          "source": "Horizon in-game certificate video, 2026-12-15"
+          "source": "Horizon in-game certificate video, 2026-12-15",
+          "latestObserved": {
+            "name": "Flexibilité musculaire",
+            "rank": 1,
+            "color": "yellow",
+            "effect": "P-DMG received -3%",
+            "timeSec": 40,
+            "source": "Horizon in-game Ninja build video, 2026-12-15, 53.63s"
+          }
         },
         {
           "name": "Énergie de défense",
@@ -13627,7 +13636,15 @@
           "color": "blue",
           "effect": "Max MP +5%",
           "timeSec": 7.7,
-          "source": "Horizon in-game certificate video, 2026-12-15"
+          "source": "Horizon in-game certificate video, 2026-12-15",
+          "latestObserved": {
+            "name": "Sainte Bienveillance",
+            "rank": 1,
+            "color": "blue",
+            "effect": "Max MP +5%",
+            "timeSec": 39,
+            "source": "Horizon in-game Ninja build video, 2026-12-15, 53.63s"
+          }
         },
         {
           "name": "Soul de roche",
@@ -13643,7 +13660,15 @@
           "color": "teal",
           "effect": "Skill MP cost -2%",
           "timeSec": 10.2,
-          "source": "Horizon in-game certificate video, 2026-12-15"
+          "source": "Horizon in-game certificate video, 2026-12-15",
+          "latestObserved": {
+            "name": "Tuner",
+            "rank": 1,
+            "color": "teal",
+            "effect": "Skill MP cost -2%",
+            "timeSec": 38,
+            "source": "Horizon in-game Ninja build video, 2026-12-15, 53.63s"
+          }
         },
         {
           "name": "Trouver la faiblesse",
@@ -13651,7 +13676,16 @@
           "color": "green",
           "effect": "CRIT DMG +20%",
           "timeSec": 11.5,
-          "source": "Horizon in-game certificate video, 2026-12-15"
+          "source": "Horizon in-game certificate video, 2026-12-15",
+          "latestObserved": {
+            "name": "Trouver la faiblesse",
+            "rank": 2,
+            "color": "green",
+            "effect": "CRIT DMG +20%",
+            "timeSec": 13.3,
+            "source": "Horizon in-game Ninja build video, 2026-12-15, 53.63s",
+            "slot": "r1c1"
+          }
         },
         {
           "name": "Endurance",
@@ -13667,7 +13701,16 @@
           "color": "orange",
           "effect": "STR +15%",
           "timeSec": 13.2,
-          "source": "Horizon in-game certificate video, 2026-12-15"
+          "source": "Horizon in-game certificate video, 2026-12-15",
+          "latestObserved": {
+            "name": "Muscle puissant",
+            "rank": 2,
+            "color": "orange",
+            "effect": "STR +15%",
+            "timeSec": 16,
+            "source": "Horizon in-game Ninja build video, 2026-12-15, 53.63s",
+            "slot": "r3c3"
+          }
         },
         {
           "name": "Intitulé",
@@ -13683,7 +13726,15 @@
           "color": "purple",
           "effect": "INT +10%",
           "timeSec": 15.2,
-          "source": "Horizon in-game certificate video, 2026-12-15"
+          "source": "Horizon in-game certificate video, 2026-12-15",
+          "latestObserved": {
+            "name": "Connaissances de la sorcellerie",
+            "rank": 1,
+            "color": "purple",
+            "effect": "INT +10%",
+            "timeSec": 36,
+            "source": "Horizon in-game Ninja build video, 2026-12-15, 53.63s"
+          }
         },
         {
           "name": "Fusion élémentaire",
@@ -13715,7 +13766,15 @@
           "color": "green",
           "effect": "ACC +15%",
           "timeSec": 19,
-          "source": "Horizon in-game certificate video, 2026-12-15"
+          "source": "Horizon in-game certificate video, 2026-12-15",
+          "latestObserved": {
+            "name": "Lentille optique",
+            "rank": 2,
+            "color": "green",
+            "effect": "ACC +15%",
+            "timeSec": 29,
+            "source": "Horizon in-game Ninja build video, 2026-12-15, 53.63s"
+          }
         },
         {
           "name": "Sorte d'esprit antique",
@@ -13723,7 +13782,15 @@
           "color": "blue",
           "effect": "All elemental resistances +5%",
           "timeSec": 20,
-          "source": "Horizon in-game certificate video, 2026-12-15"
+          "source": "Horizon in-game certificate video, 2026-12-15",
+          "latestObserved": {
+            "name": "Sorte d'esprit antique",
+            "rank": 2,
+            "color": "blue",
+            "effect": "All elemental resistances +5%",
+            "timeSec": 24,
+            "source": "Horizon in-game Ninja build video, 2026-12-15, 53.63s"
+          }
         },
         {
           "name": "Pensée ciblée",
@@ -13731,7 +13798,15 @@
           "color": "blue",
           "effect": "Cast speed +10%",
           "timeSec": 21.5,
-          "source": "Horizon in-game certificate video, 2026-12-15"
+          "source": "Horizon in-game certificate video, 2026-12-15",
+          "latestObserved": {
+            "name": "Pensée ciblée",
+            "rank": 2,
+            "color": "blue",
+            "effect": "Cast speed +10%",
+            "timeSec": 23,
+            "source": "Horizon in-game Ninja build video, 2026-12-15, 53.63s"
+          }
         },
         {
           "name": "Fidélité et foi",
@@ -13747,15 +13822,32 @@
           "color": "green",
           "effect": "Résistance extrême +6 points; interpretation unknown",
           "timeSec": 25.2,
-          "source": "Horizon in-game certificate video, 2026-12-15"
+          "source": "Horizon in-game certificate video, 2026-12-15",
+          "latestObserved": {
+            "name": "Résistance WIS",
+            "rank": 1,
+            "color": "green",
+            "effect": "Résistance extrême +6 points; interpretation unverified",
+            "timeSec": 21,
+            "source": "Horizon in-game Ninja build video, 2026-12-15, 53.63s"
+          }
         },
         {
           "name": "Nuit Calme",
           "rank": 2,
-          "color": "orange",
+          "color": "green",
           "effect": "EVA extrême +5%; interpretation unknown",
           "timeSec": 26.5,
-          "source": "Horizon in-game certificate video, 2026-12-15"
+          "source": "Horizon in-game certificate video, 2026-12-15",
+          "latestObserved": {
+            "name": "Nuit Calme",
+            "rank": 2,
+            "color": "green",
+            "effect": "EVA extrême +5%; interpretation unverified",
+            "timeSec": 19.5,
+            "source": "Horizon in-game Ninja build video, 2026-12-15, 53.63s"
+          },
+          "previousColor": "orange"
         },
         {
           "name": "Poing de la fureur",
@@ -13779,7 +13871,15 @@
           "color": "green",
           "effect": "Attacks: 5% chance to recover HP +5%; HP basis unverified",
           "timeSec": 30,
-          "source": "Horizon in-game certificate video, 2026-12-15"
+          "source": "Horizon in-game certificate video, 2026-12-15",
+          "latestObserved": {
+            "name": "Grève indomptable",
+            "rank": 2,
+            "color": "green",
+            "effect": "Attacks: 5% chance to recover HP +5%; basis unverified",
+            "timeSec": 18.5,
+            "source": "Horizon in-game Ninja build video, 2026-12-15, 53.63s"
+          }
         },
         {
           "name": "Énergie de défense",
@@ -13787,7 +13887,199 @@
           "color": "orange",
           "effect": "All DEF +10%",
           "source": "Horizon screenshot, class level 60, 2026-12-15",
-          "equipped": false
+          "equipped": false,
+          "latestObserved": {
+            "name": "Énergie de défense",
+            "rank": 2,
+            "color": "orange",
+            "effect": "All DEF +10%",
+            "timeSec": 34,
+            "source": "Horizon in-game Ninja build video, 2026-12-15, 53.63s"
+          }
+        },
+        {
+          "name": "Objectif rapide",
+          "rank": 1,
+          "color": "green",
+          "effect": "ATK SPD +8%",
+          "timeSec": 14.7,
+          "source": "Horizon in-game Ninja build video, 2026-12-15, 53.63s"
+        },
+        {
+          "name": "Dynamique des turbines",
+          "rank": 2,
+          "color": "green",
+          "effect": "P-CRIT +10%",
+          "timeSec": 13.7,
+          "source": "Horizon in-game Ninja build video, 2026-12-15, 53.63s"
+        },
+        {
+          "name": "Recherche de trésor",
+          "rank": 1,
+          "color": "green",
+          "effect": "LCK +10%",
+          "timeSec": 14.3,
+          "source": "Horizon in-game Ninja build video, 2026-12-15, 53.63s"
+        },
+        {
+          "name": "Prise de vue",
+          "rank": 2,
+          "color": "orange",
+          "effect": "CRIT DMG +30%",
+          "timeSec": 15,
+          "source": "Horizon in-game Ninja build video, 2026-12-15, 53.63s"
+        },
+        {
+          "name": "Terminateur",
+          "rank": 2,
+          "color": "orange",
+          "effect": "Final damage +8%",
+          "timeSec": 16.4,
+          "source": "Horizon in-game Ninja build video, 2026-12-15, 53.63s"
+        },
+        {
+          "name": "Leçon de magie",
+          "rank": 1,
+          "color": "purple",
+          "effect": "Damage skills: 10% chance to recover MP +5%; basis unverified",
+          "timeSec": 17.4,
+          "source": "Horizon in-game Ninja build video, 2026-12-15, 53.63s"
+        },
+        {
+          "name": "Je vais t'en faire une.",
+          "rank": null,
+          "color": "purple",
+          "effect": "M-ATK +5%",
+          "timeSec": 18,
+          "source": "Horizon in-game Ninja build video, 2026-12-15, 53.63s"
+        },
+        {
+          "name": "Assauts mortels",
+          "rank": 2,
+          "color": "green",
+          "effect": "Attacks: 10% chance P-ATK and M-ATK +10% for 10s",
+          "timeSec": 19,
+          "source": "Horizon in-game Ninja build video, 2026-12-15, 53.63s"
+        },
+        {
+          "name": "Étanche à la balle",
+          "rank": 1,
+          "color": "green",
+          "effect": "Ténacité extrême +6 points; interpretation unverified",
+          "timeSec": 20,
+          "source": "Horizon in-game Ninja build video, 2026-12-15, 53.63s"
+        },
+        {
+          "name": "Loyauté et foi",
+          "rank": 2,
+          "color": "orange",
+          "effect": "Parry chance +7% with 2H weapon",
+          "timeSec": 22,
+          "source": "Horizon in-game Ninja build video, 2026-12-15, 53.63s"
+        },
+        {
+          "name": "Totem de l'Esprit",
+          "rank": 2,
+          "color": "blue",
+          "effect": "M-CRIT DMG +20%",
+          "timeSec": 25,
+          "source": "Horizon in-game Ninja build video, 2026-12-15, 53.63s"
+        },
+        {
+          "name": "Lutte contre le dragon",
+          "rank": 2,
+          "color": "purple",
+          "effect": "Final damage against players +16%",
+          "timeSec": 26,
+          "source": "Horizon in-game Ninja build video, 2026-12-15, 53.63s"
+        },
+        {
+          "name": "Dragon de la rivière",
+          "rank": 2,
+          "color": "purple",
+          "effect": "Final damage against King monsters +16%",
+          "timeSec": 27,
+          "source": "Horizon in-game Ninja build video, 2026-12-15, 53.63s"
+        },
+        {
+          "name": "Secouer l'étude Sonar",
+          "rank": 2,
+          "color": "green",
+          "effect": "Attacks: 2% chance stun for 3s; excludes bosses",
+          "timeSec": 28,
+          "source": "Horizon in-game Ninja build video, 2026-12-15, 53.63s"
+        },
+        {
+          "name": "Truc du temps",
+          "rank": 1,
+          "color": "purple",
+          "effect": "Cast speed +5%",
+          "timeSec": 31,
+          "source": "Horizon in-game Ninja build video, 2026-12-15, 53.63s"
+        },
+        {
+          "name": "Agilité",
+          "rank": 2,
+          "color": "orange",
+          "effect": "EVA +8%",
+          "timeSec": 32,
+          "source": "Horizon in-game Ninja build video, 2026-12-15, 53.63s"
+        },
+        {
+          "name": "Réflexion sur le tonnerre",
+          "rank": 2,
+          "color": "orange",
+          "effect": "AGI +15%",
+          "timeSec": 33,
+          "source": "Horizon in-game Ninja build video, 2026-12-15, 53.63s"
+        },
+        {
+          "name": "Maître d'Avatar",
+          "rank": 1,
+          "color": "purple",
+          "effect": "EVA +4%",
+          "timeSec": 35,
+          "source": "Horizon in-game Ninja build video, 2026-12-15, 53.63s"
+        },
+        {
+          "name": "La colère tranquille",
+          "rank": 1,
+          "color": "purple",
+          "effect": "Threat -5%",
+          "timeSec": 37,
+          "source": "Horizon in-game Ninja build video, 2026-12-15, 53.63s"
+        },
+        {
+          "name": "Élégance",
+          "rank": 1,
+          "color": "yellow",
+          "effect": "EVA +4%",
+          "timeSec": 40.5,
+          "source": "Horizon in-game Ninja build video, 2026-12-15, 53.63s"
+        },
+        {
+          "name": "Défendez Maître",
+          "rank": 1,
+          "color": "yellow",
+          "effect": "Parry chance +4% when using 2H weapon",
+          "timeSec": 41,
+          "source": "Horizon in-game Ninja build video, 2026-12-15, 53.63s"
+        },
+        {
+          "name": "Souris",
+          "rank": null,
+          "color": "orange",
+          "effect": "Threat -5%",
+          "timeSec": 41.5,
+          "source": "Horizon in-game Ninja build video, 2026-12-15, 53.63s"
+        },
+        {
+          "name": "Dépassement rapide",
+          "rank": 1,
+          "color": "green",
+          "effect": "Movement speed +5%",
+          "timeSec": 42,
+          "source": "Horizon in-game Ninja build video, 2026-12-15, 53.63s"
         }
       ],
       "capacityStatus": "Seven slots occupied in level-60 screenshot; r3c3 accepts seventh certificate.",
@@ -14349,6 +14641,21 @@
         "notes": "Repeat same gem per validated sockets; Fortune +9 LCK/+5 AGI and Acceleration +9 AGI/+5 LCK; compare trade-off. Level55+ items. Actual availability sockets and gem crafting unverified. No speculative socket counts or enchants."
       },
       "availability": "Each item is confirmed in DB not necessarily live; user confirms accessories Horizon and existing Temple; trial quests visible but listed drop access not verified."
+    },
+    "currentTrialPvE": {
+      "profileId": "ursun-ninja-pve-2026-12-15",
+      "priority": [
+        "Test Dragon de la rivière II against actual King boss; +16% final damage versus that category",
+        "Test Assauts mortels II instead of Objectif rapide I while preserving links",
+        "Conditional 5 KP: Amélioration de l'ombre fantôme for cooldown if skill actively used; alternative 5 Thunderclap Blade for solo survival if Horizon confirms effect/cost",
+        "Keep current weapon and Temple armor while higher upgrades unavailable; avoid expensive temporary gem/enchant investment"
+      ],
+      "notes": "Compare matched target, identical buffs, proc uptime, link changes and repeated samples. No claim different final damage bonuses stack."
+    },
+    "currentPvPCertificatePriority": {
+      "name": "Lutte contre le dragon II",
+      "effect": "Final damage vs players +16%",
+      "priority": "High-priority duel candidate; test active link losses and final damage formula before final layout."
     }
   },
   "historicalSources": [
@@ -14375,7 +14682,8 @@
     "Confirm all link effects; measure Energy of Defense II alone and compare survival against Endurance II under matched conditions",
     "Arena 194: verify 2-piece and 5-piece HP stacking (possible 30,000 total), activation in formal 1v1 versus ordinary duel, actual socket capacities, and medal currency; compare offhand procs and sword equip.",
     "Controlled test of fortification curve on Gauntlets; observed +8 Metal Club around +38% base weapon attack and +31 STR AGI, +2 Dagger around +6%; do not generalize until verified.",
-    "Controlled duel: confirm both distinct cestus can be equipped and offhand proc triggers; confirm direct drops and sockets/prism pool; test Jala cleanse, Valmar mitigation, Kenny buff strip, Axe Moss disarm and immunity."
+    "Controlled duel: confirm both distinct cestus can be equipped and offhand proc triggers; confirm direct drops and sockets/prism pool; test Jala cleanse, Valmar mitigation, Kenny buff strip, Axe Moss disarm and immunity.",
+    "Ninja: verify new class talent named effects and KP higher ranks; measure King vs non-King certificate, compare proc uptime and links, clarify shuriken ID and accessory double/triple stacking."
   ],
   "npcs": [
     {
@@ -16070,5 +16378,757 @@
     "keepDocumentedItemsEvenIfUnavailable": true,
     "source": "User instruction 2026-12-15",
     "notes": "A database item, recipe or drop reference is evidence of existence in the database, not proof it is currently obtainable on the live server. Record source and date when availability is verified. Don't infer availability for all crafting or all items."
+  },
+  "buildProfiles": {
+    "ninjaPvE": {
+      "id": "ursun-ninja-pve-2026-12-15",
+      "source": "Horizon in-game Ninja build video, 2026-12-15, 53.63s",
+      "durationSec": 53.6333,
+      "race": "Ursun",
+      "className": "Ninja",
+      "characterLevel": 60,
+      "classLevel": 60,
+      "heroicTrait": "Commandement (STR +10%, P-ATK +5%; from previous confirmed screenshot)",
+      "stats": {
+        "HPmax": 13318,
+        "MPmax": 9112,
+        "STR": 501,
+        "AGI": 585,
+        "INT": 269,
+        "WIS": 262,
+        "LCK": 587,
+        "ACC": 795,
+        "ACCDisplayPercent": 32.8,
+        "PATK": 31436,
+        "ATKSPD": 460.35,
+        "ATKSPDDisplayPercent": 41.41,
+        "PCRIT": 672.34,
+        "PCRITDisplayPercent": 29.89,
+        "CRITDMGPercent": 225,
+        "MATK": 24588,
+        "MCRIT": 621.18,
+        "MCRITDisplayPercent": 27.85,
+        "MCRITDMGPercent": 195,
+        "castSPD": 641,
+        "castSPDDisplayPercent": 35.64,
+        "healingDisplayValues": [
+          22.58,
+          10.48
+        ],
+        "DEF": 5464,
+        "EVA": 641,
+        "EVADisplayPercent": 30.64,
+        "parry": 468,
+        "parryDisplayPercent": 18.72,
+        "block": 501,
+        "blockDisplayPercent": 20.04,
+        "movementDisplay": 33.7,
+        "resistancesDisplayed": {
+          "slash": 0,
+          "blunt": 0,
+          "pierce": 0,
+          "fire": 20,
+          "ice": 20,
+          "lightning": 20,
+          "nature": 20,
+          "holy": 20,
+          "dark": 20
+        },
+        "physicalResistanceFromItemTooltips": {
+          "slash": 5,
+          "blunt": 5
+        }
+      },
+      "talents": {
+        "totalKP": 60,
+        "usedKP": 55,
+        "remainingKP": 5,
+        "rankSum": 45,
+        "rankCosts": {
+          "ranks1to5": 1,
+          "ranks6to10": 2,
+          "higher": "not fully verified"
+        },
+        "note": "Ranged and skill names sometimes taken from historical guide; translated labels and exact formulas should be checked. The displayed 55/60 is authoritative.",
+        "nodes": [
+          {
+            "slot": "r1c1",
+            "name": "Throwing Technique",
+            "rank": 10,
+            "effect": "+1% physical critical rating per rank",
+            "kpCostObservedOrInferred": 15
+          },
+          {
+            "slot": "r1c2",
+            "name": "Backstab",
+            "rank": 5,
+            "effect": "+2% critical damage per rank",
+            "requires": "Throwing Technique 10",
+            "kpCostObservedOrInferred": 5
+          },
+          {
+            "slot": "r1c3",
+            "name": "Tuer à une seule coupure",
+            "rank": 5,
+            "effect": "+1% physical damage per rank against targets at 30% HP or below; capped at +15% per tooltip",
+            "maxRank": 20,
+            "totalKPRequired": 10,
+            "nextRankCostObserved": 2,
+            "kpCostObservedOrInferred": 5
+          },
+          {
+            "slot": "r1c4",
+            "name": "Maple Demon Phantom Blade",
+            "rank": 5,
+            "effect": "+1% named skill damage per rank",
+            "requires": "One Hit 5 and total 20 KP",
+            "kpCostObservedOrInferred": 5
+          },
+          {
+            "slot": "r1c5",
+            "name": "Amélioration de la pluie par l'épée",
+            "rank": 5,
+            "effect": "+1% named skill damage per rank",
+            "requires": "Maple Demon Phantom Blade 5 and total 25 KP",
+            "kpCostObservedOrInferred": 5
+          },
+          {
+            "slot": "r1c6",
+            "name": "Amélioration de l'ombre fantôme",
+            "rank": 0,
+            "effect": "Shadow Escape Ghost Assault cooldown -3s per rank",
+            "maxRank": 5,
+            "requires": "Sword Rain 5 and total 35 KP",
+            "nextRankCostObserved": 1
+          },
+          {
+            "slot": "r2c1",
+            "name": "Maîtresse de Shuriken",
+            "rank": 10,
+            "effect": "P-ATK and M-ATK +1% per rank when equipped with shuriken",
+            "maxRank": 20,
+            "nextRankCostObserved": 2,
+            "kpCostObservedOrInferred": 15
+          },
+          {
+            "slot": "r2c2",
+            "name": "Fire Rate Boost",
+            "rank": 5,
+            "effect": "ATK SPD +2% per rank (historical guide, not fully confirmed in current video)",
+            "kpCostObservedOrInferred": 5
+          },
+          {
+            "slot": "r2c3",
+            "name": "Wind-style Shuriken",
+            "rank": 0,
+            "effect": null
+          },
+          {
+            "slot": "r2c4",
+            "name": "Amélioration du flash aérien",
+            "rank": 0,
+            "effect": "Named skill initial and return damage +1% per rank",
+            "maxRank": 10,
+            "requires": "Wind-style Shuriken 5 and total 25 KP"
+          },
+          {
+            "slot": "r2c5",
+            "name": "Thunder Echo Enhancement",
+            "rank": 0,
+            "effect": null
+          },
+          {
+            "slot": "r2c6",
+            "name": "Sous la rampe de la Lune",
+            "rank": 0,
+            "effect": "Physical damage +1% per rank for named skill",
+            "maxRank": 5,
+            "requires": "Thunder Echo Enhancement 5 and total 35 KP"
+          },
+          {
+            "slot": "r3c1",
+            "name": "Instant Flash",
+            "rank": 0,
+            "effect": null
+          },
+          {
+            "slot": "r3c2",
+            "name": "Black Flash",
+            "rank": 0,
+            "effect": null
+          },
+          {
+            "slot": "r3c3",
+            "name": "Thunderclap Blade",
+            "rank": 0,
+            "effect": "2H parry +2% per rank (historical guide, test in Horizon)",
+            "maxRank": 10,
+            "totalKPRequired": 10
+          },
+          {
+            "slot": "r3c4",
+            "name": "Shadow Hunt Down",
+            "rank": 0,
+            "effect": null
+          },
+          {
+            "slot": "r3c5",
+            "name": "Silent Shadow Blade",
+            "rank": 0,
+            "effect": null
+          },
+          {
+            "slot": "r3c6",
+            "name": "Lotus caché",
+            "rank": 0,
+            "effect": "On parry: consume 3% max MP, recover 5% max HP, physical damage +20% and physical damage received -10% for 3s, cannot retrigger while active",
+            "maxRank": 1,
+            "requires": "Silent Shadow Blade 10 and total 35 KP"
+          }
+        ]
+      },
+      "certificates": {
+        "capacity": 7,
+        "equipped": [
+          {
+            "name": "Trouver la faiblesse",
+            "rank": 2,
+            "color": "green",
+            "effect": "CRIT DMG +20%",
+            "timeSec": 13.3,
+            "source": "Horizon in-game Ninja build video, 2026-12-15, 53.63s",
+            "slot": "r1c1"
+          },
+          {
+            "name": "Objectif rapide",
+            "rank": 1,
+            "color": "green",
+            "effect": "ATK SPD +8%",
+            "timeSec": 14.7,
+            "source": "Horizon in-game Ninja build video, 2026-12-15, 53.63s",
+            "slot": "r1c2"
+          },
+          {
+            "name": "Dynamique des turbines",
+            "rank": 2,
+            "color": "green",
+            "effect": "P-CRIT +10%",
+            "timeSec": 13.7,
+            "source": "Horizon in-game Ninja build video, 2026-12-15, 53.63s",
+            "slot": "r2c1"
+          },
+          {
+            "name": "Recherche de trésor",
+            "rank": 1,
+            "color": "green",
+            "effect": "LCK +10%",
+            "timeSec": 14.3,
+            "source": "Horizon in-game Ninja build video, 2026-12-15, 53.63s",
+            "slot": "r2c2"
+          },
+          {
+            "name": "Prise de vue",
+            "rank": 2,
+            "color": "orange",
+            "effect": "CRIT DMG +30%",
+            "timeSec": 15,
+            "source": "Horizon in-game Ninja build video, 2026-12-15, 53.63s",
+            "slot": "r2c3"
+          },
+          {
+            "name": "Terminateur",
+            "rank": 2,
+            "color": "orange",
+            "effect": "Final damage +8%",
+            "timeSec": 16.4,
+            "source": "Horizon in-game Ninja build video, 2026-12-15, 53.63s",
+            "slot": "r3c2"
+          },
+          {
+            "name": "Muscle puissant",
+            "rank": 2,
+            "color": "orange",
+            "effect": "STR +15%",
+            "timeSec": 16,
+            "source": "Horizon in-game Ninja build video, 2026-12-15, 53.63s",
+            "slot": "r3c3"
+          }
+        ],
+        "inventoryObserved": [
+          {
+            "name": "Leçon de magie",
+            "rank": 1,
+            "color": "purple",
+            "effect": "Damage skills: 10% chance to recover MP +5%; basis unverified",
+            "timeSec": 17.4,
+            "source": "Horizon in-game Ninja build video, 2026-12-15, 53.63s"
+          },
+          {
+            "name": "Je vais t'en faire une.",
+            "rank": null,
+            "color": "purple",
+            "effect": "M-ATK +5%",
+            "timeSec": 18,
+            "source": "Horizon in-game Ninja build video, 2026-12-15, 53.63s"
+          },
+          {
+            "name": "Grève indomptable",
+            "rank": 2,
+            "color": "green",
+            "effect": "Attacks: 5% chance to recover HP +5%; basis unverified",
+            "timeSec": 18.5,
+            "source": "Horizon in-game Ninja build video, 2026-12-15, 53.63s"
+          },
+          {
+            "name": "Assauts mortels",
+            "rank": 2,
+            "color": "green",
+            "effect": "Attacks: 10% chance P-ATK and M-ATK +10% for 10s",
+            "timeSec": 19,
+            "source": "Horizon in-game Ninja build video, 2026-12-15, 53.63s"
+          },
+          {
+            "name": "Nuit Calme",
+            "rank": 2,
+            "color": "green",
+            "effect": "EVA extrême +5%; interpretation unverified",
+            "timeSec": 19.5,
+            "source": "Horizon in-game Ninja build video, 2026-12-15, 53.63s"
+          },
+          {
+            "name": "Étanche à la balle",
+            "rank": 1,
+            "color": "green",
+            "effect": "Ténacité extrême +6 points; interpretation unverified",
+            "timeSec": 20,
+            "source": "Horizon in-game Ninja build video, 2026-12-15, 53.63s"
+          },
+          {
+            "name": "Résistance WIS",
+            "rank": 1,
+            "color": "green",
+            "effect": "Résistance extrême +6 points; interpretation unverified",
+            "timeSec": 21,
+            "source": "Horizon in-game Ninja build video, 2026-12-15, 53.63s"
+          },
+          {
+            "name": "Loyauté et foi",
+            "rank": 2,
+            "color": "orange",
+            "effect": "Parry chance +7% with 2H weapon",
+            "timeSec": 22,
+            "source": "Horizon in-game Ninja build video, 2026-12-15, 53.63s"
+          },
+          {
+            "name": "Pensée ciblée",
+            "rank": 2,
+            "color": "blue",
+            "effect": "Cast speed +10%",
+            "timeSec": 23,
+            "source": "Horizon in-game Ninja build video, 2026-12-15, 53.63s"
+          },
+          {
+            "name": "Sorte d'esprit antique",
+            "rank": 2,
+            "color": "blue",
+            "effect": "All elemental resistances +5%",
+            "timeSec": 24,
+            "source": "Horizon in-game Ninja build video, 2026-12-15, 53.63s"
+          },
+          {
+            "name": "Totem de l'Esprit",
+            "rank": 2,
+            "color": "blue",
+            "effect": "M-CRIT DMG +20%",
+            "timeSec": 25,
+            "source": "Horizon in-game Ninja build video, 2026-12-15, 53.63s"
+          },
+          {
+            "name": "Lutte contre le dragon",
+            "rank": 2,
+            "color": "purple",
+            "effect": "Final damage against players +16%",
+            "timeSec": 26,
+            "source": "Horizon in-game Ninja build video, 2026-12-15, 53.63s"
+          },
+          {
+            "name": "Dragon de la rivière",
+            "rank": 2,
+            "color": "purple",
+            "effect": "Final damage against King monsters +16%",
+            "timeSec": 27,
+            "source": "Horizon in-game Ninja build video, 2026-12-15, 53.63s"
+          },
+          {
+            "name": "Secouer l'étude Sonar",
+            "rank": 2,
+            "color": "green",
+            "effect": "Attacks: 2% chance stun for 3s; excludes bosses",
+            "timeSec": 28,
+            "source": "Horizon in-game Ninja build video, 2026-12-15, 53.63s"
+          },
+          {
+            "name": "Lentille optique",
+            "rank": 2,
+            "color": "green",
+            "effect": "ACC +15%",
+            "timeSec": 29,
+            "source": "Horizon in-game Ninja build video, 2026-12-15, 53.63s"
+          },
+          {
+            "name": "Truc du temps",
+            "rank": 1,
+            "color": "purple",
+            "effect": "Cast speed +5%",
+            "timeSec": 31,
+            "source": "Horizon in-game Ninja build video, 2026-12-15, 53.63s"
+          },
+          {
+            "name": "Agilité",
+            "rank": 2,
+            "color": "orange",
+            "effect": "EVA +8%",
+            "timeSec": 32,
+            "source": "Horizon in-game Ninja build video, 2026-12-15, 53.63s"
+          },
+          {
+            "name": "Réflexion sur le tonnerre",
+            "rank": 2,
+            "color": "orange",
+            "effect": "AGI +15%",
+            "timeSec": 33,
+            "source": "Horizon in-game Ninja build video, 2026-12-15, 53.63s"
+          },
+          {
+            "name": "Énergie de défense",
+            "rank": 2,
+            "color": "orange",
+            "effect": "All DEF +10%",
+            "timeSec": 34,
+            "source": "Horizon in-game Ninja build video, 2026-12-15, 53.63s"
+          },
+          {
+            "name": "Maître d'Avatar",
+            "rank": 1,
+            "color": "purple",
+            "effect": "EVA +4%",
+            "timeSec": 35,
+            "source": "Horizon in-game Ninja build video, 2026-12-15, 53.63s"
+          },
+          {
+            "name": "Connaissances de la sorcellerie",
+            "rank": 1,
+            "color": "purple",
+            "effect": "INT +10%",
+            "timeSec": 36,
+            "source": "Horizon in-game Ninja build video, 2026-12-15, 53.63s"
+          },
+          {
+            "name": "La colère tranquille",
+            "rank": 1,
+            "color": "purple",
+            "effect": "Threat -5%",
+            "timeSec": 37,
+            "source": "Horizon in-game Ninja build video, 2026-12-15, 53.63s"
+          },
+          {
+            "name": "Tuner",
+            "rank": 1,
+            "color": "teal",
+            "effect": "Skill MP cost -2%",
+            "timeSec": 38,
+            "source": "Horizon in-game Ninja build video, 2026-12-15, 53.63s"
+          },
+          {
+            "name": "Sainte Bienveillance",
+            "rank": 1,
+            "color": "blue",
+            "effect": "Max MP +5%",
+            "timeSec": 39,
+            "source": "Horizon in-game Ninja build video, 2026-12-15, 53.63s"
+          },
+          {
+            "name": "Flexibilité musculaire",
+            "rank": 1,
+            "color": "yellow",
+            "effect": "P-DMG received -3%",
+            "timeSec": 40,
+            "source": "Horizon in-game Ninja build video, 2026-12-15, 53.63s"
+          },
+          {
+            "name": "Élégance",
+            "rank": 1,
+            "color": "yellow",
+            "effect": "EVA +4%",
+            "timeSec": 40.5,
+            "source": "Horizon in-game Ninja build video, 2026-12-15, 53.63s"
+          },
+          {
+            "name": "Défendez Maître",
+            "rank": 1,
+            "color": "yellow",
+            "effect": "Parry chance +4% when using 2H weapon",
+            "timeSec": 41,
+            "source": "Horizon in-game Ninja build video, 2026-12-15, 53.63s"
+          },
+          {
+            "name": "Souris",
+            "rank": null,
+            "color": "orange",
+            "effect": "Threat -5%",
+            "timeSec": 41.5,
+            "source": "Horizon in-game Ninja build video, 2026-12-15, 53.63s"
+          },
+          {
+            "name": "Dépassement rapide",
+            "rank": 1,
+            "color": "green",
+            "effect": "Movement speed +5%",
+            "timeSec": 42,
+            "source": "Horizon in-game Ninja build video, 2026-12-15, 53.63s"
+          }
+        ],
+        "linkStatus": "Four green / three orange equipped; exact current links not captured; duplicates may not stack."
+      },
+      "equipment": {
+        "weapon": {
+          "id": null,
+          "name": "Sanctuaire: Cinder Fang Démon Dart",
+          "type": "Shuriken",
+          "hands": 2,
+          "level": 60,
+          "attackSpeedSec": 2.4,
+          "basePercent": 100,
+          "fortification": 2,
+          "baseStats": {
+            "PATK": 13378,
+            "MATK": 12040
+          },
+          "stats": {
+            "PATK": 14180,
+            "MATK": 12762,
+            "STR": 47,
+            "AGI": 62,
+            "LCK": 109,
+            "ACC": 70,
+            "EVA": 56,
+            "PCRIT": 42,
+            "ATKSPD": 70
+          },
+          "timeSec": 49.5
+        },
+        "trophies": [
+          {
+            "id": "34163",
+            "name": "Bob",
+            "stats": {
+              "AGI": 41
+            },
+            "effect": "5% chance when attacking: physical critical rating +246 for 10s",
+            "timeSec": 45
+          },
+          {
+            "id": "35517",
+            "name": "Guillaume",
+            "stats": {
+              "LCK": 42
+            },
+            "effects": [
+              "5% chance when attacking: ATK +3054 for 10s",
+              "5% chance when attacking: ice damage +120 per attack for 10s"
+            ],
+            "timeSec": 46
+          }
+        ],
+        "cape": {
+          "id": "65003",
+          "name": "Aile du crépuscule Horizon",
+          "prefix": "Dévoué",
+          "basePercent": 145,
+          "stats": {
+            "DEF": 304,
+            "STR": 10,
+            "AGI": 10,
+            "INT": 10,
+            "WIS": 10,
+            "LCK": 10,
+            "HP": 430,
+            "MP": 430,
+            "ACC": 38,
+            "PCRIT": 22,
+            "MCRIT": 22,
+            "healingReceived": 24
+          },
+          "prisms": [
+            "HP/MP regeneration +1%",
+            "Movement +1.6%",
+            "All elemental resistances +1.6%",
+            "HP/MP recovery +1%",
+            "MP cost -3.6%"
+          ],
+          "effect": "8% chance triple strike when attacking",
+          "timeSec": 47
+        },
+        "rings": [
+          {
+            "id": "65001",
+            "name": "Anneau du serment Horizon",
+            "level": 60,
+            "stats": {
+              "STR": 10,
+              "AGI": 10,
+              "INT": 10,
+              "WIS": 10,
+              "LCK": 8,
+              "HP": 420,
+              "MP": 420,
+              "ATKSPD": 28,
+              "CastSPD": 28
+            },
+            "effect": "Attacks have 8% chance of double strike; stacking between copies unverified",
+            "prefix": "Fortifié",
+            "basePercent": 144,
+            "resistances": {
+              "allElemental": 10,
+              "blunt": 5
+            },
+            "prisms": [
+              "All elemental resistances +1%",
+              "HP/MP recovery +1%",
+              "P-ATK +66",
+              "Double damage chance +1%",
+              "Elemental damage +1.7%"
+            ],
+            "timeSec": 48
+          },
+          {
+            "id": "65001",
+            "name": "Anneau du serment Horizon",
+            "level": 60,
+            "stats": {
+              "STR": 10,
+              "AGI": 10,
+              "INT": 10,
+              "WIS": 10,
+              "LCK": 8,
+              "HP": 420,
+              "MP": 420,
+              "ATKSPD": 28,
+              "CastSPD": 28
+            },
+            "effect": "Attacks have 8% chance of double strike; stacking between copies unverified",
+            "prefix": "Flûte",
+            "basePercent": 142,
+            "resistances": {
+              "fire": 18,
+              "ice": 10,
+              "lightning": 10,
+              "nature": 10,
+              "holy": 10,
+              "dark": 10
+            },
+            "prisms": [
+              "Max MP +2.9%",
+              "Movement +0.6%",
+              "All elemental resistances +2.1%",
+              "HP/MP recovery +1.1%",
+              "Max HP +1%"
+            ]
+          }
+        ],
+        "necklace": {
+          "id": "65002",
+          "name": "Cœur de l'aurore Horizon",
+          "prefix": "Garanti",
+          "basePercent": 120,
+          "stats": {
+            "STR": 10,
+            "AGI": 10,
+            "INT": 10,
+            "WIS": 10,
+            "LCK": 8,
+            "HP": 450,
+            "MP": 450,
+            "CRITDMG": 10,
+            "MCRITDMG": 10,
+            "slashRes": 5,
+            "healingGivenPercent": 5
+          },
+          "prisms": [
+            "Movement +0.5%",
+            "All elemental resistances +0.9%",
+            "HP/MP recovery +1.5%",
+            "Max HP +2.1%",
+            "Physical and magical critical damage +1.6%"
+          ],
+          "effect": "10% chance on attack: enemy DEF -20% for 10s"
+        },
+        "armor": {
+          "setId": "290",
+          "name": "Chevaliers du Temple (light)",
+          "pieces": 5,
+          "bonuses": [
+            {
+              "pieces": 2,
+              "effects": [
+                "CRIT DMG +10%",
+                "M-CRIT DMG +10%"
+              ]
+            },
+            {
+              "pieces": 5,
+              "effects": [
+                "STR +23",
+                "LCK +23",
+                "4% chance double strike"
+              ]
+            }
+          ],
+          "observedPieces": [
+            {
+              "slot": "chest",
+              "fortification": 3,
+              "baseDEF": 1475,
+              "DEF": 1607,
+              "STR": 51,
+              "AGI": 51,
+              "INT": 51,
+              "WIS": 51,
+              "LCK": 29,
+              "HP": 746,
+              "MP": 663,
+              "ACC": 24,
+              "CRITDMG": 6,
+              "MCRITDMG": 6
+            },
+            {
+              "slot": "feet",
+              "fortification": 3,
+              "baseDEF": 759,
+              "DEF": 827,
+              "STR": 30,
+              "AGI": 30,
+              "INT": 30,
+              "WIS": 30,
+              "LCK": 17,
+              "ACC": 20,
+              "CRITDMG": 5,
+              "MCRITDMG": 5
+            }
+          ],
+          "note": "Only chest and feet fortification confirmed in latest video; other slots not independently rechecked."
+        }
+      },
+      "limitations": [
+        "Buffs active; not unbuffed base stats.",
+        "Physical resistance panel shows zero, contrary to tooltip and previously reported display bug.",
+        "Proc stacking, actual critical formula, King classification and individual link effects untested.",
+        "User reports CRIT DMG cap 300%.",
+        "Weapon database ID not matched; retained by observed name."
+      ],
+      "goals": [
+        "Farm Trials efficiently on current server while funding Martial Artist PvP; avoid unsupported availability claims."
+      ]
+    }
   }
 }
