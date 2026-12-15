@@ -2,7 +2,7 @@
   "schema": "horizon-verified-gear-v1",
   "date": "2026-12-15",
   "coverage": {
-    "items": 50,
+    "items": 60,
     "observedCertificates": 32,
     "observedLinkTooltips": 4,
     "description": "Anonymized in-game observations; historical references and proposed allocations separated.",
@@ -9440,6 +9440,1838 @@
         "source": "capture Horizon + index local",
         "partialTranscription": true
       }
+    },
+    {
+      "id": "30382",
+      "name": "Mutation",
+      "nameFr": "Mutation",
+      "level": 60,
+      "quality": 5,
+      "type": "Gauntlets",
+      "type_id": 25,
+      "slot": "weapon",
+      "source": "JSON Horizon",
+      "classes": [],
+      "stats": {
+        "P-ATK": 7246,
+        "M-ATK": 3985,
+        "STR": 54,
+        "AGI": 31,
+        "LCK": 23,
+        "ACC": 35,
+        "CRIT Rate": 21
+      },
+      "effects": [
+        {
+          "id": 53306,
+          "name": "Mutation",
+          "text": "Attacking has a 5% chance to increase STR +132 points and deal Lightning DMG +130 points; lasts 10 sec."
+        }
+      ],
+      "acquisition": "Craft or Tuka Tufa (59363), Trial Crimson X218 Y174.",
+      "description": "",
+      "raw": {
+        "id": 30382,
+        "name": "Mutation",
+        "type": 25,
+        "typeName": "Gauntlets",
+        "level": 60,
+        "quality": 5,
+        "hands": 1,
+        "attackSpeed": 1.7,
+        "classes": [],
+        "icon": "https://eehorizon.com/game-assets/icons/item/w31602.png",
+        "stats": [
+          {
+            "key": "patk",
+            "value": 7246
+          },
+          {
+            "key": "matk",
+            "value": 3985
+          },
+          {
+            "key": "str",
+            "value": 54
+          },
+          {
+            "key": "agi",
+            "value": 31
+          },
+          {
+            "key": "lck",
+            "value": 23
+          },
+          {
+            "key": "acc",
+            "value": 35
+          },
+          {
+            "key": "crit",
+            "value": 21
+          }
+        ],
+        "flags": [
+          "tradable",
+          "bindOnEquip",
+          "canUnbind",
+          "discardable",
+          "storable"
+        ],
+        "effects": [
+          {
+            "id": 53306,
+            "name": "Mutation",
+            "text": "Attacking has a 5% chance to increase STR +132 points and deal Lightning DMG +130 points; lasts 10 sec."
+          }
+        ],
+        "sourceURL": "https://eehorizon.com/api/v1/database/items/30382?lang=en",
+        "partialTranscription": true,
+        "recipes": [
+          {
+            "id": 217,
+            "materials": [
+              {
+                "id": 31181,
+                "quantity": 1
+              },
+              {
+                "id": 30379,
+                "quantity": 1
+              },
+              {
+                "id": 30060,
+                "quantity": 1
+              },
+              {
+                "id": 30100,
+                "quantity": 30
+              }
+            ],
+            "kind": "pattern",
+            "cost": 14600,
+            "rate": 20
+          },
+          {
+            "id": 1453,
+            "materials": [
+              {
+                "id": 20439,
+                "quantity": 1
+              },
+              {
+                "id": 30379,
+                "quantity": 1
+              },
+              {
+                "id": 30060,
+                "quantity": 1
+              },
+              {
+                "id": 30100,
+                "quantity": 30
+              }
+            ],
+            "kind": "pattern",
+            "cost": 292000,
+            "rate": 70
+          }
+        ],
+        "droppedBy": [
+          {
+            "id": 59363,
+            "name": "<Bloodtooth Steward> Tuka Tufa",
+            "level": 60
+          }
+        ]
+      },
+      "dropLocations": [
+        {
+          "mapId": 609,
+          "mapName": "Trial: Crimson",
+          "x": 218,
+          "y": 174,
+          "count": 1
+        }
+      ],
+      "liveApiRaw": {
+        "id": 30382,
+        "name": "Mutation",
+        "icon": "https://eehorizon.com/game-assets/icons/item/w31602.png",
+        "quality": 5,
+        "level": 60,
+        "type": 25,
+        "typeName": "Gauntlets",
+        "description": "",
+        "classes": [],
+        "stats": [
+          {
+            "key": "patk",
+            "value": 7246
+          },
+          {
+            "key": "matk",
+            "value": 3985
+          },
+          {
+            "key": "str",
+            "value": 54
+          },
+          {
+            "key": "agi",
+            "value": 31
+          },
+          {
+            "key": "lck",
+            "value": 23
+          },
+          {
+            "key": "acc",
+            "value": 35
+          },
+          {
+            "key": "crit",
+            "value": 21
+          }
+        ],
+        "stack": 1,
+        "droppedBy": [
+          {
+            "id": 59363,
+            "name": "<Bloodtooth Steward> Tuka Tufa",
+            "level": 60
+          }
+        ],
+        "soldBy": [],
+        "recipes": [
+          {
+            "id": 217,
+            "materials": [
+              {
+                "id": 31181,
+                "name": "Blueprint: Mutation",
+                "icon": "https://eehorizon.com/game-assets/icons/item/i00517.png",
+                "quality": 5,
+                "quantity": 1
+              },
+              {
+                "id": 30379,
+                "name": "Catastrophe",
+                "icon": "https://eehorizon.com/game-assets/icons/item/w31604.png",
+                "quality": 3,
+                "quantity": 1
+              },
+              {
+                "id": 30060,
+                "name": "Luminous Soul Sand",
+                "icon": "https://eehorizon.com/game-assets/icons/item/i00366.png",
+                "quality": 5,
+                "quantity": 1
+              },
+              {
+                "id": 30100,
+                "name": "Heretical Heart",
+                "icon": "https://eehorizon.com/game-assets/icons/item/i00271.png",
+                "quality": 5,
+                "quantity": 30
+              }
+            ],
+            "result": {
+              "id": 30382,
+              "name": "Mutation",
+              "icon": "https://eehorizon.com/game-assets/icons/item/w31602.png",
+              "quality": 5,
+              "quantity": 1
+            },
+            "kind": "pattern",
+            "cost": 14600,
+            "rate": 20
+          },
+          {
+            "id": 1453,
+            "materials": [
+              {
+                "id": 20439,
+                "name": "Artisan Blueprint: Mutation",
+                "icon": "https://eehorizon.com/game-assets/icons/item/i00517.png",
+                "quality": 5,
+                "quantity": 1
+              },
+              {
+                "id": 30379,
+                "name": "Catastrophe",
+                "icon": "https://eehorizon.com/game-assets/icons/item/w31604.png",
+                "quality": 3,
+                "quantity": 1
+              },
+              {
+                "id": 30060,
+                "name": "Luminous Soul Sand",
+                "icon": "https://eehorizon.com/game-assets/icons/item/i00366.png",
+                "quality": 5,
+                "quantity": 1
+              },
+              {
+                "id": 30100,
+                "name": "Heretical Heart",
+                "icon": "https://eehorizon.com/game-assets/icons/item/i00271.png",
+                "quality": 5,
+                "quantity": 30
+              }
+            ],
+            "result": {
+              "id": 30382,
+              "name": "Mutation",
+              "icon": "https://eehorizon.com/game-assets/icons/item/w31602.png",
+              "quality": 5,
+              "quantity": 1
+            },
+            "kind": "pattern",
+            "cost": 292000,
+            "rate": 70
+          }
+        ],
+        "usedIn": [],
+        "fromChests": [],
+        "fromQuests": [],
+        "contains": [],
+        "price": 4818,
+        "hands": 1,
+        "attackSpeed": 1.7,
+        "durability": 90,
+        "flags": [
+          "tradable",
+          "bindOnEquip",
+          "canUnbind",
+          "discardable",
+          "storable"
+        ],
+        "collection": {
+          "source": "Crafted Weapons, Hero's Trial Dungeon",
+          "ref": 2901,
+          "count": 104
+        },
+        "effects": [
+          {
+            "id": 53306,
+            "name": "Mutation",
+            "text": "Attacking has a 5% chance to increase STR +132 points and deal Lightning DMG +130 points; lasts 10 sec."
+          }
+        ]
+      },
+      "apiVerifiedDate": "2026-12-15",
+      "apiSourceURL": "https://eehorizon.com/api/v1/database/items/30382?lang=en",
+      "availabilityStatus": "unverified"
+    },
+    {
+      "id": "30390",
+      "name": "Fist Soul: Luster",
+      "nameFr": "Soul de poing: lustre",
+      "level": 60,
+      "quality": 5,
+      "type": "Gauntlets",
+      "type_id": 25,
+      "slot": "weapon",
+      "source": "JSON Horizon",
+      "classes": [],
+      "stats": {
+        "P-ATK": 7246,
+        "M-ATK": 3985,
+        "STR": 54,
+        "AGI": 31,
+        "LCK": 23,
+        "CRIT Rate": 21,
+        "ATK SPD": 35
+      },
+      "effects": [
+        {
+          "id": 53314,
+          "name": "Fist Soul: Luster",
+          "text": "When attacking, there is a 5% chance to increase ACC by 417 points for 10 seconds."
+        }
+      ],
+      "acquisition": "Craft or Scion (59364), Trial Crimson X154 Y28, also Royal Weapon Chest Guard 59079 (level61).",
+      "description": "",
+      "raw": {
+        "id": 30390,
+        "name": "Fist Soul: Luster",
+        "type": 25,
+        "typeName": "Gauntlets",
+        "level": 60,
+        "quality": 5,
+        "hands": 1,
+        "attackSpeed": 1.7,
+        "classes": [],
+        "icon": "https://eehorizon.com/game-assets/icons/item/w31501.png",
+        "stats": [
+          {
+            "key": "patk",
+            "value": 7246
+          },
+          {
+            "key": "matk",
+            "value": 3985
+          },
+          {
+            "key": "str",
+            "value": 54
+          },
+          {
+            "key": "agi",
+            "value": 31
+          },
+          {
+            "key": "lck",
+            "value": 23
+          },
+          {
+            "key": "crit",
+            "value": 21
+          },
+          {
+            "key": "atkSpd",
+            "value": 35
+          }
+        ],
+        "flags": [
+          "tradable",
+          "bindOnEquip",
+          "canUnbind",
+          "discardable",
+          "storable"
+        ],
+        "effects": [
+          {
+            "id": 53314,
+            "name": "Fist Soul: Luster",
+            "text": "When attacking, there is a 5% chance to increase ACC by 417 points for 10 seconds."
+          }
+        ],
+        "sourceURL": "https://eehorizon.com/api/v1/database/items/30390?lang=en",
+        "partialTranscription": true,
+        "recipes": [
+          {
+            "id": 225,
+            "materials": [
+              {
+                "id": 31189,
+                "quantity": 1
+              },
+              {
+                "id": 30387,
+                "quantity": 1
+              },
+              {
+                "id": 30030,
+                "quantity": 1
+              },
+              {
+                "id": 30108,
+                "quantity": 30
+              }
+            ],
+            "kind": "pattern",
+            "cost": 14600,
+            "rate": 20
+          },
+          {
+            "id": 1456,
+            "materials": [
+              {
+                "id": 20442,
+                "quantity": 1
+              },
+              {
+                "id": 30387,
+                "quantity": 1
+              },
+              {
+                "id": 30030,
+                "quantity": 1
+              },
+              {
+                "id": 30108,
+                "quantity": 30
+              }
+            ],
+            "kind": "pattern",
+            "cost": 292000,
+            "rate": 70
+          }
+        ],
+        "droppedBy": [
+          {
+            "id": 59364,
+            "name": "<Bloodtooth Fighter> Scion",
+            "level": 60
+          },
+          {
+            "id": 59079,
+            "name": "Royal Weapon Chest Guard",
+            "level": 61
+          }
+        ]
+      },
+      "dropLocations": [
+        {
+          "mapId": 609,
+          "mapName": "Trial: Crimson",
+          "x": 154,
+          "y": 28,
+          "count": 1
+        }
+      ],
+      "liveApiRaw": {
+        "id": 30390,
+        "name": "Fist Soul: Luster",
+        "icon": "https://eehorizon.com/game-assets/icons/item/w31501.png",
+        "quality": 5,
+        "level": 60,
+        "type": 25,
+        "typeName": "Gauntlets",
+        "description": "",
+        "classes": [],
+        "stats": [
+          {
+            "key": "patk",
+            "value": 7246
+          },
+          {
+            "key": "matk",
+            "value": 3985
+          },
+          {
+            "key": "str",
+            "value": 54
+          },
+          {
+            "key": "agi",
+            "value": 31
+          },
+          {
+            "key": "lck",
+            "value": 23
+          },
+          {
+            "key": "crit",
+            "value": 21
+          },
+          {
+            "key": "atkSpd",
+            "value": 35
+          }
+        ],
+        "stack": 1,
+        "droppedBy": [
+          {
+            "id": 59364,
+            "name": "<Bloodtooth Fighter> Scion",
+            "level": 60
+          },
+          {
+            "id": 59079,
+            "name": "Royal Weapon Chest Guard",
+            "level": 61
+          }
+        ],
+        "soldBy": [],
+        "recipes": [
+          {
+            "id": 225,
+            "materials": [
+              {
+                "id": 31189,
+                "name": "Blueprint: Fist Soul: Luster",
+                "icon": "https://eehorizon.com/game-assets/icons/item/i00517.png",
+                "quality": 5,
+                "quantity": 1
+              },
+              {
+                "id": 30387,
+                "name": "Fist Soul: Lusterless",
+                "icon": "https://eehorizon.com/game-assets/icons/item/w31506.png",
+                "quality": 3,
+                "quantity": 1
+              },
+              {
+                "id": 30030,
+                "name": "Divine Tree Root",
+                "icon": "https://eehorizon.com/game-assets/icons/item/i00173.png",
+                "quality": 5,
+                "quantity": 1
+              },
+              {
+                "id": 30108,
+                "name": "Evil Extinction Pit",
+                "icon": "https://eehorizon.com/game-assets/icons/item/i00396.png",
+                "quality": 5,
+                "quantity": 30
+              }
+            ],
+            "result": {
+              "id": 30390,
+              "name": "Fist Soul: Luster",
+              "icon": "https://eehorizon.com/game-assets/icons/item/w31501.png",
+              "quality": 5,
+              "quantity": 1
+            },
+            "kind": "pattern",
+            "cost": 14600,
+            "rate": 20
+          },
+          {
+            "id": 1456,
+            "materials": [
+              {
+                "id": 20442,
+                "name": "Artisan Blueprint: Fist Soul: Luster",
+                "icon": "https://eehorizon.com/game-assets/icons/item/i00517.png",
+                "quality": 5,
+                "quantity": 1
+              },
+              {
+                "id": 30387,
+                "name": "Fist Soul: Lusterless",
+                "icon": "https://eehorizon.com/game-assets/icons/item/w31506.png",
+                "quality": 3,
+                "quantity": 1
+              },
+              {
+                "id": 30030,
+                "name": "Divine Tree Root",
+                "icon": "https://eehorizon.com/game-assets/icons/item/i00173.png",
+                "quality": 5,
+                "quantity": 1
+              },
+              {
+                "id": 30108,
+                "name": "Evil Extinction Pit",
+                "icon": "https://eehorizon.com/game-assets/icons/item/i00396.png",
+                "quality": 5,
+                "quantity": 30
+              }
+            ],
+            "result": {
+              "id": 30390,
+              "name": "Fist Soul: Luster",
+              "icon": "https://eehorizon.com/game-assets/icons/item/w31501.png",
+              "quality": 5,
+              "quantity": 1
+            },
+            "kind": "pattern",
+            "cost": 292000,
+            "rate": 70
+          }
+        ],
+        "usedIn": [],
+        "fromChests": [],
+        "fromQuests": [],
+        "contains": [],
+        "price": 4818,
+        "hands": 1,
+        "attackSpeed": 1.7,
+        "durability": 90,
+        "flags": [
+          "tradable",
+          "bindOnEquip",
+          "canUnbind",
+          "discardable",
+          "storable"
+        ],
+        "collection": {
+          "source": "Crafted Weapons, Hero's Trial Dungeon",
+          "ref": 2901,
+          "count": 104
+        },
+        "effects": [
+          {
+            "id": 53314,
+            "name": "Fist Soul: Luster",
+            "text": "When attacking, there is a 5% chance to increase ACC by 417 points for 10 seconds."
+          }
+        ]
+      },
+      "apiVerifiedDate": "2026-12-15",
+      "apiSourceURL": "https://eehorizon.com/api/v1/database/items/30390?lang=en",
+      "availabilityStatus": "unverified"
+    },
+    {
+      "id": "35513",
+      "name": "Valmar's Dark Pearl",
+      "type": "Loot",
+      "level": 60,
+      "quality": 5,
+      "slot": "trophy",
+      "source": "JSON Horizon",
+      "stats": {
+        "ACC": 83
+      },
+      "type_id": 40,
+      "classes": [],
+      "description": "\"The shimmering pearl Valmar treasured. Whoever holds it becomes very greedy.\"",
+      "effects": [
+        {
+          "id": 57080,
+          "name": "Valmar's Dark Pearl",
+          "text": "ACC +83\nBlock +5%\nWhen attacking, have 5% chance of increasing DEF by +1460 and EVA by +249 for 10 sec."
+        }
+      ],
+      "raw": {
+        "id": 35513,
+        "name": "Valmar's Dark Pearl",
+        "icon": "https://eehorizon.com/game-assets/icons/item/i00348.png",
+        "quality": 5,
+        "level": 60,
+        "type": 40,
+        "typeName": "Loot",
+        "description": "\"The shimmering pearl Valmar treasured. Whoever holds it becomes very greedy.\"",
+        "classes": [],
+        "stats": [],
+        "stack": 1,
+        "droppedBy": [
+          {
+            "id": 59374,
+            "name": "<Dark King> Valmar the Faceless",
+            "level": 60
+          },
+          {
+            "id": 40692,
+            "name": "<Dark King> Valmar the Faceless",
+            "level": 99
+          }
+        ],
+        "soldBy": [],
+        "recipes": [],
+        "usedIn": [],
+        "fromChests": [],
+        "fromQuests": [],
+        "contains": [],
+        "price": 2,
+        "flags": [
+          "noTrade",
+          "discardable",
+          "storable"
+        ],
+        "collection": {
+          "source": "Trial: Century Boss Monster Trophy",
+          "ref": 35510,
+          "count": 4
+        },
+        "effects": [
+          {
+            "id": 57080,
+            "name": "Valmar's Dark Pearl",
+            "text": "ACC +83\nBlock +5%\nWhen attacking, have 5% chance of increasing DEF by +1460 and EVA by +249 for 10 sec."
+          }
+        ]
+      },
+      "permanentEffectStatLines": [
+        "ACC +83"
+      ],
+      "acquisition": "<Dark King> Valmar the Faceless — Trial: Century (X:305, Y:161)",
+      "dropLocations": [
+        {
+          "mapId": 610,
+          "mapName": "Trial: Century",
+          "x": 305,
+          "y": 161,
+          "count": 1
+        }
+      ],
+      "dropClassMetadata": [
+        {
+          "monsterId": 59374,
+          "classes": [
+            {
+              "id": 13,
+              "name": "Templar"
+            }
+          ]
+        }
+      ],
+      "liveApiRaw": {
+        "id": 35513,
+        "name": "Valmar's Dark Pearl",
+        "icon": "https://eehorizon.com/game-assets/icons/item/i00348.png",
+        "quality": 5,
+        "level": 60,
+        "type": 40,
+        "typeName": "Loot",
+        "description": "\"The shimmering pearl Valmar treasured. Whoever holds it becomes very greedy.\"",
+        "classes": [],
+        "stats": [],
+        "stack": 1,
+        "droppedBy": [
+          {
+            "id": 59374,
+            "name": "<Dark King> Valmar the Faceless",
+            "level": 60
+          },
+          {
+            "id": 40692,
+            "name": "<Dark King> Valmar the Faceless",
+            "level": 99
+          }
+        ],
+        "soldBy": [],
+        "recipes": [],
+        "usedIn": [],
+        "fromChests": [],
+        "fromQuests": [],
+        "contains": [],
+        "price": 2,
+        "flags": [
+          "noTrade",
+          "discardable",
+          "storable"
+        ],
+        "collection": {
+          "source": "Trial: Century Boss Monster Trophy",
+          "ref": 35510,
+          "count": 4
+        },
+        "effects": [
+          {
+            "id": 57080,
+            "name": "Valmar's Dark Pearl",
+            "text": "ACC +83\nBlock +5%\nWhen attacking, have 5% chance of increasing DEF by +1460 and EVA by +249 for 10 sec."
+          }
+        ]
+      },
+      "apiVerifiedDate": "2026-12-15",
+      "apiSourceURL": "https://eehorizon.com/api/v1/database/items/35513?lang=en",
+      "availabilityStatus": "unverified"
+    },
+    {
+      "id": "35509",
+      "name": "Jala's Execution Decree",
+      "type": "Loot",
+      "level": 60,
+      "quality": 5,
+      "slot": "trophy",
+      "source": "JSON Horizon",
+      "stats": {
+        "Dark Resistance": 5
+      },
+      "type_id": 40,
+      "classes": [],
+      "description": "\"When Jala executes his prisoners, he always lets them choose from two ways to die: they can either be stabbed to death or stabbed to death vigorously.\"",
+      "effects": [
+        {
+          "id": 57076,
+          "name": "Jala's Execution Decree",
+          "text": "Move SPD +5%\nDark Resistance +5\nAttacking has 15% chance to remove one debuff from caster."
+        }
+      ],
+      "raw": {
+        "id": 35509,
+        "name": "Jala's Execution Decree",
+        "icon": "https://eehorizon.com/game-assets/icons/item/i00404.png",
+        "quality": 5,
+        "level": 60,
+        "type": 40,
+        "typeName": "Loot",
+        "description": "\"When Jala executes his prisoners, he always lets them choose from two ways to die: they can either be stabbed to death or stabbed to death vigorously.\"",
+        "classes": [],
+        "stats": [],
+        "stack": 1,
+        "droppedBy": [
+          {
+            "id": 59370,
+            "name": "<Frenzied Killer> Jala",
+            "level": 60
+          },
+          {
+            "id": 40712,
+            "name": "<Frenzied Killer> Jala",
+            "level": 99
+          }
+        ],
+        "soldBy": [],
+        "recipes": [],
+        "usedIn": [],
+        "fromChests": [],
+        "fromQuests": [],
+        "contains": [],
+        "price": 2,
+        "flags": [
+          "noTrade",
+          "discardable",
+          "storable"
+        ],
+        "collection": {
+          "source": "Trial: Manor Boss Monster Trophy",
+          "ref": 34166,
+          "count": 5
+        },
+        "effects": [
+          {
+            "id": 57076,
+            "name": "Jala's Execution Decree",
+            "text": "Move SPD +5%\nDark Resistance +5\nAttacking has 15% chance to remove one debuff from caster."
+          }
+        ]
+      },
+      "permanentEffectStatLines": [
+        "Dark Resistance +5"
+      ],
+      "acquisition": "<Frenzied Killer> Jala — Trial: Manor (X:308, Y:284)",
+      "dropLocations": [
+        {
+          "mapId": 611,
+          "mapName": "Trial: Manor",
+          "x": 308,
+          "y": 284,
+          "count": 1
+        }
+      ],
+      "dropClassMetadata": [
+        {
+          "monsterId": 59370,
+          "classes": [
+            {
+              "id": 9,
+              "name": "Martial Artist"
+            }
+          ]
+        }
+      ],
+      "liveApiRaw": {
+        "id": 35509,
+        "name": "Jala's Execution Decree",
+        "icon": "https://eehorizon.com/game-assets/icons/item/i00404.png",
+        "quality": 5,
+        "level": 60,
+        "type": 40,
+        "typeName": "Loot",
+        "description": "\"When Jala executes his prisoners, he always lets them choose from two ways to die: they can either be stabbed to death or stabbed to death vigorously.\"",
+        "classes": [],
+        "stats": [],
+        "stack": 1,
+        "droppedBy": [
+          {
+            "id": 59370,
+            "name": "<Frenzied Killer> Jala",
+            "level": 60
+          },
+          {
+            "id": 40712,
+            "name": "<Frenzied Killer> Jala",
+            "level": 99
+          }
+        ],
+        "soldBy": [],
+        "recipes": [],
+        "usedIn": [],
+        "fromChests": [],
+        "fromQuests": [],
+        "contains": [],
+        "price": 2,
+        "flags": [
+          "noTrade",
+          "discardable",
+          "storable"
+        ],
+        "collection": {
+          "source": "Trial: Manor Boss Monster Trophy",
+          "ref": 34166,
+          "count": 5
+        },
+        "effects": [
+          {
+            "id": 57076,
+            "name": "Jala's Execution Decree",
+            "text": "Move SPD +5%\nDark Resistance +5\nAttacking has 15% chance to remove one debuff from caster."
+          }
+        ]
+      },
+      "apiVerifiedDate": "2026-12-15",
+      "apiSourceURL": "https://eehorizon.com/api/v1/database/items/35509?lang=en",
+      "availabilityStatus": "unverified"
+    },
+    {
+      "id": "34165",
+      "name": "Jala's Suffering Log",
+      "type": "Loot",
+      "level": 59,
+      "quality": 5,
+      "slot": "trophy",
+      "source": "JSON Horizon",
+      "stats": {
+        "LCK": 41
+      },
+      "type_id": 40,
+      "classes": [],
+      "description": "\"Jala always wrote about his crimes in this notebook. It's said the sound of crying comes from this book in the night.\"",
+      "effects": [
+        {
+          "id": 54060,
+          "name": "Jala's Suffering Log",
+          "text": "LCK +41\nAttacking or casting skills has 8% chance to randomly cancel two negative statuses."
+        }
+      ],
+      "raw": {
+        "id": 34165,
+        "name": "Jala's Suffering Log",
+        "icon": "https://eehorizon.com/game-assets/icons/item/i00138.png",
+        "quality": 5,
+        "level": 59,
+        "type": 40,
+        "typeName": "Loot",
+        "description": "\"Jala always wrote about his crimes in this notebook. It's said the sound of crying comes from this book in the night.\"",
+        "classes": [],
+        "stats": [],
+        "stack": 1,
+        "droppedBy": [
+          {
+            "id": 59323,
+            "name": "<Frenzied Killer> Jala",
+            "level": 59
+          },
+          {
+            "id": 40712,
+            "name": "<Frenzied Killer> Jala",
+            "level": 99
+          }
+        ],
+        "soldBy": [],
+        "recipes": [],
+        "usedIn": [],
+        "fromChests": [],
+        "fromQuests": [],
+        "contains": [],
+        "price": 2,
+        "flags": [
+          "noTrade",
+          "discardable",
+          "storable"
+        ],
+        "collection": {
+          "source": "Manor Instance Enemy Trophy",
+          "ref": 34162,
+          "count": 4
+        },
+        "effects": [
+          {
+            "id": 54060,
+            "name": "Jala's Suffering Log",
+            "text": "LCK +41\nAttacking or casting skills has 8% chance to randomly cancel two negative statuses."
+          }
+        ]
+      },
+      "permanentEffectStatLines": [
+        "LCK +41"
+      ],
+      "acquisition": "<Frenzied Killer> Jala — Manor <Party> (X:308, Y:284)",
+      "dropLocations": [
+        {
+          "mapId": 206,
+          "mapName": "Manor <Party>",
+          "x": 308,
+          "y": 284,
+          "count": 1
+        }
+      ],
+      "liveApiRaw": {
+        "id": 34165,
+        "name": "Jala's Suffering Log",
+        "icon": "https://eehorizon.com/game-assets/icons/item/i00138.png",
+        "quality": 5,
+        "level": 59,
+        "type": 40,
+        "typeName": "Loot",
+        "description": "\"Jala always wrote about his crimes in this notebook. It's said the sound of crying comes from this book in the night.\"",
+        "classes": [],
+        "stats": [],
+        "stack": 1,
+        "droppedBy": [
+          {
+            "id": 59323,
+            "name": "<Frenzied Killer> Jala",
+            "level": 59
+          },
+          {
+            "id": 40712,
+            "name": "<Frenzied Killer> Jala",
+            "level": 99
+          }
+        ],
+        "soldBy": [],
+        "recipes": [],
+        "usedIn": [],
+        "fromChests": [],
+        "fromQuests": [],
+        "contains": [],
+        "price": 2,
+        "flags": [
+          "noTrade",
+          "discardable",
+          "storable"
+        ],
+        "collection": {
+          "source": "Manor Instance Enemy Trophy",
+          "ref": 34162,
+          "count": 4
+        },
+        "effects": [
+          {
+            "id": 54060,
+            "name": "Jala's Suffering Log",
+            "text": "LCK +41\nAttacking or casting skills has 8% chance to randomly cancel two negative statuses."
+          }
+        ]
+      },
+      "apiVerifiedDate": "2026-12-15",
+      "apiSourceURL": "https://eehorizon.com/api/v1/database/items/34165?lang=en",
+      "availabilityStatus": "unverified"
+    },
+    {
+      "id": "34149",
+      "name": "Kenny's Pickaxe",
+      "type": "Loot",
+      "level": 37,
+      "quality": 5,
+      "slot": "trophy",
+      "source": "JSON Horizon",
+      "stats": {
+        "AGI": 27
+      },
+      "type_id": 40,
+      "classes": [],
+      "description": "\"Made by Kenny himself, it not only has the basic function of a picker, but also amazing tools.\"",
+      "effects": [
+        {
+          "id": 54044,
+          "name": "Kenny's Mattock",
+          "text": "AGI +27\nAttacking has a 10% chance to randomly cancel one positive status on target's enemy. Doesn't affect Bosses."
+        }
+      ],
+      "raw": {
+        "id": 34149,
+        "name": "Kenny's Pickaxe",
+        "icon": "https://eehorizon.com/game-assets/icons/item/i00457.png",
+        "quality": 5,
+        "level": 37,
+        "type": 40,
+        "typeName": "Loot",
+        "description": "\"Made by Kenny himself, it not only has the basic function of a picker, but also amazing tools.\"",
+        "classes": [],
+        "stats": [],
+        "stack": 1,
+        "droppedBy": [
+          {
+            "id": 59305,
+            "name": "<Carmela Overseer> Kenny",
+            "level": 37
+          },
+          {
+            "id": 40658,
+            "name": "<Carmela Overseer> Kenny",
+            "level": 99
+          }
+        ],
+        "soldBy": [],
+        "recipes": [],
+        "usedIn": [],
+        "fromChests": [
+          {
+            "id": 13007,
+            "name": "Monarch Dungeon Container",
+            "icon": "https://eehorizon.com/game-assets/icons/item/i00380.png",
+            "quality": 4,
+            "quantity": 1
+          }
+        ],
+        "fromQuests": [],
+        "contains": [],
+        "price": 2,
+        "flags": [
+          "noTrade",
+          "discardable",
+          "storable"
+        ],
+        "collection": {
+          "source": "Ulta Hall Instance Enemy Trophy",
+          "ref": 34149,
+          "count": 3
+        },
+        "effects": [
+          {
+            "id": 54044,
+            "name": "Kenny's Mattock",
+            "text": "AGI +27\nAttacking has a 10% chance to randomly cancel one positive status on target's enemy. Doesn't affect Bosses."
+          }
+        ]
+      },
+      "permanentEffectStatLines": [
+        "AGI +27"
+      ],
+      "liveApiRaw": {
+        "id": 34149,
+        "name": "Kenny's Pickaxe",
+        "icon": "https://eehorizon.com/game-assets/icons/item/i00457.png",
+        "quality": 5,
+        "level": 37,
+        "type": 40,
+        "typeName": "Loot",
+        "description": "\"Made by Kenny himself, it not only has the basic function of a picker, but also amazing tools.\"",
+        "classes": [],
+        "stats": [],
+        "stack": 1,
+        "droppedBy": [
+          {
+            "id": 59305,
+            "name": "<Carmela Overseer> Kenny",
+            "level": 37
+          },
+          {
+            "id": 40658,
+            "name": "<Carmela Overseer> Kenny",
+            "level": 99
+          }
+        ],
+        "soldBy": [],
+        "recipes": [],
+        "usedIn": [],
+        "fromChests": [
+          {
+            "id": 13007,
+            "name": "Monarch Dungeon Container",
+            "icon": "https://eehorizon.com/game-assets/icons/item/i00380.png",
+            "quality": 4,
+            "quantity": 1
+          }
+        ],
+        "fromQuests": [],
+        "contains": [],
+        "price": 2,
+        "flags": [
+          "noTrade",
+          "discardable",
+          "storable"
+        ],
+        "collection": {
+          "source": "Ulta Hall Instance Enemy Trophy",
+          "ref": 34149,
+          "count": 3
+        },
+        "effects": [
+          {
+            "id": 54044,
+            "name": "Kenny's Mattock",
+            "text": "AGI +27\nAttacking has a 10% chance to randomly cancel one positive status on target's enemy. Doesn't affect Bosses."
+          }
+        ]
+      },
+      "apiVerifiedDate": "2026-12-15",
+      "apiSourceURL": "https://eehorizon.com/api/v1/database/items/34149?lang=en",
+      "availabilityStatus": "unverified"
+    },
+    {
+      "id": "34782",
+      "name": "Axe Moss's Eternal Flame Candle",
+      "type": "Loot",
+      "level": 50,
+      "quality": 5,
+      "slot": "trophy",
+      "source": "JSON Horizon",
+      "stats": {
+        "STR": 35,
+        "HP": 249
+      },
+      "type_id": 40,
+      "classes": [],
+      "description": "\"This candle can't be blown out. A scientist made the magical equipment inside of it, deliberately designing it to look like an ordinary candle.\"",
+      "effects": [
+        {
+          "id": 54427,
+          "name": "Axe Moss's Eternal Flame Candle",
+          "text": "Attacking has 3% chance to Disarm target; close combat weapons become ATK 0; lasts 8 seconds; can't be canceled. Doesn't affect Bosses."
+        }
+      ],
+      "raw": {
+        "id": 34782,
+        "name": "Axe Moss's Eternal Flame Candle",
+        "icon": "https://eehorizon.com/game-assets/icons/item/i00347.png",
+        "quality": 5,
+        "level": 50,
+        "type": 40,
+        "typeName": "Loot",
+        "description": "\"This candle can't be blown out. A scientist made the magical equipment inside of it, deliberately designing it to look like an ordinary candle.\"",
+        "classes": [],
+        "stats": [
+          {
+            "key": "str",
+            "value": 35
+          },
+          {
+            "key": "hp",
+            "value": 249
+          }
+        ],
+        "stack": 1,
+        "droppedBy": [
+          {
+            "id": 59333,
+            "name": "<Vileshark Armorer> Axe Moss",
+            "level": 50
+          },
+          {
+            "id": 40644,
+            "name": "<Vileshark Armorer> Axe Moss",
+            "level": 99
+          }
+        ],
+        "soldBy": [],
+        "recipes": [],
+        "usedIn": [],
+        "fromChests": [],
+        "fromQuests": [],
+        "contains": [],
+        "price": 2,
+        "flags": [
+          "noTrade",
+          "discardable",
+          "storable"
+        ],
+        "collection": {
+          "source": "Trial: Vileshark HQ Boss Monster Trophy",
+          "ref": 34782,
+          "count": 4
+        },
+        "effects": [
+          {
+            "id": 54427,
+            "name": "Axe Moss's Eternal Flame Candle",
+            "text": "Attacking has 3% chance to Disarm target; close combat weapons become ATK 0; lasts 8 seconds; can't be canceled. Doesn't affect Bosses."
+          }
+        ]
+      },
+      "liveApiRaw": {
+        "id": 34782,
+        "name": "Axe Moss's Eternal Flame Candle",
+        "icon": "https://eehorizon.com/game-assets/icons/item/i00347.png",
+        "quality": 5,
+        "level": 50,
+        "type": 40,
+        "typeName": "Loot",
+        "description": "\"This candle can't be blown out. A scientist made the magical equipment inside of it, deliberately designing it to look like an ordinary candle.\"",
+        "classes": [],
+        "stats": [
+          {
+            "key": "str",
+            "value": 35
+          },
+          {
+            "key": "hp",
+            "value": 249
+          }
+        ],
+        "stack": 1,
+        "droppedBy": [
+          {
+            "id": 59333,
+            "name": "<Vileshark Armorer> Axe Moss",
+            "level": 50
+          },
+          {
+            "id": 40644,
+            "name": "<Vileshark Armorer> Axe Moss",
+            "level": 99
+          }
+        ],
+        "soldBy": [],
+        "recipes": [],
+        "usedIn": [],
+        "fromChests": [],
+        "fromQuests": [],
+        "contains": [],
+        "price": 2,
+        "flags": [
+          "noTrade",
+          "discardable",
+          "storable"
+        ],
+        "collection": {
+          "source": "Trial: Vileshark HQ Boss Monster Trophy",
+          "ref": 34782,
+          "count": 4
+        },
+        "effects": [
+          {
+            "id": 54427,
+            "name": "Axe Moss's Eternal Flame Candle",
+            "text": "Attacking has 3% chance to Disarm target; close combat weapons become ATK 0; lasts 8 seconds; can't be canceled. Doesn't affect Bosses."
+          }
+        ]
+      },
+      "apiVerifiedDate": "2026-12-15",
+      "apiSourceURL": "https://eehorizon.com/api/v1/database/items/34782?lang=en",
+      "availabilityStatus": "unverified"
+    },
+    {
+      "id": "34786",
+      "name": "Kenny's Black Flame Stone",
+      "type": "Loot",
+      "level": 50,
+      "quality": 5,
+      "slot": "trophy",
+      "source": "JSON Horizon",
+      "stats": {
+        "AGI": 35
+      },
+      "type_id": 40,
+      "classes": [],
+      "description": "\"It reads, 'Caution: HOT.' But anyone reading the puny print has probably already been burnt.\"",
+      "effects": [
+        {
+          "id": 54431,
+          "name": "Kenny's Black Flame Stone",
+          "text": "AGI +35\nMalice caused by attacks -5%\nAttacking has a 10% chance to randomly cancel a positive status of the enemy. Doesn't affect Bosses."
+        }
+      ],
+      "raw": {
+        "id": 34786,
+        "name": "Kenny's Black Flame Stone",
+        "icon": "https://eehorizon.com/game-assets/icons/item/i00355.png",
+        "quality": 5,
+        "level": 50,
+        "type": 40,
+        "typeName": "Loot",
+        "description": "\"It reads, 'Caution: HOT.' But anyone reading the puny print has probably already been burnt.\"",
+        "classes": [],
+        "stats": [],
+        "stack": 1,
+        "droppedBy": [
+          {
+            "id": 59336,
+            "name": "<Carmela Overseer> Kenny",
+            "level": 50
+          },
+          {
+            "id": 40658,
+            "name": "<Carmela Overseer> Kenny",
+            "level": 99
+          }
+        ],
+        "soldBy": [],
+        "recipes": [],
+        "usedIn": [],
+        "fromChests": [],
+        "fromQuests": [],
+        "contains": [],
+        "price": 2,
+        "flags": [
+          "noTrade",
+          "discardable",
+          "storable"
+        ],
+        "collection": {
+          "source": "Trial: Ulta Hall Boss Monster Trophy",
+          "ref": 34786,
+          "count": 4
+        },
+        "effects": [
+          {
+            "id": 54431,
+            "name": "Kenny's Black Flame Stone",
+            "text": "AGI +35\nMalice caused by attacks -5%\nAttacking has a 10% chance to randomly cancel a positive status of the enemy. Doesn't affect Bosses."
+          }
+        ]
+      },
+      "permanentEffectStatLines": [
+        "AGI +35"
+      ],
+      "liveApiRaw": {
+        "id": 34786,
+        "name": "Kenny's Black Flame Stone",
+        "icon": "https://eehorizon.com/game-assets/icons/item/i00355.png",
+        "quality": 5,
+        "level": 50,
+        "type": 40,
+        "typeName": "Loot",
+        "description": "\"It reads, 'Caution: HOT.' But anyone reading the puny print has probably already been burnt.\"",
+        "classes": [],
+        "stats": [],
+        "stack": 1,
+        "droppedBy": [
+          {
+            "id": 59336,
+            "name": "<Carmela Overseer> Kenny",
+            "level": 50
+          },
+          {
+            "id": 40658,
+            "name": "<Carmela Overseer> Kenny",
+            "level": 99
+          }
+        ],
+        "soldBy": [],
+        "recipes": [],
+        "usedIn": [],
+        "fromChests": [],
+        "fromQuests": [],
+        "contains": [],
+        "price": 2,
+        "flags": [
+          "noTrade",
+          "discardable",
+          "storable"
+        ],
+        "collection": {
+          "source": "Trial: Ulta Hall Boss Monster Trophy",
+          "ref": 34786,
+          "count": 4
+        },
+        "effects": [
+          {
+            "id": 54431,
+            "name": "Kenny's Black Flame Stone",
+            "text": "AGI +35\nMalice caused by attacks -5%\nAttacking has a 10% chance to randomly cancel a positive status of the enemy. Doesn't affect Bosses."
+          }
+        ]
+      },
+      "apiVerifiedDate": "2026-12-15",
+      "apiSourceURL": "https://eehorizon.com/api/v1/database/items/34786?lang=en",
+      "availabilityStatus": "unverified"
+    },
+    {
+      "id": "23158",
+      "name": "Fortune Gem Lv3",
+      "level": 55,
+      "quality": 5,
+      "type": "Gem",
+      "type_id": 46,
+      "slot": "gem",
+      "classes": [],
+      "stats": {
+        "AGI": 5,
+        "LCK": 9
+      },
+      "effects": [],
+      "description": "To inlay the item, right-click on it, and select a piece of equipment with sockets.\nCan only be used on Lv55+ items.",
+      "source": "Horizon API",
+      "liveApiRaw": {
+        "id": 23158,
+        "name": "Fortune Gem Lv3",
+        "icon": "https://eehorizon.com/game-assets/icons/item/i00363.png",
+        "quality": 5,
+        "level": 55,
+        "type": 46,
+        "typeName": "Gem",
+        "description": "To inlay the item, right-click on it, and select a piece of equipment with sockets.\nCan only be used on Lv55+ items.",
+        "classes": [],
+        "stats": [
+          {
+            "key": "agi",
+            "value": 5
+          },
+          {
+            "key": "lck",
+            "value": 9
+          }
+        ],
+        "stack": 999,
+        "droppedBy": [],
+        "soldBy": [],
+        "recipes": [
+          {
+            "id": 2119,
+            "materials": [
+              {
+                "id": 23173,
+                "name": "Formula: Fortune Gem Lv3",
+                "icon": "https://eehorizon.com/game-assets/icons/item/i00516.png",
+                "quality": 5,
+                "quantity": 1
+              },
+              {
+                "id": 23157,
+                "name": "Fortune Gem Lv2",
+                "icon": "https://eehorizon.com/game-assets/icons/item/i00363.png",
+                "quality": 5,
+                "quantity": 2
+              }
+            ],
+            "result": {
+              "id": 23158,
+              "name": "Fortune Gem Lv3",
+              "icon": "https://eehorizon.com/game-assets/icons/item/i00363.png",
+              "quality": 5,
+              "quantity": 1
+            },
+            "kind": "formula",
+            "cost": 1000,
+            "rate": 50
+          }
+        ],
+        "usedIn": [],
+        "fromChests": [
+          {
+            "id": 51246,
+            "name": "Fourth Dimension Bag",
+            "icon": "https://eehorizon.com/game-assets/icons/item/i00796.png",
+            "quality": 3,
+            "quantity": 1
+          }
+        ],
+        "fromQuests": [],
+        "contains": [],
+        "price": 10,
+        "flags": [
+          "noTrade",
+          "discardable",
+          "storable",
+          "canUse"
+        ]
+      },
+      "apiVerifiedDate": "2026-12-15",
+      "apiSourceURL": "https://eehorizon.com/api/v1/database/items/23158?lang=en",
+      "availabilityStatus": "unverified",
+      "raw": {
+        "id": 23158,
+        "name": "Fortune Gem Lv3",
+        "icon": "https://eehorizon.com/game-assets/icons/item/i00363.png",
+        "quality": 5,
+        "level": 55,
+        "type": 46,
+        "typeName": "Gem",
+        "description": "To inlay the item, right-click on it, and select a piece of equipment with sockets.\nCan only be used on Lv55+ items.",
+        "classes": [],
+        "stats": [
+          {
+            "key": "agi",
+            "value": 5
+          },
+          {
+            "key": "lck",
+            "value": 9
+          }
+        ],
+        "stack": 999,
+        "droppedBy": [],
+        "soldBy": [],
+        "recipes": [
+          {
+            "id": 2119,
+            "materials": [
+              {
+                "id": 23173,
+                "name": "Formula: Fortune Gem Lv3",
+                "icon": "https://eehorizon.com/game-assets/icons/item/i00516.png",
+                "quality": 5,
+                "quantity": 1
+              },
+              {
+                "id": 23157,
+                "name": "Fortune Gem Lv2",
+                "icon": "https://eehorizon.com/game-assets/icons/item/i00363.png",
+                "quality": 5,
+                "quantity": 2
+              }
+            ],
+            "result": {
+              "id": 23158,
+              "name": "Fortune Gem Lv3",
+              "icon": "https://eehorizon.com/game-assets/icons/item/i00363.png",
+              "quality": 5,
+              "quantity": 1
+            },
+            "kind": "formula",
+            "cost": 1000,
+            "rate": 50
+          }
+        ],
+        "usedIn": [],
+        "fromChests": [
+          {
+            "id": 51246,
+            "name": "Fourth Dimension Bag",
+            "icon": "https://eehorizon.com/game-assets/icons/item/i00796.png",
+            "quality": 3,
+            "quantity": 1
+          }
+        ],
+        "fromQuests": [],
+        "contains": [],
+        "price": 10,
+        "flags": [
+          "noTrade",
+          "discardable",
+          "storable",
+          "canUse"
+        ],
+        "sourceURL": "https://eehorizon.com/database/items/23158"
+      }
+    },
+    {
+      "id": "23149",
+      "name": "Acceleration Gem Lv3",
+      "level": 55,
+      "quality": 5,
+      "type": "Gem",
+      "type_id": 46,
+      "slot": "gem",
+      "classes": [],
+      "stats": {
+        "AGI": 9,
+        "LCK": 5
+      },
+      "effects": [],
+      "description": "To inlay the item, right-click on it, and select a piece of equipment with sockets.\nCan only be used on Lv55+ items.",
+      "source": "Horizon API",
+      "liveApiRaw": {
+        "id": 23149,
+        "name": "Acceleration Gem Lv3",
+        "icon": "https://eehorizon.com/game-assets/icons/item/i00360.png",
+        "quality": 5,
+        "level": 55,
+        "type": 46,
+        "typeName": "Gem",
+        "description": "To inlay the item, right-click on it, and select a piece of equipment with sockets.\nCan only be used on Lv55+ items.",
+        "classes": [],
+        "stats": [
+          {
+            "key": "agi",
+            "value": 9
+          },
+          {
+            "key": "lck",
+            "value": 5
+          }
+        ],
+        "stack": 999,
+        "droppedBy": [],
+        "soldBy": [],
+        "recipes": [
+          {
+            "id": 2110,
+            "materials": [
+              {
+                "id": 23164,
+                "name": "Formula: Acceleration Gem Lv3",
+                "icon": "https://eehorizon.com/game-assets/icons/item/i00516.png",
+                "quality": 5,
+                "quantity": 1
+              },
+              {
+                "id": 23148,
+                "name": "Acceleration Gem Lv2",
+                "icon": "https://eehorizon.com/game-assets/icons/item/i00360.png",
+                "quality": 5,
+                "quantity": 2
+              }
+            ],
+            "result": {
+              "id": 23149,
+              "name": "Acceleration Gem Lv3",
+              "icon": "https://eehorizon.com/game-assets/icons/item/i00360.png",
+              "quality": 5,
+              "quantity": 1
+            },
+            "kind": "formula",
+            "cost": 1000,
+            "rate": 50
+          }
+        ],
+        "usedIn": [],
+        "fromChests": [
+          {
+            "id": 51246,
+            "name": "Fourth Dimension Bag",
+            "icon": "https://eehorizon.com/game-assets/icons/item/i00796.png",
+            "quality": 3,
+            "quantity": 1
+          }
+        ],
+        "fromQuests": [],
+        "contains": [],
+        "price": 10,
+        "flags": [
+          "noTrade",
+          "discardable",
+          "storable",
+          "canUse"
+        ]
+      },
+      "apiVerifiedDate": "2026-12-15",
+      "apiSourceURL": "https://eehorizon.com/api/v1/database/items/23149?lang=en",
+      "availabilityStatus": "unverified",
+      "raw": {
+        "id": 23149,
+        "name": "Acceleration Gem Lv3",
+        "icon": "https://eehorizon.com/game-assets/icons/item/i00360.png",
+        "quality": 5,
+        "level": 55,
+        "type": 46,
+        "typeName": "Gem",
+        "description": "To inlay the item, right-click on it, and select a piece of equipment with sockets.\nCan only be used on Lv55+ items.",
+        "classes": [],
+        "stats": [
+          {
+            "key": "agi",
+            "value": 9
+          },
+          {
+            "key": "lck",
+            "value": 5
+          }
+        ],
+        "stack": 999,
+        "droppedBy": [],
+        "soldBy": [],
+        "recipes": [
+          {
+            "id": 2110,
+            "materials": [
+              {
+                "id": 23164,
+                "name": "Formula: Acceleration Gem Lv3",
+                "icon": "https://eehorizon.com/game-assets/icons/item/i00516.png",
+                "quality": 5,
+                "quantity": 1
+              },
+              {
+                "id": 23148,
+                "name": "Acceleration Gem Lv2",
+                "icon": "https://eehorizon.com/game-assets/icons/item/i00360.png",
+                "quality": 5,
+                "quantity": 2
+              }
+            ],
+            "result": {
+              "id": 23149,
+              "name": "Acceleration Gem Lv3",
+              "icon": "https://eehorizon.com/game-assets/icons/item/i00360.png",
+              "quality": 5,
+              "quantity": 1
+            },
+            "kind": "formula",
+            "cost": 1000,
+            "rate": 50
+          }
+        ],
+        "usedIn": [],
+        "fromChests": [
+          {
+            "id": 51246,
+            "name": "Fourth Dimension Bag",
+            "icon": "https://eehorizon.com/game-assets/icons/item/i00796.png",
+            "quality": 3,
+            "quantity": 1
+          }
+        ],
+        "fromQuests": [],
+        "contains": [],
+        "price": 10,
+        "flags": [
+          "noTrade",
+          "discardable",
+          "storable",
+          "canUse"
+        ],
+        "sourceURL": "https://eehorizon.com/database/items/23149"
+      }
     }
   ],
   "classes": [],
@@ -12420,6 +14252,103 @@
         "cloak": 65003,
         "notes": "Retain Horizon item bases. Seek confirmed physical/ACC/CRIT/CRIT DMG/HP/resistance rolls and high base quality; exact prefix and Prism roll pool/frontier not verified. Do not spend until replacement base selected."
       }
+    },
+    "currentPvP": {
+      "date": "2026-12-15",
+      "scope": "Personal immediate recommendations only; retain all global options",
+      "build": "Ursun Martial Artist Lv60 physical PvP, 1v1; no currently unavailable Horizon weapons/armor, no expensive arena gear, craft availability unverified",
+      "status": "Database-backed plan, drop activation and best-in-slot not empirically proven",
+      "armor": {
+        "retainSet": 290,
+        "reason": "owned 5/5 +3, good permanent ACC and critical damage, no craft/arena expenditure",
+        "baseTotals": {
+          "DEF": 4215,
+          "STR": 176,
+          "AGI": 153,
+          "LCK": 110,
+          "ACC": 100,
+          "physicalCritDamagePoints": 35,
+          "HP": 1243,
+          "MP": 1160
+        },
+        "observedFortifiedArmorDEF": 4591,
+        "alternatives": [
+          {
+            "id": 24,
+            "reason": "classic Doomsday: +51 STR, +35 ACC, +10 crit damage vs Temple, -36 AGI, loses 4% double strike and M-CRIT bonuses; sources level63/craft and medal expensive, not current target"
+          },
+          {
+            "id": 60,
+            "reason": "Peryn Storm: +192 EVA, +63 AGI, -89 STR, -100 ACC, -35 CRIT DMG; recipe/medals or lvl63 chest, not current target"
+          }
+        ]
+      },
+      "weapons": {
+        "mainHand": 30382,
+        "secondary": 30390,
+        "secondaryAlternatives": [
+          26370,
+          30344,
+          30316,
+          30325
+        ],
+        "dropPlan": "Trial Crimson Tuka Tufa and Scion; no crafting needed if drops active",
+        "confirmDualCestusAndOffhandProc": true,
+        "rawPairDelta": {
+          "PATK": 1115,
+          "STR": 23,
+          "AGI": -23,
+          "ACC": -35,
+          "EVA": -28,
+          "attackSpeed": -35
+        },
+        "fortification": "First confirm final weapon/availability. +8 observed on Metal Club only, target not a guarantee of other weapon rates. Compare costs. Preserve armor +3 until better gear established."
+      },
+      "trophies": {
+        "general": [
+          35513,
+          35509
+        ],
+        "accessible": [
+          34165,
+          34163
+        ],
+        "offensive": [
+          35513,
+          35517
+        ],
+        "antiBuff": [
+          34786,
+          34149
+        ],
+        "antiMelee": [
+          34782,
+          35513
+        ],
+        "againstMagic": [
+          35509,
+          34946
+        ],
+        "conditionalCraftedCleanse": 35446,
+        "notes": "Pickaxe and Black Flame Stone lower level but 10% strip positive buff, Axe Moss 3% disarm 8s; live eligibility and immunity to test. Jala proc needs attack; normal 8% chance on attack or skill cast to remove two random negative statuses. No automatic hard-CC escape. Valmar gives permanent ACC83 and proc 1460 DEF/249 EVA. Don't assume stat effects numerically stack or translate to sheet at face value."
+      },
+      "accessories": {
+        "retain": [
+          65001,
+          65001,
+          65002,
+          65003
+        ],
+        "target": "First prioritize physical crit damage under 300%, accuracy, physical resistance, received damage reduction, max HP; prefer observed rolls, exact roll pool unknown. Attaquant cape +40 phys crit instead of +22; Gory +6 phys CRIT DMG on observed 104% variant. Compare against higher DEF current Devoue. Do not chase perfect roll at high cost. Keep existing rings for 20 displayed elemental resistances; Hurricane ring conditional swap, -10 elemental resistance +31 ACC +17 CRIT and heal proc."
+      },
+      "gems": {
+        "recommended": [
+          23158,
+          23149
+        ],
+        "notes": "Repeat same gem per validated sockets; Fortune +9 LCK/+5 AGI and Acceleration +9 AGI/+5 LCK; compare trade-off. Level55+ items. Actual availability sockets and gem crafting unverified. No speculative socket counts or enchants."
+      },
+      "availability": "Each item is confirmed in DB not necessarily live; user confirms accessories Horizon and existing Temple; trial quests visible but listed drop access not verified."
     }
   },
   "historicalSources": [
@@ -12445,7 +14374,8 @@
     "Resolve blunt vs slash source/category of +5 resistance; player confirms display bug and 5% blunt resistance.",
     "Confirm all link effects; measure Energy of Defense II alone and compare survival against Endurance II under matched conditions",
     "Arena 194: verify 2-piece and 5-piece HP stacking (possible 30,000 total), activation in formal 1v1 versus ordinary duel, actual socket capacities, and medal currency; compare offhand procs and sword equip.",
-    "Controlled test of fortification curve on Gauntlets; observed +8 Metal Club around +38% base weapon attack and +31 STR AGI, +2 Dagger around +6%; do not generalize until verified."
+    "Controlled test of fortification curve on Gauntlets; observed +8 Metal Club around +38% base weapon attack and +31 STR AGI, +2 Dagger around +6%; do not generalize until verified.",
+    "Controlled duel: confirm both distinct cestus can be equipped and offhand proc triggers; confirm direct drops and sockets/prism pool; test Jala cleanse, Valmar mitigation, Kenny buff strip, Axe Moss disarm and immunity."
   ],
   "npcs": [
     {
