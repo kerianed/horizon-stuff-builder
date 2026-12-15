@@ -10,7 +10,10 @@
     "additionalSets": 19,
     "newLiveJSONItems": 48,
     "comparisonProfiles": 1,
-    "additionalBuildProfiles": 1
+    "additionalBuildProfiles": 1,
+    "ninjaObservedClassSkills": 7,
+    "ninjaObservedDistinctCertificateLinks": 5,
+    "ninjaObservedPets": 2
   },
   "items": [
     {
@@ -14645,12 +14648,15 @@
     "currentTrialPvE": {
       "profileId": "ursun-ninja-pve-2026-12-15",
       "priority": [
-        "Test Dragon de la rivière II against actual King boss; +16% final damage versus that category",
-        "Test Assauts mortels II instead of Objectif rapide I while preserving links",
-        "Conditional 5 KP: Amélioration de l'ombre fantôme for cooldown if skill actively used; alternative 5 Thunderclap Blade for solo survival if Horizon confirms effect/cost",
-        "Keep current weapon and Temple armor while higher upgrades unavailable; avoid expensive temporary gem/enchant investment"
+        "Maintain Briar prayer and Lux battle for now; test physical battle pet alternative instead of switching Briar into battle and losing prayer ATK/critical/ASPD.",
+        "Keep observed 4-green/3-orange layout until its 2H weapon ATK +20%, LCK +20%, DMG +8%, AGI +20% effects are preserved in an alternative; Fang applies only to named shared skills.",
+        "Test green Assauts mortels II replacing Objectif rapide I in the same slot; check all five links then compare DPS.",
+        "For King or Elite boss test conditional +16% final damage certificate only if resulting link penalties do not outweigh bonus; identify enemy type first.",
+        "Use Encourager shared skill even level 1 (double strike +15%, STR+14 for 30s); consider leveling after inspecting actual silver/gold cost and rank progression.",
+        "For remaining 5 KP, rank 5 Amélioration de l'ombre fantôme (cost extrapolated from rank1), brings 30s cooldown toward 15s; 12s buff and 5 battle energy, so maximum theoretical uptime changes 40% to 80% if energy suffices.",
+        "Use Cœur Remnant for heal, parry and energy, Tornado at 3 marks for survival; Echo du tonnerre at >=4 energy when not reserving energy for Assaut de fantôme."
       ],
-      "notes": "Compare matched target, identical buffs, proc uptime, link changes and repeated samples. No claim different final damage bonuses stack."
+      "notes": "No assumed stacking of double/triple procs, link duplicate effects or weapon / final damage multipliers. Actual hit coefficients except Démon and Echo not confirmed. All recommendations are test candidates."
     },
     "currentPvPCertificatePriority": {
       "name": "Lutte contre le dragon II",
@@ -14683,7 +14689,8 @@
     "Arena 194: verify 2-piece and 5-piece HP stacking (possible 30,000 total), activation in formal 1v1 versus ordinary duel, actual socket capacities, and medal currency; compare offhand procs and sword equip.",
     "Controlled test of fortification curve on Gauntlets; observed +8 Metal Club around +38% base weapon attack and +31 STR AGI, +2 Dagger around +6%; do not generalize until verified.",
     "Controlled duel: confirm both distinct cestus can be equipped and offhand proc triggers; confirm direct drops and sockets/prism pool; test Jala cleanse, Valmar mitigation, Kenny buff strip, Axe Moss disarm and immunity.",
-    "Ninja: verify new class talent named effects and KP higher ranks; measure King vs non-King certificate, compare proc uptime and links, clarify shuriken ID and accessory double/triple stacking."
+    "Ninja: verify new class talent named effects and KP higher ranks; measure King vs non-King certificate, compare proc uptime and links, clarify shuriken ID and accessory double/triple stacking.",
+    "Latest Ninja skill video: confirm exact common skill max-rank effects, full flat skill damage coefficients, mark refresh/consumption, boss debuff applicability, skill energy cap and actual inter-skill lockouts. Match pet items IDs and exact physical vs magical pet attack damage."
   ],
   "npcs": [
     {
@@ -16888,7 +16895,47 @@
             "source": "Horizon in-game Ninja build video, 2026-12-15, 53.63s"
           }
         ],
-        "linkStatus": "Four green / three orange equipped; exact current links not captured; duplicates may not stack."
+        "linkStatus": "Confirmed 5 distinct effects on current 4-green/3-orange layout. AGI is shown twice but tooltip excludes duplicate stacking. Specific replacement combinations require test; preserve two-handed weapon bonus and Nanotechnology.",
+        "links": [
+          {
+            "name": "2 H Maître d'arme",
+            "effect": "Equipped two-handed weapon ATK and M-ATK +20%",
+            "location": "top-left",
+            "timeSec": 19,
+            "source": "Horizon in-game video, 2026-12-15 15:58, 57.8333s; player confirms no glyphs and only pet buffs active."
+          },
+          {
+            "name": "Augmentation de la chance",
+            "effect": "LCK +20%",
+            "location": "top-middle",
+            "timeSec": 17,
+            "source": "Horizon in-game video, 2026-12-15 15:58, 57.8333s; player confirms no glyphs and only pet buffs active."
+          },
+          {
+            "name": "Nanotechnologie de l'ingénieur",
+            "effect": "DMG +8%",
+            "location": "bottom-left",
+            "timeSec": 20,
+            "source": "Horizon in-game video, 2026-12-15 15:58, 57.8333s; player confirms no glyphs and only pet buffs active."
+          },
+          {
+            "name": "Fang de destruction",
+            "effect": "Slam and Fury Hit damage +50%",
+            "location": "bottom-middle",
+            "timeSec": 22,
+            "source": "Horizon in-game video, 2026-12-15 15:58, 57.8333s; player confirms no glyphs and only pet buffs active."
+          },
+          {
+            "name": "Augmentation de l'agilité",
+            "effect": "AGI +20%",
+            "locations": [
+              "bottom-right inner",
+              "bottom-right outer"
+            ],
+            "timeSec": 23,
+            "source": "Horizon in-game video, 2026-12-15 15:58, 57.8333s; player confirms no glyphs and only pet buffs active."
+          }
+        ]
       },
       "equipment": {
         "weapon": {
@@ -17120,7 +17167,7 @@
         }
       },
       "limitations": [
-        "Buffs active; not unbuffed base stats.",
+        "Player confirms only pet buffs active; observed stats already include active pet effects. Not an unequipped/unbuffed state.",
         "Physical resistance panel shows zero, contrary to tooltip and previously reported display bug.",
         "Proc stacking, actual critical formula, King classification and individual link effects untested.",
         "User reports CRIT DMG cap 300%.",
@@ -17128,7 +17175,437 @@
       ],
       "goals": [
         "Farm Trials efficiently on current server while funding Martial Artist PvP; avoid unsupported availability claims."
-      ]
+      ],
+      "latestEvidence": {
+        "source": "Horizon in-game video, 2026-12-15 15:58, 57.8333s; player confirms no glyphs and only pet buffs active.",
+        "durationSec": 57.8333,
+        "observedClassCP": 3563202,
+        "observedGold": 1164.634,
+        "playerConfirmedBuffs": "Only pet buffs active; do not re-add these to displayed sheet stats.",
+        "glyphsEquipped": []
+      },
+      "classModifiers": {
+        "HP": 112,
+        "MP": 92,
+        "STR": 118,
+        "AGI": 136,
+        "INT": 92,
+        "WIS": 88,
+        "LCK": 132,
+        "unit": "percent of class base attribute",
+        "timeSec": 52,
+        "source": "Horizon in-game video, 2026-12-15 15:58, 57.8333s; player confirms no glyphs and only pet buffs active."
+      },
+      "passives": [
+        {
+          "name": "Ninja du monde fier",
+          "effect": "10% chance to trigger Double Carnage when attacking",
+          "timeSec": 48
+        },
+        {
+          "name": "Expert de Shuriken",
+          "effect": "Shuriken weapon ATK and M-ATK increased by 15% when equipped",
+          "timeSec": 50
+        }
+      ],
+      "skills": {
+        "class": [
+          {
+            "name": "Démon de l'érable: Shuriken",
+            "level": 60,
+            "timeSec": 8.5,
+            "mp": 145,
+            "cooldownSec": 3,
+            "castSec": 0,
+            "energyGain": 1,
+            "area": {
+              "shape": "line toward target",
+              "meters": 10
+            },
+            "damageType": "physical",
+            "hitCoefficients": [
+              1,
+              0.5,
+              0.25
+            ],
+            "effects": [
+              {
+                "name": "Maple Demon Chaos",
+                "durationSec": 6,
+                "maxStacks": 3,
+                "DEFReductionPercentPerStack": 10
+              },
+              {
+                "name": "Maple Blade",
+                "durationSec": 10,
+                "maxStacks": 5,
+                "ACCPercentPerStack": 3,
+                "physicalDamagePercentPerStack": 1
+              }
+            ],
+            "requiredWeapon": "Shuriken",
+            "baseDamageFlat": null,
+            "source": "Horizon in-game video, 2026-12-15 15:58, 57.8333s; player confirms no glyphs and only pet buffs active."
+          },
+          {
+            "name": "Caos: Pluie d'épée",
+            "level": 60,
+            "timeSec": 9,
+            "mp": 196,
+            "cooldownSec": 5,
+            "castSec": 0.5,
+            "energyGain": 2,
+            "area": {
+              "shape": "around target",
+              "meters": 15
+            },
+            "damageType": "physical",
+            "condition": "Target has 3 Maple Demon Chaos stacks",
+            "conditionalEffects": [
+              "Triple Carnage",
+              "Immobilize 5s",
+              "Blade Rain Bleed 5s"
+            ],
+            "effects": [
+              "Blade Rain Heaven: target takes +20% physical damage, tooltip additionally lists +10% damage taken from attackers more than 10m away; exact relationship to condition to test"
+            ],
+            "requiredWeapon": "Shuriken",
+            "baseDamageFlat": null,
+            "source": "Horizon in-game video, 2026-12-15 15:58, 57.8333s; player confirms no glyphs and only pet buffs active."
+          },
+          {
+            "name": "Flash Sky: Shuriken",
+            "level": 60,
+            "timeSec": 10,
+            "cooldownSec": 5,
+            "castSec": 0,
+            "energyCost": 1,
+            "area": {
+              "shape": "around target",
+              "meters": 15
+            },
+            "damageType": "physical",
+            "effects": [
+              "Teleport near target",
+              "Triple Carnage",
+              "Remove 3 target buffs",
+              "Flash Blade 5s: EVA +20% and another EVA +10% (translated labels ambiguous); tooltip effect lists Esquive +5%; skill changes to return version",
+              "Flash Sky Dance 10s: +1% physical damage per stack, max 10; tooltip also lists physical critical damage +1% and ACC +3%"
+            ],
+            "requiredWeapon": "Shuriken",
+            "baseDamageFlat": null,
+            "source": "Horizon in-game video, 2026-12-15 15:58, 57.8333s; player confirms no glyphs and only pet buffs active."
+          },
+          {
+            "name": "Echo du tonnerre: Shuriken",
+            "level": 60,
+            "timeSec": 10.5,
+            "mp": 290,
+            "cooldownSec": 4,
+            "castSec": 0,
+            "energyCost": "all current battle energy",
+            "area": {
+              "shape": "line toward target",
+              "meters": 10
+            },
+            "damageType": "physical",
+            "hitCoefficients": [
+              1,
+              0.5,
+              0.25
+            ],
+            "effects": [
+              "Each consumed battle energy increases base skill damage by 5%",
+              "At >=4 energy: ACC +22.5%, physical damage dealt +5% for 10s; resets Flash Sky cooldown",
+              "Not affected by battle energy cost reduction"
+            ],
+            "requiredWeapon": "Shuriken",
+            "baseDamageFlat": null,
+            "source": "Horizon in-game video, 2026-12-15 15:58, 57.8333s; player confirms no glyphs and only pet buffs active."
+          },
+          {
+            "name": "Tornado: Shuriken",
+            "level": 60,
+            "timeSec": 11,
+            "cooldownSec": 4,
+            "castSec": 0,
+            "energyCost": 2,
+            "area": {
+              "shape": "around target",
+              "meters": 15
+            },
+            "damageType": "physical",
+            "conditionalEffects": [
+              "At three Maple Demon Break marks: Triple Carnage, Dragon Blade status 5s",
+              "Dragon Blade: damage taken -15%, recover 2% max HP per second",
+              "Broken shield icon on third hit at three Maple Demon marks"
+            ],
+            "requiredWeapon": "Shuriken",
+            "baseDamageFlat": null,
+            "notes": "Maple Demon Break vs Chaos appears translated inconsistently; verify same marks in combat.",
+            "source": "Horizon in-game video, 2026-12-15 15:58, 57.8333s; player confirms no glyphs and only pet buffs active."
+          },
+          {
+            "name": "Pas d'épée: Cœur Remnant",
+            "level": 1,
+            "timeSec": 12,
+            "mp": 39,
+            "cooldownSec": 10,
+            "castSec": 0,
+            "energyGain": 3,
+            "effects": [
+              "Restore 10% max HP immediately",
+              "2H parry chance +25 percentage points for 5s",
+              "Each parry during buff: +1 battle energy, restore 3% max HP, remove one random negative effect"
+            ],
+            "requiredWeapon": "Shuriken",
+            "source": "Horizon in-game video, 2026-12-15 15:58, 57.8333s; player confirms no glyphs and only pet buffs active."
+          },
+          {
+            "name": "Évasion de l'ombre: Assaut de fantôme",
+            "level": 60,
+            "timeSec": 14,
+            "cooldownSec": 30,
+            "castSec": 0,
+            "energyCost": 5,
+            "area": {
+              "shape": "around caster",
+              "meters": 15
+            },
+            "damageType": "physical",
+            "effects": [
+              "Lame ombre 12s: critical damage +15%",
+              "Tooltip additional effects: target physical damage taken +10%; Lame ombre physical critical damage +5%, physical damage dealt +5%, damage taken -7.5%; grouping/stacking unverified"
+            ],
+            "requiredWeapon": "Shuriken",
+            "baseDamageFlat": null,
+            "source": "Horizon in-game video, 2026-12-15 15:58, 57.8333s; player confirms no glyphs and only pet buffs active."
+          }
+        ],
+        "shared": [
+          {
+            "name": "Coup puissant",
+            "level": 1,
+            "timeSec": 1.5,
+            "mp": 10,
+            "castSec": 0,
+            "effects": [
+              "Physical damage; against Sonic Cut affected target, 15% chance knockdown 4s"
+            ],
+            "source": "Horizon in-game video, 2026-12-15 15:58, 57.8333s; player confirms no glyphs and only pet buffs active."
+          },
+          {
+            "name": "Entaille sonique",
+            "level": 1,
+            "timeSec": 2,
+            "mp": 10,
+            "castSec": 0,
+            "effects": [
+              "8 damage per second for 12s, max 5 stacks"
+            ],
+            "source": "Horizon in-game video, 2026-12-15 15:58, 57.8333s; player confirms no glyphs and only pet buffs active."
+          },
+          {
+            "name": "Encourager",
+            "level": 1,
+            "timeSec": 4,
+            "mp": 20,
+            "castSec": 0,
+            "durationSec": 30,
+            "stats": {
+              "doubleStrikeChancePercent": 15,
+              "STR": 14
+            },
+            "nextRank": {
+              "doubleStrikeChancePercent": 15,
+              "STR": 18
+            },
+            "note": "Next ranks not confirmed.",
+            "source": "Horizon in-game video, 2026-12-15 15:58, 57.8333s; player confirms no glyphs and only pet buffs active."
+          },
+          {
+            "name": "Ombre rapide",
+            "level": 1,
+            "timeSec": 0,
+            "effects": null,
+            "note": "Name and level seen, tooltip not captured in sampled frames.",
+            "source": "Horizon in-game video, 2026-12-15 15:58, 57.8333s; player confirms no glyphs and only pet buffs active."
+          },
+          {
+            "name": "Furieuse",
+            "level": 1,
+            "timeSec": 5,
+            "mp": 14,
+            "castSec": 0,
+            "area": {
+              "shape": "around caster",
+              "meters": 10
+            },
+            "effects": [
+              "Physical damage; enemy ATK SPD rating -11 and cast SPD rating -11 for 12s"
+            ],
+            "nextRank": {
+              "ATKSPD": -14,
+              "castSPD": -14
+            },
+            "source": "Horizon in-game video, 2026-12-15 15:58, 57.8333s; player confirms no glyphs and only pet buffs active."
+          },
+          {
+            "name": "La rage de l'ours",
+            "level": 1,
+            "timeSec": 6,
+            "mp": 25,
+            "castSec": 1,
+            "effects": [
+              "Physical damage; knockdown target for 4s"
+            ],
+            "source": "Horizon in-game video, 2026-12-15 15:58, 57.8333s; player confirms no glyphs and only pet buffs active."
+          },
+          {
+            "name": "Impact des vagues",
+            "level": 1,
+            "timeSec": 7,
+            "mp": 20,
+            "castSec": 0,
+            "area": {
+              "shape": "line",
+              "meters": 60
+            },
+            "effects": [
+              "Physical damage to all enemies in line"
+            ],
+            "note": "60m is literal tooltip; range should be tested.",
+            "source": "Horizon in-game video, 2026-12-15 15:58, 57.8333s; player confirms no glyphs and only pet buffs active."
+          }
+        ],
+        "note": "Damage flat values absent from these captured tooltips. Skills shown on class-description tab at level 1 have different MP; use skill-window level values above."
+      },
+      "pets": [
+        {
+          "name": "Chibi Briar",
+          "level": 60,
+          "currentMode": "prayer",
+          "stats": {
+            "ATK_MATK": 37380,
+            "ACC": 737,
+            "CRIT_MCRIT": 369,
+            "ATKSPD": 337
+          },
+          "attackTypeDisplayed": "Tranchant",
+          "energy": 134,
+          "energyMax": 150,
+          "prayerSkills": [
+            {
+              "name": "Conquérant",
+              "effect": "Master ATK +8%",
+              "timeSec": 33
+            },
+            {
+              "name": "Tempo mortel",
+              "effect": "Master ATK SPD +10%",
+              "timeSec": 32
+            },
+            {
+              "name": "Attaque soutenue",
+              "effect": "Master CRIT rate +6%",
+              "timeSec": 31
+            }
+          ],
+          "battleSkills": [
+            {
+              "name": "À table !",
+              "effect": "Physical damage; 50% chance bleed 24 per second for 5s",
+              "timeSec": 27
+            },
+            {
+              "name": "Folie sanguinaire",
+              "effect": "Master ATK +6%, ATK SPD +8% for 8s",
+              "timeSec": 28
+            },
+            {
+              "name": "Vol mortel",
+              "effect": "Physical damage to target and enemies within 10m; enemy damage dealt -12% for 6s",
+              "timeSec": 29
+            },
+            {
+              "name": "Malédiction écarlate",
+              "effect": "While summoned, master heals for 4% of normal attack damage",
+              "timeSec": 30
+            }
+          ],
+          "observedGear": [
+            {
+              "name": "<Pet> Collier Beluga",
+              "level": 30,
+              "stats": {
+                "ATKSPD": 62
+              },
+              "timeSec": 46
+            }
+          ],
+          "note": "Only prayer skills currently enabled; battle stats/skills archived separately.",
+          "source": "Horizon in-game video, 2026-12-15 15:58, 57.8333s; player confirms no glyphs and only pet buffs active."
+        },
+        {
+          "name": "Chibi Lux",
+          "level": 60,
+          "currentMode": "battle",
+          "stats": {
+            "ATK_MATK": 36835,
+            "ACC": 737,
+            "CRIT_MCRIT": 287,
+            "ATKSPD": 337
+          },
+          "attackTypeDisplayed": "Tranchant",
+          "energy": 140,
+          "energyMax": 150,
+          "prayerSkills": [
+            {
+              "name": "Comète arcanique",
+              "effect": "Master M-CRIT rate +6%",
+              "timeSec": 40.5
+            },
+            {
+              "name": "Invocation d'Aery",
+              "effect": "Master M-ATK +8%",
+              "timeSec": 40
+            },
+            {
+              "name": "Tempête menaçante",
+              "effect": "Master INT and WIS +7%",
+              "timeSec": 39
+            }
+          ],
+          "battleSkills": [
+            {
+              "name": "Entrave de lumière",
+              "effect": "Magic damage; 12% chance immobilize 1s; no effect on bosses",
+              "timeSec": 35.5
+            },
+            {
+              "name": "Barrière prismatique",
+              "effect": "Group within 15m takes 7% less damage for 6s",
+              "timeSec": 36.3
+            },
+            {
+              "name": "Éclat final",
+              "effect": "Line magic damage; enemy elemental resistance -10 for 8s",
+              "timeSec": 37
+            },
+            {
+              "name": "Illumination",
+              "effect": "While summoned master M-CRIT rate +2% and M-ATK +2%",
+              "timeSec": 38
+            }
+          ],
+          "note": "Only battle skills currently enabled; prayer bonuses not counted.",
+          "source": "Horizon in-game video, 2026-12-15 15:58, 57.8333s; player confirms no glyphs and only pet buffs active."
+        }
+      ],
+      "glyphs": {
+        "equipped": [],
+        "source": "player confirmation"
+      }
     }
   }
 }
