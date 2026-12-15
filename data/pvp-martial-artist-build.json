@@ -1,0 +1,349 @@
+{
+  "schema": "horizon-verified-gear-v1",
+  "date": "2026-12-15",
+  "coverage": {
+    "items": 1,
+    "observedCertificates": 6,
+    "observedLinkTooltips": 4,
+    "description": "Anonymized in-game observations; historical references and proposed allocations separated."
+  },
+  "items": [
+    {
+      "id": "26370",
+      "name": "Temple Knights- Dark Night Lament",
+      "nameFr": "Chevaliers du Temple- Lamentation de nuit sombre",
+      "level": 60,
+      "quality": 5,
+      "type": "Dagger",
+      "type_id": 17,
+      "slot": "weapon",
+      "source": "Capture Horizon + index",
+      "classes": [],
+      "stats": {
+        "P-ATK": 6131,
+        "M-ATK": 6131,
+        "STR": 31,
+        "AGI": 54,
+        "LCK": 23,
+        "ACC": 35,
+        "EVA": 28,
+        "CRIT Rate": 21,
+        "ATK SPD": 35
+      },
+      "effects": [],
+      "description": "Dague unique à une main. Valeurs à 100 % confirmées en jeu. Utilisation en main secondaire par un Artiste martial Ursun observée.",
+      "raw": {
+        "id": 26370,
+        "type": 17,
+        "typeName": "Dagger",
+        "hands": 1,
+        "unique": true,
+        "attackSpeed": 1.4,
+        "level": 60,
+        "qualityPercent": 100,
+        "flags": [
+          "noTrade"
+        ],
+        "sourceURL": "https://eehorizon.com/database/items/26370",
+        "source": "capture Horizon + index local",
+        "partialTranscription": true
+      }
+    }
+  ],
+  "classes": [],
+  "sets": [],
+  "build": {
+    "race": "Ursun",
+    "classId": 9,
+    "characterLevel": 60,
+    "classLevel": 56,
+    "heroicTrait": {
+      "name": "Commandement",
+      "STRPercent": 10,
+      "PATKPercent": 5,
+      "source": "capture Horizon"
+    },
+    "equipment": {
+      "weapon": 26374,
+      "offhand": 26370,
+      "weaponQualityPercent": 100,
+      "offhandQualityPercent": 100,
+      "trophies": [
+        34163,
+        34164
+      ],
+      "rings": [
+        65001,
+        65001
+      ],
+      "necklace": 65002,
+      "cloak": 65003,
+      "armorSet": "Light; exact set variant not yet confirmed",
+      "weaponFlags": [
+        "1H unique",
+        "noTrade"
+      ],
+      "weaponStatsVerifiedByCapture": true
+    },
+    "talents": {
+      "available": 56,
+      "spent": 0,
+      "allocationDraft56": {
+        "52605": 15,
+        "52607": 10,
+        "52608": 10,
+        "52609": 10,
+        "52610": 4,
+        "54745": 1,
+        "54749": 1,
+        "54752": 5
+      },
+      "allocationDraft60": {
+        "52605": 15,
+        "52607": 10,
+        "52608": 10,
+        "52609": 10,
+        "52610": 8,
+        "54745": 1,
+        "54749": 1,
+        "54752": 5
+      },
+      "source": "Horizon class guide; proposal, not measured optimum",
+      "notes": "Prerequisite thresholds and rank caps validated; spend basic ranks first then Strength Technique then Aikido/One Mind. CRIT/ACC multipliers may scale score, not percentage points. Swap some Art of Boxing toward accuracy or crit based on measured results."
+    },
+    "certificates": {
+      "capacity": 7,
+      "occupied": 6,
+      "empty": "r3c3",
+      "layout": [
+        [
+          "r1c1",
+          "r1c2",
+          null,
+          null
+        ],
+        [
+          "r2c1",
+          "r2c2",
+          "r2c3",
+          null
+        ],
+        [
+          null,
+          "r3c2",
+          "r3c3",
+          null
+        ]
+      ],
+      "observed": [
+        {
+          "pos": "r1c1",
+          "name": "Recherche de trésor",
+          "rank": 1,
+          "branch": "ranged",
+          "classHistorical": "Hunter",
+          "effect": {
+            "stat": "LCK",
+            "percent": 10
+          },
+          "source": "capture Horizon"
+        },
+        {
+          "pos": "r1c2",
+          "name": "Dynamique des turbines",
+          "rank": 2,
+          "branch": "ranged",
+          "classHistorical": "Engineer",
+          "effect": {
+            "stat": "CRIT physique",
+            "percent": 10,
+            "relativeOrPercentagePoints": "unknown"
+          },
+          "source": "capture Horizon"
+        },
+        {
+          "pos": "r2c1",
+          "name": "Prise de vue",
+          "rank": 2,
+          "branch": "melee",
+          "classHistorical": null,
+          "effect": {
+            "stat": "CRIT DMG",
+            "percent": 30,
+            "relativeOrPercentagePoints": "unknown"
+          },
+          "source": "capture Horizon",
+          "positionInference": true
+        },
+        {
+          "pos": "r2c2",
+          "name": "Intelligence",
+          "rank": 1,
+          "branch": "melee",
+          "classHistorical": "Thief (Nimbleness, probable)",
+          "effect": {
+            "stat": "EVA",
+            "percent": 4,
+            "relativeOrPercentagePoints": "unknown"
+          },
+          "source": "capture Horizon",
+          "positionInference": true
+        },
+        {
+          "pos": "r2c3",
+          "name": "Réflexion sur le tonnerre",
+          "rank": 1,
+          "branch": "melee",
+          "classHistorical": "Thief",
+          "effect": {
+            "stat": "AGI",
+            "percent": 10
+          },
+          "source": "capture Horizon",
+          "positionInference": true
+        },
+        {
+          "pos": "r3c2",
+          "name": "Super-Vitesse Main",
+          "rank": 1,
+          "branch": "melee",
+          "classHistorical": "Thief",
+          "effect": {
+            "stat": "Double Hit",
+            "percent": 1,
+            "extraHitDamage": "decreases each successive hit"
+          },
+          "source": "capture Horizon",
+          "positionInference": true
+        }
+      ],
+      "links": [
+        {
+          "name": "Nanotechnologie de l'ingénieur",
+          "effect": "DMG +8 %",
+          "observed": true,
+          "probablePair": [
+            "Recherche de trésor",
+            "Dynamique des turbines"
+          ]
+        },
+        {
+          "name": "Fang de destruction",
+          "effect": "Slam and Fury Hit DMG +50%",
+          "observedTooltipCount": 2,
+          "observed": true,
+          "stacking": "duplicate link does not stack per tooltip; test simultaneous distinct links"
+        },
+        {
+          "name": "Augmentation de l'agilité",
+          "effect": "AGI +20%",
+          "observed": true
+        }
+      ],
+      "proposed": [
+        "Recherche de trésor II",
+        "Dynamique des turbines II",
+        "Prise de vue II",
+        "Intelligence II",
+        "Réflexion sur le tonnerre II",
+        "Endurance II",
+        "Samurai physical resistance cert"
+      ],
+      "proposedStatus": "Rank II upgrades and exact orange bonus values pending inspection; 4-orange link pending. Alternatives: Engineer stun, Blade Dancer crit, Dragon Knight damage reduction; all Horizon values to verify."
+    },
+    "goals": "Full PvP 1v1; player accepts leveling other classes and Trials without restriction."
+  },
+  "recommendations": {
+    "mainHand": [
+      65025,
+      30382,
+      26374
+    ],
+    "secondary": [
+      30390,
+      65025,
+      26370
+    ],
+    "trophies": {
+      "control": [
+        34946,
+        34942
+      ],
+      "balanced": [
+        34946,
+        35509
+      ],
+      "antiEvasion": [
+        35513,
+        34946
+      ],
+      "burst": [
+        35503,
+        34946
+      ],
+      "accessible": [
+        34156,
+        35444
+      ]
+    },
+    "petsSummoned": [
+      63106,
+      63084,
+      63018,
+      63109,
+      63102,
+      63014,
+      63066,
+      63097
+    ],
+    "petNote": "Yasuo balanced, Sett/Blitz control, Malphite physical, Ashe range control, Tristana if accuracy. Actual pet legality/proc/CD in duel not confirmed; prayer vs summoned exclusive.",
+    "gemOptions": [
+      23158,
+      41681,
+      23149,
+      23146
+    ],
+    "gemNotes": "Fortune gem Lv3 +9 LCK +5 AGI confirmed in archive, prioritise until effective hit/crit measured. Resist gems historical, Horizon specific availability not yet verified.",
+    "glyphCandidates": [
+      {
+        "name": "Vajra Roars Glyph",
+        "history": "-25% cooldown; AGI+18, CRIT DMG+5"
+      },
+      {
+        "name": "Collapsing Blow Glyph",
+        "history": "physical resistance reduction stacking; conflicting historical values"
+      },
+      {
+        "name": "Spirit Scar Glyph",
+        "history": "conditional damage/physical critical damage vulnerability; sources disagree"
+      },
+      {
+        "name": "Energy Control Glyph",
+        "history": "conditional received damage -30% for 6s"
+      },
+      {
+        "name": "Defender's Strength Glyph",
+        "history": "-25% cooldown"
+      }
+    ],
+    "glyphStatus": "Historical only, no verified Horizon IDs/effects for base MA glyphs; do not activate or buy based solely on documentation."
+  },
+  "historicalSources": [
+    "https://edenfr.wordpress.com/2017/07/19/certificats-de-classe/",
+    "https://edenfr.wordpress.com/2017/05/29/combinaisons-des-certificats-de-classe/",
+    "https://vampiricdemise.wixsite.com/myedeneternal/certificate-combinations",
+    "https://edeneternal.fandom.com/wiki/Character_stat",
+    "https://edeneternal.fandom.com/wiki/Category:Weapons",
+    "https://edeneternal.fandom.com/wiki/Engraving",
+    "https://vampiricdemise.wixsite.com/myedeneternal/engraving-ursun",
+    "https://edeneternal.fandom.com/wiki/Melee_DPS"
+  ],
+  "verification": [
+    "Measure weaponless offhand contribution to P-ATK with same buffs",
+    "Check level 60 Persistent Intent and racial Bear's Rage/Wave Impact in Horizon",
+    "Confirm critical rate interpretation and Suppress interaction with 300% cap",
+    "Check full certificate tooltips and 4-orange link; no stacking duplicate combos",
+    "Test pet/trophy activation in formal duel, immunity and proc mainhand/offhand",
+    "Confirm exact light armor pieces, HP/MP maximum, sockets and fortification"
+  ]
+}
