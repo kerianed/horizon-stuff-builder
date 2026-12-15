@@ -232,9 +232,23 @@ function compute(b,d,reported){
   let row=c.raw.expertise?.find(x=>x.level===Number(b.expertise));
   if(row)for(const v of row.stats||[])add(norm(v.key),v.value,'Expertise choisie Nv '+row.level);
  }
- if(b.autoSet&&reported){
-  let eq=activeEquipment(b,I).map(([,r])=>r.id);
-  for(const s of sets||[]){let ids=new Set((s.members||[]).map(m=>m.id));let n=new Set(eq.filter(id=>ids.has(id))).size;if(n>=2)object(basicStats(s.bonus2),'Set rapporté : '+s.name+' (2)');if(n>=5)object(basicStats(s.bonus5),'Set rapporté : '+s.name+' (5)')}
+ {
+  let eq=activeEquipment(b,I).map(([,r])=>String(r.id));
+  for(const s of sets||[]){
+   let ids=new Set((s.members||[]).map(m=>String(m.id)));
+   let n=new Set(eq.filter(id=>ids.has(id))).size;
+   if(s.arenaOnly){
+    let active=(s.arenaBonuses||[]).filter(v=>n>=Number(v.pieces));
+    if(active.length){
+     if(b.arenaBonuses===true){
+      for(const v of active)object(v.stats,'Bonus arène : '+s.name+' ('+v.pieces+' pièces)');
+      if(active.length>1&&!s.arenaStackingConfirmed)issues.push(s.name+' : cumul des bonus 2/5 simulé, non confirmé en jeu.');
+     }else issues.push(s.name+' : bonus PV d’arène inactifs dans cette simulation.');
+    }
+    continue;
+   }
+   if(b.autoSet&&reported){if(n>=2)object(basicStats(s.bonus2),'Set rapporté : '+s.name+' (2)');if(n>=5)object(basicStats(s.bonus5),'Set rapporté : '+s.name+' (5)')}
+  }
  }
  for(const m of b.manual||[])if(m.stat)add(m.stat,m.value,'Saisie globale');
  // Base and equipment are computed separately. Base secondary values manually entered
