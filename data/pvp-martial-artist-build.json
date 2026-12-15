@@ -597,6 +597,19 @@
           "effect": "Defender's Strength bonuses DEF/EVA +10%",
           "prerequisite": "25 KP and Raisiens ajusté rank 5",
           "nextRankCost": 1
+        },
+        {
+          "position": "top row, fourth icon (legs/feet)",
+          "nameFr": "Raisiens ajusté",
+          "rank": 2,
+          "id": null,
+          "maxRank": 10,
+          "stat": "EVA",
+          "scorePercentPerRank": 1,
+          "totalScorePercentAtObservedRank": 2,
+          "requiresTotalKP": 20,
+          "effect": "All EVA +1% per rank",
+          "source": "Horizon screenshot (not video), 2026-12-15"
         }
       ],
       "currentObserved60": {
@@ -615,18 +628,32 @@
         },
         "additionalTalent": {
           "position": "top row, fourth icon (legs/feet)",
+          "nameFr": "Raisiens ajusté",
           "rank": 2,
           "id": null,
-          "effect": null
+          "maxRank": 10,
+          "stat": "EVA",
+          "scorePercentPerRank": 1,
+          "totalScorePercentAtObservedRank": 2,
+          "requiresTotalKP": 20,
+          "effect": "All EVA +1% per rank",
+          "source": "Horizon screenshot, 2026-12-15"
         },
         "rankTotal": 47,
-        "interpretation": "Mind Game rank 8 plus rank 2 in top-row fourth icon, consistent with 4 additional KP (2+1+1). Exact identity and tooltip of latter not verified. Preserve previous rank-56 observations."
+        "interpretation": "Mind Game rank 8 plus Raisiens ajusté rank 2, consistent with 4 additional KP (2+1+1). Raisiens tooltip confirms max rank 10, all EVA +1% per rank, requires 20 total KP; skill ID not verified."
       },
-      "observedUnidentifiedTalent": {
+      "observedAdditionalTalent": {
         "position": "top row, fourth icon (legs/feet)",
+        "nameFr": "Raisiens ajusté",
         "rank": 2,
         "id": null,
-        "effect": null
+        "maxRank": 10,
+        "stat": "EVA",
+        "scorePercentPerRank": 1,
+        "totalScorePercentAtObservedRank": 2,
+        "requiresTotalKP": 20,
+        "effect": "All EVA +1% per rank",
+        "source": "Horizon screenshot, 2026-12-15"
       }
     },
     "certificates": {
@@ -1245,7 +1272,8 @@
         "EVA": {
           "from": 624,
           "to": 635.99,
-          "delta": 11.99
+          "delta": 11.99,
+          "interpretation": "624 to 635.99 (+1.92% score), displayed 29.96% to 30.44% (+0.48 percentage points), consistent with the new +2% EVA score talent, but level and active effects changed concurrently."
         },
         "DEF": {
           "from": 6010,
@@ -1351,6 +1379,6 @@
     "Measure Lens II isolated, Endurance II isolated, roll resistance delta and HP/MP under matched buffs",
     "Confirm second ring's actual roll and capture omitted certificate/talent tooltips as needed",
     "Resolve blunt vs slash source/category of +5 resistance; player confirms display bug and 5% blunt resistance.",
-    "Confirm top-row fourth talent rank 2 tooltip and all link effects; measure Energy of Defense II alone and compare survival against Endurance II under matched conditions"
+    "Confirm all link effects; measure Energy of Defense II alone and compare survival against Endurance II under matched conditions"
   ]
 }
