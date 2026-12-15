@@ -283,7 +283,7 @@
           "timeSec": 6.5
         }
       ],
-      "accessoryEffectiveResistsStatus": "Slash +5 and additional fire +8 appear in green tooltip rolls, but sheet displays physical resistances 0 and six element resistances 20. Prism bonuses also not evidently reflected. Do not silently add rolled resistances; test unequip/equip isolated.",
+      "accessoryEffectiveResistsStatus": "Player confirms UI display bug and reports effective blunt resistance 5% despite displayed physical zeros. Previous necklace tooltip was transcribed as slash resistance +5; exact source/category discrepancy unresolved. Do not equate blunt and slash or assume other hidden rolls are effective.",
       "inactiveSetsObserved": [
         {
           "name": "Temple Knights - Apostle",
@@ -1090,6 +1090,15 @@
         "MP": 7243,
         "source": "Horizon in-game stats video",
         "otherStats": "same displayed stats as afterTalents; visible active buffs, not a naked baseline"
+      },
+      "playerResistanceCorrection": {
+        "date": "2026-12-15",
+        "source": "Player confirmation in chat",
+        "displayBug": true,
+        "bluntResistancePercent": 5,
+        "slashResistancePercent": null,
+        "pierceResistancePercent": null,
+        "notes": "User said '5% de résistance aux contendants', interpreted as contondants (blunt). Previous necklace tooltip transcribed as slash +5; exact contribution remains to verify."
       }
     }
   },
@@ -1187,6 +1196,7 @@
     "Confirm exact light armor pieces, HP/MP maximum, sockets and fortification",
     "Test whether r3c3 accepts seventh certificate and changing colors changes activated links",
     "Measure Lens II isolated, Endurance II isolated, roll resistance delta and HP/MP under matched buffs",
-    "Confirm second ring's actual roll and capture omitted certificate/talent tooltips as needed"
+    "Confirm second ring's actual roll and capture omitted certificate/talent tooltips as needed",
+    "Resolve blunt vs slash source/category of +5 resistance; player confirms display bug and 5% blunt resistance."
   ]
 }
