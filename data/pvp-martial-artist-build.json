@@ -12242,7 +12242,9 @@
       "horizonEquipmentOtherThanAccessoriesAvailable": false,
       "arenaGear": "deferred_budget",
       "preserveAllCatalogEntries": true,
-      "notes": "Horizon: uniquement les accessoires sont actuellement disponibles selon le joueur. Ne pas recommander les armes ou armures Horizon pour le build actuel. Équipement arène hors budget, ne pas recommander pour le moment. Conserver toutes les fiches et anciennes options à long terme. Préférer drops, réputation et alternatives classiques abordables; tarifs réels non confirmés."
+      "notes": "Horizon: uniquement les accessoires sont actuellement disponibles selon le joueur. Écarter armes/armures Horizon des recommandations immédiates. Arène hors budget. Craft susceptible de ne pas être déployé : vérifier recette, accès et matériaux en jeu avant toute recommandation comme accessible. Les fiches restent dans le catalogue complet.",
+      "scope": "Personal immediate gear recommendations only; never filter or limit global builder catalog",
+      "craftAvailability": "unverified_per_item_on_live_server"
     }
   },
   "recommendations": {
@@ -14124,5 +14126,19 @@
       },
       "source": "thief-l60-video-comparison-2026-12-15"
     }
-  ]
+  ],
+  "catalogPolicy": {
+    "scope": "All classes, races, levels, PvE/PvP, equipment, upgrade systems and all documented items, regardless of current player goals, budget or live server availability",
+    "personalConstraintsAreNotGlobalFilters": true,
+    "availabilitySeparateFromExistence": true,
+    "availabilityStates": [
+      "confirmed_available",
+      "confirmed_unavailable",
+      "unverified"
+    ],
+    "craftRequiresLiveAvailabilityEvidence": true,
+    "keepDocumentedItemsEvenIfUnavailable": true,
+    "source": "User instruction 2026-12-15",
+    "notes": "A database item, recipe or drop reference is evidence of existence in the database, not proof it is currently obtainable on the live server. Record source and date when availability is verified. Don't infer availability for all crafting or all items."
+  }
 }
