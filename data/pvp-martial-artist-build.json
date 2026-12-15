@@ -3,9 +3,10 @@
   "date": "2026-12-15",
   "coverage": {
     "items": 1,
-    "observedCertificates": 6,
+    "observedCertificates": 31,
     "observedLinkTooltips": 4,
-    "description": "Anonymized in-game observations; historical references and proposed allocations separated."
+    "description": "Anonymized in-game observations; historical references and proposed allocations separated.",
+    "observedAvailableCertificates": 25
   },
   "items": [
     {
@@ -78,12 +79,317 @@
       ],
       "necklace": 65002,
       "cloak": 65003,
-      "armorSet": "Light; exact set variant not yet confirmed",
+      "armorSet": "Temple Knights- Doomsday / Chevaliers du Temple - Jour du Jugement",
       "weaponFlags": [
         "1H unique",
         "noTrade"
       ],
-      "weaponStatsVerifiedByCapture": true
+      "weaponStatsVerifiedByCapture": true,
+      "armorSetId": 290,
+      "armorFortification": 3,
+      "armorQualityPercent": 100,
+      "armorSetObserved": {
+        "pieces": 5,
+        "bonuses": [
+          {
+            "pieces": 2,
+            "physicalCritDamagePercent": 10,
+            "magicCritDamagePercent": 10
+          },
+          {
+            "pieces": 5,
+            "STR": 23,
+            "LCK": 23,
+            "doubleHitChancePercent": 4
+          }
+        ],
+        "source": "Horizon equipment video 2026-12-15"
+      },
+      "observedArmorPieces": [
+        {
+          "slot": "head",
+          "defBase": 632,
+          "DEF": 688,
+          "fortification": 3,
+          "qualityPercent": 100,
+          "STR": 21,
+          "AGI": 21,
+          "INT": 21,
+          "WIS": 21,
+          "LCK": 12,
+          "ACC": 20,
+          "physicalCritDamagePoints": 5,
+          "magicCritDamagePoints": 5
+        },
+        {
+          "slot": "body",
+          "defBase": 1475,
+          "DEF": 1607,
+          "fortification": 3,
+          "qualityPercent": 100,
+          "STR": 51,
+          "AGI": 51,
+          "INT": 51,
+          "WIS": 51,
+          "LCK": 29,
+          "ACC": 24,
+          "physicalCritDamagePoints": 6,
+          "magicCritDamagePoints": 6,
+          "HP": 746,
+          "MP": 663
+        },
+        {
+          "slot": "belt",
+          "defBase": 506,
+          "DEF": 551,
+          "fortification": 3,
+          "qualityPercent": 100,
+          "STR": 21,
+          "AGI": 21,
+          "INT": 21,
+          "WIS": 21,
+          "LCK": 12,
+          "ACC": 16,
+          "physicalCritDamagePoints": 4,
+          "magicCritDamagePoints": 4,
+          "HP": 497,
+          "MP": 497
+        },
+        {
+          "slot": "legs",
+          "defBase": 759,
+          "DEF": 827,
+          "fortification": 3,
+          "qualityPercent": 100,
+          "STR": 30,
+          "AGI": 30,
+          "INT": 30,
+          "WIS": 30,
+          "LCK": 17,
+          "ACC": 20,
+          "physicalCritDamagePoints": 5,
+          "magicCritDamagePoints": 5
+        },
+        {
+          "slot": "hands",
+          "defBase": 843,
+          "DEF": 918,
+          "fortification": 3,
+          "qualityPercent": 100,
+          "STR": 30,
+          "AGI": 30,
+          "INT": 30,
+          "WIS": 30,
+          "LCK": 17,
+          "ACC": 20,
+          "physicalCritDamagePoints": 5,
+          "magicCritDamagePoints": 5
+        }
+      ],
+      "weaponFortification": 0,
+      "offhandFortification": 0,
+      "observedAccessoryVariants": [
+        {
+          "id": 65002,
+          "slot": "necklace",
+          "prefix": "Garanti",
+          "qualityPercent": 120,
+          "base": {
+            "STR": 10,
+            "AGI": 10,
+            "INT": 10,
+            "WIS": 10,
+            "LCK": 8,
+            "HP": 450,
+            "MP": 450,
+            "physicalCritDamagePoints": 10,
+            "magicCritDamagePoints": 10,
+            "slashResistTooltip": 5,
+            "healingDonePercent": 5
+          },
+          "prism": {
+            "moveSpeedPercent": 0.5,
+            "elementalResistPercent": 0.9,
+            "hpMpRecoveryPercent": 1.5,
+            "maxHPPercent": 2.1,
+            "physicalAndMagicCritDamagePercent": 1.6
+          },
+          "effect": "10% attacks reduce target DEF by 20% for 10s; stacking untested",
+          "timeSec": 2.4
+        },
+        {
+          "id": 65001,
+          "slot": "ring",
+          "position": 1,
+          "prefix": "Flûte",
+          "qualityPercent": 142,
+          "base": {
+            "STR": 10,
+            "AGI": 10,
+            "INT": 10,
+            "WIS": 10,
+            "LCK": 8,
+            "HP": 420,
+            "MP": 420,
+            "attackSpeed": 28,
+            "castSpeed": 28,
+            "eachElementResist": 10,
+            "additionalFireResistTooltip": 8
+          },
+          "prism": {
+            "maxMPPercent": 2.9,
+            "moveSpeedPercent": 0.6,
+            "elementalResistPercent": 2.1,
+            "hpMpRecoveryPercent": 1.1,
+            "maxHPPercent": 1
+          },
+          "effect": "8% double hit chance",
+          "timeSec": 3.3
+        },
+        {
+          "id": 65001,
+          "slot": "ring",
+          "position": 2,
+          "prefix": null,
+          "notes": "Second ring icon matches; exact current variation not confirmed."
+        },
+        {
+          "id": 65003,
+          "slot": "cloak",
+          "prefix": "Dévoué",
+          "qualityPercent": 145,
+          "base": {
+            "DEF": 304,
+            "STR": 10,
+            "AGI": 10,
+            "INT": 10,
+            "WIS": 10,
+            "LCK": 10,
+            "HP": 430,
+            "MP": 430,
+            "ACC": 38,
+            "physicalCritScore": 22,
+            "magicCritScore": 22,
+            "healingReceived": 24
+          },
+          "prism": {
+            "hpMpRegenPercent": 1,
+            "moveSpeedPercent": 1.6,
+            "elementalResistPercent": 1.6,
+            "hpMpRecoveryPercent": 1,
+            "mpCostReductionPercent": 3.6
+          },
+          "effect": "8% triple hit chance",
+          "timeSec": 6.5
+        }
+      ],
+      "accessoryEffectiveResistsStatus": "Slash +5 and additional fire +8 appear in green tooltip rolls, but sheet displays physical resistances 0 and six element resistances 20. Prism bonuses also not evidently reflected. Do not silently add rolled resistances; test unequip/equip isolated.",
+      "inactiveSetsObserved": [
+        {
+          "name": "Temple Knights - Apostle",
+          "type": "cloth",
+          "pieces": 5,
+          "bonuses": [
+            {
+              "pieces": 2,
+              "magicCritDamagePercent": 10,
+              "eachElementResist": 2
+            },
+            {
+              "pieces": 5,
+              "INT": 23,
+              "MATK": 263,
+              "WIS": 12,
+              "threatPercent": -3
+            }
+          ],
+          "partialPieces": [
+            {
+              "slot": "head",
+              "fortification": 3,
+              "defBase": 422,
+              "DEF": 459,
+              "AGI": 21,
+              "INT": 21,
+              "WIS": 21,
+              "LCK": 12,
+              "magicCritScore": 14,
+              "magicCritDamagePoints": 5,
+              "castSpeed": 16,
+              "healingDone": 20
+            },
+            {
+              "slot": "belt",
+              "fortification": 3,
+              "defBase": 337,
+              "DEF": 367,
+              "AGI": 21,
+              "INT": 21,
+              "WIS": 21,
+              "LCK": 12,
+              "HP": 442,
+              "MP": 553,
+              "magicCritScore": 11,
+              "magicCritDamagePoints": 4,
+              "castSpeed": 12,
+              "healingDone": 16
+            }
+          ]
+        },
+        {
+          "name": "Temple Knights - Saint Emperor",
+          "type": "heavy",
+          "pieces": 5,
+          "bonuses": [
+            {
+              "pieces": 2,
+              "DEF": 365,
+              "physicalCritScore": 36,
+              "STR": 9
+            },
+            {
+              "pieces": 5,
+              "HP": 328,
+              "blockPercent": 5,
+              "threatPercent": 5
+            }
+          ],
+          "partialPieces": [
+            {
+              "slot": "hands",
+              "DEF": 1124,
+              "STR": 30,
+              "AGI": 17,
+              "WIS": 30,
+              "LCK": 17,
+              "EVA": 16,
+              "physicalCritScore": 12,
+              "physicalCritDamagePoints": 5,
+              "attackSpeed": 20,
+              "castSpeed": 16,
+              "healingDone": 20,
+              "healingReceived": 15
+            },
+            {
+              "slot": "body",
+              "DEF": 1967,
+              "STR": 51,
+              "AGI": 29,
+              "WIS": 51,
+              "LCK": 29,
+              "HP": 829,
+              "MP": 663,
+              "EVA": 19,
+              "physicalCritScore": 14,
+              "physicalCritDamagePoints": 6,
+              "attackSpeed": 24,
+              "castSpeed": 19,
+              "healingDone": 24,
+              "healingReceived": 18
+            }
+          ]
+        }
+      ]
     },
     "talents": {
       "available": 56,
@@ -237,7 +543,62 @@
         "spent": 56,
         "remaining": 0,
         "status": "All ranks and displayed budget confirmed by in-game capture; corresponding before/after stats consistent with application. Optimality and isolated skill-specific effects not determined."
-      }
+      },
+      "videoVerified": [
+        {
+          "id": 52610,
+          "name": "Art de la boxe",
+          "maxRank": 20,
+          "effect": "Weapon ATK and M-ATK +1% per rank when Cestus equipped",
+          "rank": 5,
+          "nextRankCost": 2
+        },
+        {
+          "id": 52608,
+          "name": "Physical Martial Arts",
+          "maxRank": 20,
+          "effect": "HP +1% per rank",
+          "rank": 5,
+          "nextRankCost": 2
+        },
+        {
+          "id": 52609,
+          "name": "Jeu de l'esprit d'art martial",
+          "maxRank": 20,
+          "effect": "ACC score +2% per rank",
+          "rank": 7,
+          "nextRankCost": 2
+        },
+        {
+          "id": 52605,
+          "name": "Art martial",
+          "maxRank": 20,
+          "effect": "Physical CRIT +1% per rank",
+          "rank": 10,
+          "nextRankCost": 2
+        },
+        {
+          "name": "Fracture Faiblesse",
+          "maxRank": 5,
+          "effect": "Collapsing Blow damage +3% per rank",
+          "prerequisite": "Dur pour la roche rank 10",
+          "nextRankCost": 1
+        },
+        {
+          "name": "Dieu de la guerre",
+          "maxRank": 5,
+          "effect": "Charge attack damage +3% per rank",
+          "prerequisite": "Art martial rank 10",
+          "nextRankCost": 1
+        },
+        {
+          "name": "Technique de défense",
+          "maxRank": 1,
+          "effect": "Defender's Strength bonuses DEF/EVA +10%",
+          "prerequisite": "25 KP and Raisiens ajusté rank 5",
+          "nextRankCost": 1
+        }
+      ]
     },
     "certificates": {
       "capacity": 7,
@@ -369,15 +730,218 @@
         }
       ],
       "proposed": [
-        "Recherche de trésor II",
+        "Recherche de trésor I",
         "Dynamique des turbines II",
         "Prise de vue II",
-        "Intelligence II",
-        "Réflexion sur le tonnerre II",
+        "Intelligence I",
+        "Réflexion sur le tonnerre I",
         "Endurance II",
-        "Samurai physical resistance cert"
+        "Lentille optique II"
       ],
-      "proposedStatus": "Rank II upgrades and exact orange bonus values pending inspection; 4-orange link pending. Alternatives: Engineer stun, Blade Dancer crit, Dragon Knight damage reduction; all Horizon values to verify."
+      "proposedStatus": "First fill r3c3 with Lentille optique II. Then replace Super-Vitesse Main I at r3c2 with Endurance II. Test one change at a time; compare HP, ACC and activated links. Retain four-orange link if active. Muscle puissant II, Sans crainte, and Grève indomptable II are alternatives, not verified superior.",
+      "availableObserved": [
+        {
+          "name": "Armure de fer",
+          "rank": 1,
+          "color": "yellow",
+          "effect": "DEF +5%",
+          "timeSec": 1.5,
+          "source": "Horizon in-game certificate video, 2026-12-15"
+        },
+        {
+          "name": "Flexibilité musculaire",
+          "rank": 1,
+          "color": "yellow",
+          "effect": "P-DMG received -3%",
+          "timeSec": 4,
+          "source": "Horizon in-game certificate video, 2026-12-15"
+        },
+        {
+          "name": "Énergie de défense",
+          "rank": 1,
+          "color": "orange",
+          "effect": "DEF +5%",
+          "timeSec": 4.6,
+          "source": "Horizon in-game certificate video, 2026-12-15"
+        },
+        {
+          "name": "Secouer l'étude sonar",
+          "rank": 1,
+          "color": "green",
+          "effect": "Attacks: 1% chance to perturb target for 3s; excludes bosses; exact CC unverified",
+          "timeSec": 5.3,
+          "source": "Horizon in-game certificate video, 2026-12-15"
+        },
+        {
+          "name": "Sainte Inspiration",
+          "rank": 1,
+          "color": "blue",
+          "effect": "INT +10%",
+          "timeSec": 6.5,
+          "source": "Horizon in-game certificate video, 2026-12-15"
+        },
+        {
+          "name": "Sainte Bienveillance",
+          "rank": 1,
+          "color": "blue",
+          "effect": "Max MP +5%",
+          "timeSec": 7.7,
+          "source": "Horizon in-game certificate video, 2026-12-15"
+        },
+        {
+          "name": "Soul de roche",
+          "rank": 1,
+          "color": "teal",
+          "effect": "M-CRIT +5%",
+          "timeSec": 9,
+          "source": "Horizon in-game certificate video, 2026-12-15"
+        },
+        {
+          "name": "Tuner",
+          "rank": 1,
+          "color": "teal",
+          "effect": "Skill MP cost -2%",
+          "timeSec": 10.2,
+          "source": "Horizon in-game certificate video, 2026-12-15"
+        },
+        {
+          "name": "Trouver la faiblesse",
+          "rank": 2,
+          "color": "green",
+          "effect": "CRIT DMG +20%",
+          "timeSec": 11.5,
+          "source": "Horizon in-game certificate video, 2026-12-15"
+        },
+        {
+          "name": "Endurance",
+          "rank": 2,
+          "color": "orange",
+          "effect": "Max HP +10%",
+          "timeSec": 12.5,
+          "source": "Horizon in-game certificate video, 2026-12-15"
+        },
+        {
+          "name": "Muscle puissant",
+          "rank": 2,
+          "color": "orange",
+          "effect": "STR +15%",
+          "timeSec": 13.2,
+          "source": "Horizon in-game certificate video, 2026-12-15"
+        },
+        {
+          "name": "Intitulé",
+          "rank": 2,
+          "color": "yellow",
+          "effect": "Threat +8%",
+          "timeSec": 14,
+          "source": "Horizon in-game certificate video, 2026-12-15"
+        },
+        {
+          "name": "Connaissances de la sorcellerie",
+          "rank": 1,
+          "color": "purple",
+          "effect": "INT +10%",
+          "timeSec": 15.2,
+          "source": "Horizon in-game certificate video, 2026-12-15"
+        },
+        {
+          "name": "Fusion élémentaire",
+          "rank": 1,
+          "color": "purple",
+          "effect": "M-CRIT +5%",
+          "timeSec": 16.5,
+          "source": "Horizon in-game certificate video, 2026-12-15"
+        },
+        {
+          "name": "Pop Star",
+          "rank": 1,
+          "color": "teal",
+          "effect": "EVA +4%",
+          "timeSec": 17.5,
+          "source": "Horizon in-game certificate video, 2026-12-15"
+        },
+        {
+          "name": "Aura cachée",
+          "rank": 2,
+          "color": "green",
+          "effect": "Threat -8%",
+          "timeSec": 18.3,
+          "source": "Horizon in-game certificate video, 2026-12-15"
+        },
+        {
+          "name": "Lentille optique",
+          "rank": 2,
+          "color": "green",
+          "effect": "ACC +15%",
+          "timeSec": 19,
+          "source": "Horizon in-game certificate video, 2026-12-15"
+        },
+        {
+          "name": "Sorte d'esprit antique",
+          "rank": 2,
+          "color": "blue",
+          "effect": "All elemental resistances +5%",
+          "timeSec": 20,
+          "source": "Horizon in-game certificate video, 2026-12-15"
+        },
+        {
+          "name": "Pensée ciblée",
+          "rank": 2,
+          "color": "blue",
+          "effect": "Cast speed +10%",
+          "timeSec": 21.5,
+          "source": "Horizon in-game certificate video, 2026-12-15"
+        },
+        {
+          "name": "Fidélité et foi",
+          "rank": 1,
+          "color": "orange",
+          "effect": "Parry chance +4% only with 2H weapon",
+          "timeSec": 22.7,
+          "source": "Horizon in-game certificate video, 2026-12-15"
+        },
+        {
+          "name": "Résistance WIS",
+          "rank": 1,
+          "color": "green",
+          "effect": "Résistance extrême +6 points; interpretation unknown",
+          "timeSec": 25.2,
+          "source": "Horizon in-game certificate video, 2026-12-15"
+        },
+        {
+          "name": "Nuit Calme",
+          "rank": 2,
+          "color": "orange",
+          "effect": "EVA extrême +5%; interpretation unknown",
+          "timeSec": 26.5,
+          "source": "Horizon in-game certificate video, 2026-12-15"
+        },
+        {
+          "name": "Poing de la fureur",
+          "rank": 2,
+          "color": "orange",
+          "effect": "Final damage vs elite monsters +16%",
+          "timeSec": 27.5,
+          "source": "Horizon in-game certificate video, 2026-12-15"
+        },
+        {
+          "name": "Sans crainte",
+          "rank": null,
+          "color": "orange",
+          "effect": "All resistances +3%; physical inclusion and effective unit unverified",
+          "timeSec": 29,
+          "source": "Horizon in-game certificate video, 2026-12-15"
+        },
+        {
+          "name": "Grève indomptable",
+          "rank": 2,
+          "color": "green",
+          "effect": "Attacks: 5% chance to recover HP +5%; HP basis unverified",
+          "timeSec": 30,
+          "source": "Horizon in-game certificate video, 2026-12-15"
+        }
+      ],
+      "capacityStatus": "Seven shown, six occupied; video confirms fleur-de-lys in r3c3 differs from padlocked slots. Actual equip acceptance and resulting links not yet tested."
     },
     "goals": "Full PvP 1v1; player accepts leveling other classes and Trials without restriction.",
     "statSnapshots": {
@@ -517,7 +1081,16 @@
           "interpretation": "Consistent with a bonus to a weapon-related attack pool rather than +5% to total sheet values. Exact formula unisolated."
         }
       ],
-      "limitations": "Assumes no unseen changes during comparison. HP/MP not shown. Strength Technique, Aikido and One Mind effects not isolated. Two sheet snapshots cannot establish universal stat formula, effective PvP hit/crit chance or mitigation."
+      "limitations": "Assumes no unseen changes during comparison. HP/MP not shown. Strength Technique, Aikido and One Mind effects not isolated. Two sheet snapshots cannot establish universal stat formula, effective PvP hit/crit chance or mitigation.",
+      "laterVideo": {
+        "date": "2026-12-15",
+        "maxHP": 14268,
+        "maxMP": 7243,
+        "HP": 14268,
+        "MP": 7243,
+        "source": "Horizon in-game stats video",
+        "otherStats": "same displayed stats as afterTalents; visible active buffs, not a naked baseline"
+      }
     }
   },
   "recommendations": {
@@ -611,6 +1184,9 @@
     "Confirm critical rate interpretation and Suppress interaction with 300% cap",
     "Check full certificate tooltips and 4-orange link; no stacking duplicate combos",
     "Test pet/trophy activation in formal duel, immunity and proc mainhand/offhand",
-    "Confirm exact light armor pieces, HP/MP maximum, sockets and fortification"
+    "Confirm exact light armor pieces, HP/MP maximum, sockets and fortification",
+    "Test whether r3c3 accepts seventh certificate and changing colors changes activated links",
+    "Measure Lens II isolated, Endurance II isolated, roll resistance delta and HP/MP under matched buffs",
+    "Confirm second ring's actual roll and capture omitted certificate/talent tooltips as needed"
   ]
 }
