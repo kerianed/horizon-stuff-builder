@@ -12234,6 +12234,15 @@
           "delta": 0
         }
       }
+    },
+    "currentRecommendationConstraints": {
+      "asOf": "2026-12-15",
+      "source": "User confirmation",
+      "horizonAccessoriesAvailable": true,
+      "horizonEquipmentOtherThanAccessoriesAvailable": false,
+      "arenaGear": "deferred_budget",
+      "preserveAllCatalogEntries": true,
+      "notes": "Horizon: uniquement les accessoires sont actuellement disponibles selon le joueur. Ne pas recommander les armes ou armures Horizon pour le build actuel. Équipement arène hors budget, ne pas recommander pour le moment. Conserver toutes les fiches et anciennes options à long terme. Préférer drops, réputation et alternatives classiques abordables; tarifs réels non confirmés."
     }
   },
   "recommendations": {
