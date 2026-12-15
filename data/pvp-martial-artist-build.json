@@ -2,13 +2,14 @@
   "schema": "horizon-verified-gear-v1",
   "date": "2026-12-15",
   "coverage": {
-    "items": 49,
+    "items": 50,
     "observedCertificates": 32,
     "observedLinkTooltips": 4,
     "description": "Anonymized in-game observations; historical references and proposed allocations separated.",
     "observedAvailableCertificates": 26,
     "additionalSets": 19,
-    "newLiveJSONItems": 48
+    "newLiveJSONItems": 48,
+    "comparisonProfiles": 1
   },
   "items": [
     {
@@ -9398,6 +9399,47 @@
           }
         ]
       }
+    },
+    {
+      "id": "26375",
+      "name": "Temple Knights- Star Torch",
+      "nameFr": "Chevaliers du Temple- Torche étoilée",
+      "level": 60,
+      "quality": 5,
+      "type": "Metal Club",
+      "type_id": 26,
+      "slot": "weapon",
+      "source": "Capture Horizon + index",
+      "classes": [],
+      "stats": {
+        "P-ATK": 7525,
+        "M-ATK": 4515,
+        "STR": 31,
+        "WIS": 54,
+        "LCK": 23,
+        "EVA": 28,
+        "CRIT Rate": 21,
+        "CRIT DMG": 9,
+        "Healing Received": 26
+      },
+      "effects": [],
+      "description": "Masse unique à une main. Base à 100 %; STR de base déduite de 62 moins 31 de fortification. Valeurs +8 (P-ATK 10384, M-ATK 6230, STR 62, AGI 31) observées séparément; ne pas inclure les bonus de fortification dans l'objet de base.",
+      "raw": {
+        "id": 26375,
+        "type": 26,
+        "typeName": "Metal Club",
+        "hands": 1,
+        "unique": true,
+        "attackSpeed": 1.9,
+        "level": 60,
+        "qualityPercent": 100,
+        "flags": [
+          "noTrade"
+        ],
+        "sourceURL": "https://eehorizon.com/database/items/26375",
+        "source": "capture Horizon + index local",
+        "partialTranscription": true
+      }
     }
   ],
   "classes": [],
@@ -12391,7 +12433,8 @@
     "Confirm second ring's actual roll and capture omitted certificate/talent tooltips as needed",
     "Resolve blunt vs slash source/category of +5 resistance; player confirms display bug and 5% blunt resistance.",
     "Confirm all link effects; measure Energy of Defense II alone and compare survival against Endurance II under matched conditions",
-    "Arena 194: verify 2-piece and 5-piece HP stacking (possible 30,000 total), activation in formal 1v1 versus ordinary duel, actual socket capacities, and medal currency; compare offhand procs and sword equip."
+    "Arena 194: verify 2-piece and 5-piece HP stacking (possible 30,000 total), activation in formal 1v1 versus ordinary duel, actual socket capacities, and medal currency; compare offhand procs and sword equip.",
+    "Controlled test of fortification curve on Gauntlets; observed +8 Metal Club around +38% base weapon attack and +31 STR AGI, +2 Dagger around +6%; do not generalize until verified."
   ],
   "npcs": [
     {
@@ -13759,6 +13802,318 @@
       ],
       "quests": [],
       "model": "https://eehorizon.com/game-assets/t/vg9oSq6bpxNErXcM3AfW8Q/1797379200/models/n046030.glb?v=mw44k2mh"
+    }
+  ],
+  "comparisonProfiles": [
+    {
+      "id": "thief-l60-video-comparison-2026-12-15",
+      "source": "Player-supplied 24.23 s in-game inspection, 2026-12-15; anonymized",
+      "characterLevel": 60,
+      "classLevel": 60,
+      "className": "Thief / Voleur",
+      "race": null,
+      "heroicTrait": null,
+      "stats": {
+        "STR": 476,
+        "AGI": 589,
+        "INT": 272,
+        "WIS": 332,
+        "LCK": 431,
+        "PATK": 28983,
+        "MATK": 18169,
+        "ACC": 610.5,
+        "attackSpeedScore": 464.75,
+        "physicalCritScore": 489.67,
+        "physicalCritMultiplier": 2.62,
+        "physicalCritDamagePercent": 262,
+        "castSpeedScore": 617,
+        "magicCritScore": 453,
+        "magicCritMultiplier": 2.05,
+        "DEF": 5240,
+        "EVA": 935.25,
+        "parry": 471.2,
+        "block": 476,
+        "moveSpeedDisplayed": 83,
+        "eachElementResistanceDisplayed": 10,
+        "physicalResistanceDisplayed": 0,
+        "unidentifiedCroppedAttribute": 2380
+      },
+      "equipment": {
+        "weapon": {
+          "id": 26375,
+          "fortification": 8,
+          "qualityPercent": 100,
+          "attackSpeedSeconds": 1.9,
+          "basePATK": 7525,
+          "baseMATK": 4515,
+          "observedPATK": 10384,
+          "observedMATK": 6230,
+          "observedSTR": 62,
+          "observedAGI": 31,
+          "WIS": 54,
+          "LCK": 23,
+          "EVA": 28,
+          "physicalCritScore": 21,
+          "physicalCritDamagePoints": 9,
+          "healingReceived": 26,
+          "fortificationDelta": {
+            "PATK": 2859,
+            "MATK": 1715,
+            "STR": 31,
+            "AGI": 31
+          },
+          "timeSec": 8
+        },
+        "offhand": {
+          "id": 26370,
+          "fortification": 2,
+          "qualityPercent": 100,
+          "basePATK": 6131,
+          "baseMATK": 6131,
+          "observedPATK": 6498,
+          "observedMATK": 6498,
+          "fortificationDelta": {
+            "PATK": 367,
+            "MATK": 367
+          },
+          "timeSec": 10
+        },
+        "armorSet": {
+          "id": 290,
+          "name": "Temple Knights - Doomsday",
+          "pieces": 5,
+          "qualityPercentObserved": 100,
+          "observedPieces": [
+            {
+              "slot": "head",
+              "id": 30712,
+              "fortification": 3,
+              "DEF": 688,
+              "baseDEF": 632,
+              "timeSec": 16
+            },
+            {
+              "slot": "belt",
+              "id": 30714,
+              "fortification": 0,
+              "DEF": 506,
+              "baseDEF": 506,
+              "timeSec": 15
+            },
+            {
+              "slot": "legs",
+              "id": 30716,
+              "fortification": 0,
+              "DEF": 759,
+              "baseDEF": 759,
+              "timeSec": 14
+            }
+          ],
+          "unobservedFortificationSlots": [
+            "body",
+            "hands"
+          ],
+          "bonuses": [
+            {
+              "pieces": 2,
+              "physicalCritDamagePercent": 10,
+              "magicCritDamagePercent": 10
+            },
+            {
+              "pieces": 5,
+              "STR": 23,
+              "LCK": 23,
+              "doubleHitChancePercent": 4
+            }
+          ]
+        },
+        "rings": [
+          {
+            "id": 35439,
+            "nameFr": "Sonnerie de l'ouragan",
+            "level": 57,
+            "stats": {
+              "STR": 11,
+              "AGI": 7,
+              "LCK": 4,
+              "HP": 304,
+              "MP": 304,
+              "ACC": 31,
+              "physicalCritScore": 17
+            },
+            "effect": {
+              "chancePercent": 5,
+              "hpPerSecond": 364,
+              "durationSeconds": 10,
+              "trigger": "attacking or casting any skill"
+            },
+            "timeSec": 4
+          },
+          {
+            "id": 65001,
+            "prefix": "Dévoué",
+            "qualityPercent": 147,
+            "base": {
+              "STR": 10,
+              "AGI": 10,
+              "INT": 10,
+              "WIS": 10,
+              "LCK": 8,
+              "HP": 420,
+              "MP": 420,
+              "attackSpeed": 28,
+              "castSpeed": 28,
+              "healingReceived": 24,
+              "eachElementResist": 10
+            },
+            "prism": {
+              "elementalResistancePercent": 2,
+              "hpMpRecoveryPercent": 1.2,
+              "mpCostReductionPercent": 3.9,
+              "maxHPPercent": 1.9,
+              "damageReceivedReductionPercent": 2.3
+            },
+            "effect": "8% double hit chance",
+            "timeSec": 6
+          }
+        ],
+        "necklace": {
+          "id": 65002,
+          "prefix": "Rapide",
+          "qualityPercent": 132,
+          "base": {
+            "STR": 10,
+            "AGI": 10,
+            "INT": 10,
+            "WIS": 10,
+            "LCK": 8,
+            "HP": 450,
+            "MP": 450,
+            "physicalCritDamagePoints": 10,
+            "magicCritDamagePoints": 10,
+            "attackSpeed": 30,
+            "healingDonePercent": 5
+          },
+          "prism": {
+            "maxMPPercent": 1.5,
+            "hpMpRegenPercent": 1.9,
+            "moveSpeedPercent": 1.2,
+            "elementalResistancePercent": 1,
+            "healingDoneAndReceivedPercent": 1.2
+          },
+          "effect": "10% attacks reduce target DEF by 20% for 10s",
+          "timeSec": 12
+        },
+        "cloak": {
+          "id": 65003,
+          "prefix": "Attaquant",
+          "qualityPercent": 118,
+          "base": {
+            "DEF": 247,
+            "STR": 10,
+            "AGI": 10,
+            "INT": 10,
+            "WIS": 10,
+            "LCK": 10,
+            "HP": 430,
+            "MP": 430,
+            "ACC": 38,
+            "physicalCritScore": 40,
+            "magicCritScore": 22
+          },
+          "prism": {
+            "hpMpRegenPercent": 2.1,
+            "moveSpeedPercent": 0.7,
+            "elementalResistancePercent": 1,
+            "hpMpRecoveryPercent": 2.3,
+            "maxHPPercent": 1.2
+          },
+          "effect": "8% triple hit chance",
+          "timeSec": 23.5
+        },
+        "trophies": [
+          {
+            "id": 34163,
+            "level": 59,
+            "AGI": 41,
+            "proc": {
+              "trigger": "attack",
+              "chancePercent": 5,
+              "physicalCritScore": 246,
+              "durationSeconds": 10
+            },
+            "timeSec": 19
+          },
+          {
+            "id": 35517,
+            "level": 60,
+            "LCK": 42,
+            "procs": [
+              {
+                "trigger": "attack",
+                "chancePercent": 5,
+                "ATK": 3054,
+                "durationSeconds": 10
+              },
+              {
+                "trigger": "attack",
+                "chancePercent": 5,
+                "iceDamagePerAttack": 120,
+                "durationSeconds": 10
+              }
+            ],
+            "timeSec": 21
+          }
+        ]
+      },
+      "limitations": [
+        "Different class, buffs, certificates, talent tree, race, costumes and maximum HP not measured; no attribution of total stats gap to gear alone",
+        "Comparison tooltips labelled Matériel actuel belong to user's own build, not inspected target.",
+        "Physical zero resistance may be visual bug; prism elemental resistance effects not isolated.",
+        "No visible socket or enchantment proof on weapons/armor; cannot establish absence.",
+        "Fortification percentages apply to observed weapon base, not whole character; no interpolation or extrapolation to other weapons or levels without testing.",
+        "Do not assume displayed speed values comparable between inspection and self panel. Proc stacking/cooldowns unknown."
+      ]
+    }
+  ],
+  "fortificationObservations": [
+    {
+      "id": 26375,
+      "level": 8,
+      "qualityPercent": 100,
+      "base": {
+        "PATK": 7525,
+        "MATK": 4515
+      },
+      "effective": {
+        "PATK": 10384,
+        "MATK": 6230
+      },
+      "delta": {
+        "PATK": 2859,
+        "MATK": 1715,
+        "STR": 31,
+        "AGI": 31
+      },
+      "source": "thief-l60-video-comparison-2026-12-15"
+    },
+    {
+      "id": 26370,
+      "level": 2,
+      "qualityPercent": 100,
+      "base": {
+        "PATK": 6131,
+        "MATK": 6131
+      },
+      "effective": {
+        "PATK": 6498,
+        "MATK": 6498
+      },
+      "delta": {
+        "PATK": 367,
+        "MATK": 367
+      },
+      "source": "thief-l60-video-comparison-2026-12-15"
     }
   ]
 }
