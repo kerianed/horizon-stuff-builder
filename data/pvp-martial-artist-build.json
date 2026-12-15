@@ -3,10 +3,10 @@
   "date": "2026-12-15",
   "coverage": {
     "items": 1,
-    "observedCertificates": 31,
+    "observedCertificates": 32,
     "observedLinkTooltips": 4,
     "description": "Anonymized in-game observations; historical references and proposed allocations separated.",
-    "observedAvailableCertificates": 25
+    "observedAvailableCertificates": 26
   },
   "items": [
     {
@@ -57,7 +57,7 @@
     "race": "Ursun",
     "classId": 9,
     "characterLevel": 60,
-    "classLevel": 56,
+    "classLevel": 60,
     "heroicTrait": {
       "name": "Commandement",
       "STRPercent": 10,
@@ -392,20 +392,20 @@
       ]
     },
     "talents": {
-      "available": 56,
-      "spent": 56,
+      "available": 60,
+      "spent": 60,
       "remaining": 0,
       "observedRanks": {
         "52605": 10,
         "52607": 10,
         "52608": 5,
-        "52609": 7,
+        "52609": 8,
         "52610": 5,
         "54745": 1,
         "54749": 1,
         "54752": 5
       },
-      "observedRankTotal": 44,
+      "observedRankTotal": 47,
       "costModel": {
         "status": "Historical cost tiers exactly reproduce both previous 55 KP preview and observed 56 KP allocation; ranks 16-20 still not measured. Individual special talent prices are not independently isolated.",
         "tiers": [
@@ -598,12 +598,41 @@
           "prerequisite": "25 KP and Raisiens ajusté rank 5",
           "nextRankCost": 1
         }
-      ]
+      ],
+      "currentObserved60": {
+        "date": "2026-12-15",
+        "spent": 60,
+        "remaining": 0,
+        "allocation": {
+          "52605": 10,
+          "52607": 10,
+          "52608": 5,
+          "52609": 8,
+          "52610": 5,
+          "54745": 1,
+          "54749": 1,
+          "54752": 5
+        },
+        "additionalTalent": {
+          "position": "top row, fourth icon (legs/feet)",
+          "rank": 2,
+          "id": null,
+          "effect": null
+        },
+        "rankTotal": 47,
+        "interpretation": "Mind Game rank 8 plus rank 2 in top-row fourth icon, consistent with 4 additional KP (2+1+1). Exact identity and tooltip of latter not verified. Preserve previous rank-56 observations."
+      },
+      "observedUnidentifiedTalent": {
+        "position": "top row, fourth icon (legs/feet)",
+        "rank": 2,
+        "id": null,
+        "effect": null
+      }
     },
     "certificates": {
       "capacity": 7,
-      "occupied": 6,
-      "empty": "r3c3",
+      "occupied": 7,
+      "empty": null,
       "layout": [
         [
           "r1c1",
@@ -939,9 +968,43 @@
           "effect": "Attacks: 5% chance to recover HP +5%; HP basis unverified",
           "timeSec": 30,
           "source": "Horizon in-game certificate video, 2026-12-15"
+        },
+        {
+          "name": "Énergie de défense",
+          "rank": 2,
+          "color": "orange",
+          "effect": "All DEF +10%",
+          "source": "Horizon screenshot, class level 60, 2026-12-15",
+          "equipped": false
         }
       ],
-      "capacityStatus": "Seven shown, six occupied; video confirms fleur-de-lys in r3c3 differs from padlocked slots. Actual equip acceptance and resulting links not yet tested."
+      "capacityStatus": "Seven slots occupied in level-60 screenshot; r3c3 accepts seventh certificate.",
+      "currentObserved60": {
+        "date": "2026-12-15",
+        "capacity": 7,
+        "occupied": 7,
+        "layout": [
+          [
+            "Recherche de trésor I",
+            "Dynamique des turbines II",
+            "locked",
+            "locked"
+          ],
+          [
+            "Prise de vue II",
+            "Intelligence I",
+            "Réflexion sur le tonnerre I",
+            "locked"
+          ],
+          [
+            "locked",
+            "Endurance II",
+            "Lentille optique II",
+            "locked"
+          ]
+        ],
+        "status": "Seven icons visible and match previous proposed positions. Exact new activated link effects not displayed."
+      }
     },
     "goals": "Full PvP 1v1; player accepts leveling other classes and Trials without restriction.",
     "statSnapshots": {
@@ -1099,6 +1162,96 @@
         "slashResistancePercent": null,
         "pierceResistancePercent": null,
         "notes": "User said '5% de résistance aux contendants', interpreted as contondants (blunt). Previous necklace tooltip transcribed as slash +5; exact contribution remains to verify."
+      },
+      "class60": {
+        "date": "2026-12-15",
+        "source": "Anonymized in-game screenshot (Manor solo, active effects)",
+        "classLevel": 60,
+        "HP": 12457,
+        "maxHP": 15647,
+        "MP": 6349,
+        "maxMP": 7243,
+        "STR": 533,
+        "AGI": 572,
+        "INT": 303,
+        "WIS": 294,
+        "LCK": 323,
+        "ACC": 663.51,
+        "ACCPercent": 27.54,
+        "moveSpeedPercent": 29.7,
+        "PATK": 19008,
+        "ATKSPD": 412,
+        "ATKSPDPercent": 31.48,
+        "physicalCrit": 406.22,
+        "physicalCritPercent": 19.25,
+        "physicalCritDamagePercent": 195,
+        "MATK": 11171,
+        "castSpeed": 628,
+        "castSpeedPercent": 35.12,
+        "magicCrit": 351.9,
+        "magicCritPercent": 17.08,
+        "magicCritDamagePercent": 195,
+        "healingPercentDisplayed": [
+          24.11,
+          11.76
+        ],
+        "DEF": 6010,
+        "EVA": 635.99,
+        "EVAPercent": 30.44,
+        "parry": 457.6,
+        "parryPercent": 18.3,
+        "block": 595,
+        "blockPercent": 23.8,
+        "displayedPhysicalResists": [
+          0,
+          0,
+          0
+        ],
+        "playerReportedBluntResistPercent": 5,
+        "displayedElementalResists": [
+          20,
+          20,
+          20,
+          20,
+          20,
+          20
+        ],
+        "limitations": "Level and talent allocation changed concurrently with certificates; movement and temporary buff state differ, no isolated stat effect inferred. Link tooltips not shown."
+      },
+      "class60Comparison": {
+        "maxHP": {
+          "from": 14268,
+          "to": 15647,
+          "delta": 1379,
+          "relativePercent": 9.66
+        },
+        "ACC": {
+          "from": 577.4,
+          "to": 663.51,
+          "delta": 86.11,
+          "relativePercent": 14.91,
+          "displayedChancePointDelta": 3.44
+        },
+        "PATK": {
+          "from": 18236,
+          "to": 19008,
+          "delta": 772
+        },
+        "MATK": {
+          "from": 10745,
+          "to": 11171,
+          "delta": 426
+        },
+        "EVA": {
+          "from": 624,
+          "to": 635.99,
+          "delta": 11.99
+        },
+        "DEF": {
+          "from": 6010,
+          "to": 6010,
+          "delta": 0
+        }
       }
     }
   },
@@ -1197,6 +1350,7 @@
     "Test whether r3c3 accepts seventh certificate and changing colors changes activated links",
     "Measure Lens II isolated, Endurance II isolated, roll resistance delta and HP/MP under matched buffs",
     "Confirm second ring's actual roll and capture omitted certificate/talent tooltips as needed",
-    "Resolve blunt vs slash source/category of +5 resistance; player confirms display bug and 5% blunt resistance."
+    "Resolve blunt vs slash source/category of +5 resistance; player confirms display bug and 5% blunt resistance.",
+    "Confirm top-row fourth talent rank 2 tooltip and all link effects; measure Energy of Defense II alone and compare survival against Endurance II under matched conditions"
   ]
 }
