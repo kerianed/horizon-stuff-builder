@@ -87,29 +87,101 @@
     },
     "talents": {
       "available": 56,
-      "spent": 0,
+      "spent": 55,
+      "remaining": 1,
+      "observedRanks": {
+        "52605": 15,
+        "52607": 5,
+        "52608": 10,
+        "52610": 4,
+        "54749": 1,
+        "54752": 5
+      },
+      "observedRankTotal": 40,
+      "costModel": {
+        "status": "Historical tier model exactly reproduces observed 55 KP; individual rank 16-20 costs and special talent variations not independently measured on Horizon.",
+        "tiers": [
+          {
+            "from": 1,
+            "to": 5,
+            "costPerRank": 1
+          },
+          {
+            "from": 6,
+            "to": 15,
+            "costPerRank": 2
+          },
+          {
+            "from": 16,
+            "to": 20,
+            "costPerRank": 3
+          }
+        ],
+        "historicalSource": "https://edeneternal-world.blogspot.com/2011/"
+      },
       "allocationDraft56": {
         "52605": 15,
-        "52607": 10,
+        "52607": 5,
         "52608": 10,
-        "52609": 10,
+        "52609": 1,
         "52610": 4,
-        "54745": 1,
         "54749": 1,
         "54752": 5
       },
       "allocationDraft60": {
         "52605": 15,
-        "52607": 10,
+        "52607": 5,
         "52608": 10,
-        "52609": 10,
-        "52610": 8,
+        "52609": 5,
+        "52610": 4,
+        "54749": 1,
+        "54752": 5
+      },
+      "proposedReset60": {
+        "52605": 10,
+        "52607": 10,
+        "52608": 5,
+        "52609": 9,
+        "52610": 5,
         "54745": 1,
         "54749": 1,
         "54752": 5
       },
-      "source": "Horizon class guide; proposal, not measured optimum",
-      "notes": "Prerequisite thresholds and rank caps validated; spend basic ranks first then Strength Technique then Aikido/One Mind. CRIT/ACC multipliers may scale score, not percentage points. Swap some Art of Boxing toward accuracy or crit based on measured results."
+      "budgets": {
+        "observed": 55,
+        "allocationDraft56": 56,
+        "allocationDraft60": 60,
+        "proposedReset60": 60
+      },
+      "supersededDraft": {
+        "allocationDraft56": {
+          "52605": 15,
+          "52607": 10,
+          "52608": 10,
+          "52609": 10,
+          "52610": 4,
+          "54745": 1,
+          "54749": 1,
+          "54752": 5
+        },
+        "allocationDraft60": {
+          "52605": 15,
+          "52607": 10,
+          "52608": 10,
+          "52609": 10,
+          "52610": 8,
+          "54745": 1,
+          "54749": 1,
+          "54752": 5
+        },
+        "estimatedCosts": [
+          81,
+          88
+        ],
+        "reason": "Earlier 1 rank = 1 KP assumption invalid; excluded from current recommendations."
+      },
+      "source": "Horizon class guide + anonymized in-game capture; allocation is a proposal, not measured optimum",
+      "notes": "No-reset path: one rank Mind Game now, four additional ranks to class 60 (+10% ACC tooltip modifier, not +10 percentage points). Optional reset prioritizes Strength Technique, accuracy and PvP defense. Allocate basic ranks first to satisfy cumulative KP thresholds; may require checking exact talent costs and availability in-game before confirming."
     },
     "certificates": {
       "capacity": 7,
