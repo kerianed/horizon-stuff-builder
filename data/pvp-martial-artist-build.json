@@ -87,17 +87,10 @@
     },
     "talents": {
       "available": 56,
-      "spent": 55,
-      "remaining": 1,
-      "observedRanks": {
-        "52605": 15,
-        "52607": 5,
-        "52608": 10,
-        "52610": 4,
-        "54749": 1,
-        "54752": 5
-      },
-      "observedRankTotal": 40,
+      "spent": 0,
+      "remaining": 56,
+      "observedRanks": {},
+      "observedRankTotal": 0,
       "costModel": {
         "status": "Historical tier model exactly reproduces observed 55 KP; individual rank 16-20 costs and special talent variations not independently measured on Horizon.",
         "tiers": [
@@ -120,20 +113,22 @@
         "historicalSource": "https://edeneternal-world.blogspot.com/2011/"
       },
       "allocationDraft56": {
-        "52605": 15,
-        "52607": 5,
-        "52608": 10,
-        "52609": 1,
-        "52610": 4,
+        "52605": 10,
+        "52607": 10,
+        "52608": 5,
+        "52609": 7,
+        "52610": 5,
+        "54745": 1,
         "54749": 1,
         "54752": 5
       },
       "allocationDraft60": {
-        "52605": 15,
-        "52607": 5,
-        "52608": 10,
-        "52609": 5,
-        "52610": 4,
+        "52605": 10,
+        "52607": 10,
+        "52608": 5,
+        "52609": 9,
+        "52610": 5,
+        "54745": 1,
         "54749": 1,
         "54752": 5
       },
@@ -148,7 +143,7 @@
         "54752": 5
       },
       "budgets": {
-        "observed": 55,
+        "preview": 55,
         "allocationDraft56": 56,
         "allocationDraft60": 60,
         "proposedReset60": 60
@@ -181,7 +176,42 @@
         "reason": "Earlier 1 rank = 1 KP assumption invalid; excluded from current recommendations."
       },
       "source": "Horizon class guide + anonymized in-game capture; allocation is a proposal, not measured optimum",
-      "notes": "No-reset path: one rank Mind Game now, four additional ranks to class 60 (+10% ACC tooltip modifier, not +10 percentage points). Optional reset prioritizes Strength Technique, accuracy and PvP defense. Allocate basic ranks first to satisfy cumulative KP thresholds; may require checking exact talent costs and availability in-game before confirming."
+      "notes": "Unconfirmed preview: all 56 KP can be reallocated before confirmation. PvP balanced draft 56: prioritize Strength Technique, Aikido/One Mind, ACC rank 7. Level 60: Mind Game ranks 8 and 9 costing 2 KP each. Validate all actual costs and thresholds in game before clicking Confirm. One Mind only helps once Persistent Intent unlocked at 60. Do not equate score-percent modifiers with final chance percentage points.",
+      "observedPreview": {
+        "allocation": {
+          "52605": 15,
+          "52607": 5,
+          "52608": 10,
+          "52610": 4,
+          "54749": 1,
+          "54752": 5
+        },
+        "rankTotal": 40,
+        "spent": 55,
+        "remaining": 1,
+        "confirmed": false
+      },
+      "supersededNoResetPath": {
+        "allocationDraft56": {
+          "52605": 15,
+          "52607": 5,
+          "52608": 10,
+          "52609": 1,
+          "52610": 4,
+          "54749": 1,
+          "54752": 5
+        },
+        "allocationDraft60": {
+          "52605": 15,
+          "52607": 5,
+          "52608": 10,
+          "52609": 5,
+          "52610": 4,
+          "54749": 1,
+          "54752": 5
+        },
+        "reason": "User clarified 55 KP were only a preview, not validated; free reallocation possible."
+      }
     },
     "certificates": {
       "capacity": 7,
