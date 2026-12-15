@@ -2,7 +2,7 @@
   "schema": "horizon-verified-gear-v1",
   "date": "2026-12-15",
   "coverage": {
-    "items": 60,
+    "items": 63,
     "observedCertificates": 32,
     "observedLinkTooltips": 4,
     "description": "Anonymized in-game observations; historical references and proposed allocations separated.",
@@ -11276,6 +11276,89 @@
         ],
         "sourceURL": "https://eehorizon.com/database/items/23149"
       }
+    },
+    {
+      "id": "9441",
+      "name": "Sanctuary: Cinder Fang Demon Dart",
+      "nameFr": "Sanctuaire: Cinder Fang Démon Dart",
+      "level": 60,
+      "type": "Shuriken",
+      "slot": "weapon",
+      "source": "Horizon in-game tooltip in build video 2026-12-15 + exact name match in integrated catalogue index",
+      "stats": {
+        "P-ATK": 13378,
+        "M-ATK": 12040,
+        "STR": 47,
+        "AGI": 62,
+        "LCK": 109,
+        "ACC": 70,
+        "EVA": 56,
+        "CRIT Rate": 42,
+        "ATK SPD": 70
+      },
+      "classes": [],
+      "description": "Shuriken à deux mains, vitesse 2,4 s, valeurs de base 100 %. +2 observé : P-ATK 14180, M-ATK 12762. Ne pas ajouter le bonus +2 au catalogue de base.",
+      "effects": [],
+      "raw": {
+        "id": 9441,
+        "hands": 2,
+        "attackSpeed": 2.4,
+        "basePercent": 100,
+        "partialTranscription": true,
+        "sourceURL": "https://eehorizon.com/database/items/9441"
+      }
+    },
+    {
+      "id": "34163",
+      "name": "Bob Johnson's Heavy Iron Footcuff",
+      "level": 59,
+      "type": "Loot",
+      "slot": "trophy",
+      "source": "Horizon in-game tooltip in build video 2026-12-15 + exact name match in integrated catalogue index",
+      "stats": {
+        "AGI": 41
+      },
+      "classes": [],
+      "description": "Trophée observé équipé sur le Ninja.",
+      "effects": [
+        {
+          "name": "Proc Bob",
+          "text": "5% chance when attacking: physical critical rating +246 for 10s"
+        }
+      ],
+      "raw": {
+        "id": 34163,
+        "partialTranscription": true,
+        "sourceURL": "https://eehorizon.com/database/items/34163"
+      }
+    },
+    {
+      "id": "35517",
+      "name": "Guillaume's Soul Essence",
+      "level": 60,
+      "type": "Loot",
+      "slot": "trophy",
+      "source": "Horizon in-game tooltip in build video 2026-12-15 + exact name match in integrated catalogue index",
+      "stats": {
+        "LCK": 42
+      },
+      "classes": [],
+      "description": "Trophée observé équipé sur le Ninja.",
+      "effects": [
+        {
+          "name": "Proc Guillaume",
+          "text": "5% chance when attacking: ATK +3054 for 10s"
+        },
+        {
+          "name": "Proc glace",
+          "text": "5% chance when attacking: ice damage +120 for 10s"
+        }
+      ],
+      "raw": {
+        "id": 35517,
+        "partialTranscription": true,
+        "sourceURL": "https://eehorizon.com/database/items/35517"
+      }
     }
   ],
   "classes": [],
@@ -14662,6 +14745,223 @@
       "name": "Lutte contre le dragon II",
       "effect": "Final damage vs players +16%",
       "priority": "High-priority duel candidate; test active link losses and final damage formula before final layout."
+    },
+    "ninjaSoloTrialV1": {
+      "date": "2026-12-15",
+      "profileId": "ursun-ninja-pve-2026-12-15",
+      "objective": "Minimize solo trial clear time with reliable survival and low downtime. No Arena gear, no unavailable Horizon armor or weapons/crafts assumed. User willing to reset talents and certificates.",
+      "status": "Provisional optimized configuration, not mathematically proven BiS; dependent on matching measured links and skill proc behavior.",
+      "priorityStats": [
+        "P-ATK and physical damage multipliers",
+        "Physical critical chance 40–50% practical initial target (not verified cap)",
+        "Physical critical damage 250–270% at rest if room for temporary skill buffs; player reports 300% cap",
+        "Enough effective accuracy for trial mobs; check misses rather than chase displayed ACC",
+        "Parry/survival if dying; movement speed for travel; attack speed only if measurably helpful"
+      ],
+      "talents": {
+        "rankGrid": [
+          [
+            10,
+            5,
+            5,
+            5,
+            5,
+            5
+          ],
+          [
+            10,
+            5,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        ],
+        "estimatedKP": 60,
+        "notes": "Keep 55 verified KP allocation; spend remaining 5 on Amélioration de l'ombre fantôme (first rank cost 1 verified; rest extrapolated). Test solo survival alternative swap Fire Rate Boost 5 for Thunderclap Blade 5 only if '+' costs and actual parry bonus match."
+      },
+      "certificates": {
+        "layout": [
+          {
+            "slot": "r1c1",
+            "name": "Trouver la faiblesse II",
+            "color": "green"
+          },
+          {
+            "slot": "r1c2",
+            "name": "Assauts mortels II",
+            "color": "green",
+            "replaces": "Objectif rapide I"
+          },
+          {
+            "slot": "r2c1",
+            "name": "Dynamique des turbines II",
+            "color": "green"
+          },
+          {
+            "slot": "r2c2",
+            "name": "Recherche de trésor I",
+            "color": "green"
+          },
+          {
+            "slot": "r2c3",
+            "name": "Prise de vue II",
+            "color": "orange"
+          },
+          {
+            "slot": "r3c2",
+            "name": "Terminateur II",
+            "color": "orange"
+          },
+          {
+            "slot": "r3c3",
+            "name": "Muscle puissant II",
+            "color": "orange"
+          }
+        ],
+        "requiredLinkChecks": [
+          "2H Maître d'arme +20% weapon ATK/MATK",
+          "Nanotechnologie DMG +8%",
+          "LCK +20%",
+          "AGI +20%"
+        ],
+        "alternatives": [
+          {
+            "condition": "Confirmed Elite targets",
+            "swap": "Muscle puissant II → Poing de la fureur II; same color, verify links"
+          },
+          {
+            "condition": "Confirmed King targets",
+            "swap": "Muscle puissant II → Dragon de la rivière II; possible lost AGI/link effects; benchmark before confirming"
+          },
+          {
+            "condition": "Solo survival limited",
+            "swap": "Muscle puissant II → Loyauté et foi II (+7% 2H parry chance) or Endurance II (+10% HP); compare"
+          }
+        ]
+      },
+      "equipment": {
+        "currentRecommended": {
+          "weapon": "9441",
+          "armorSet": "290",
+          "rings": [
+            "65001",
+            "65001"
+          ],
+          "necklace": "65002",
+          "cape": "65003",
+          "trophies": [
+            "34163",
+            "35517"
+          ]
+        },
+        "comparisonCandidates": [
+          {
+            "id": "9443",
+            "name": "Blade Dawn Shadow Fang",
+            "status": "Index only, stats unavailable"
+          },
+          {
+            "id": "9445",
+            "name": "Koga Style Demon Flame",
+            "status": "Index only, stats unavailable"
+          },
+          {
+            "id": "65033",
+            "name": "Phantom Star Horizon",
+            "status": "Not recommended at current server release; catalogue base P-ATK 15385"
+          }
+        ],
+        "armorCandidate": {
+          "setId": "24",
+          "name": "Doomsday",
+          "statsSum": {
+            "DEF": 4215,
+            "STR": 204,
+            "AGI": 117,
+            "LCK": 87,
+            "ACC": 135,
+            "CRIT DMG": 35
+          },
+          "bonuses": "2p +10% CRIT DMG; 5p STR +23 LCK +23",
+          "dropReference": "Volcano Armor Chest Guard 59083; availability not confirmed",
+          "note": "Keep Temple 5/5 until full comparison including unique 4% double strike and actual refinement."
+        },
+        "prismsPriority": [
+          "Physical final damage if offered and verified",
+          "Physical critical chance",
+          "Physical critical damage below cap",
+          "P-ATK",
+          "Double strike/damage chance only after determining actual category and skill eligibility",
+          "Movement speed",
+          "HP% if necessary"
+        ],
+        "gemOptions": [
+          {
+            "id": "23158",
+            "name": "Fortune Gem Lv3",
+            "stats": {
+              "AGI": 5,
+              "LCK": 9
+            },
+            "use": "Initial default to improve LCK/critical rating; compare with STR option"
+          },
+          {
+            "id": "23146",
+            "name": "Immense Force Gem Lv3",
+            "reportedStats": {
+              "STR": 9,
+              "LCK": 5
+            },
+            "use": "P-ATK candidate; index reported stats not directly validated"
+          },
+          {
+            "id": "23149",
+            "name": "Acceleration Gem Lv3",
+            "stats": {
+              "AGI": 9,
+              "LCK": 5
+            },
+            "use": "Survival/AGI option only if combat indicates need"
+          }
+        ],
+        "gemNotes": "Multiple identical gems allowed by user; actual socket count and conversion formulas unknown. Do not prescribe costly temporary sockets. No unsupported named glyph or enchant recommendations."
+      },
+      "pets": {
+        "immediate": {
+          "prayer": "63021",
+          "battle": "63062"
+        },
+        "target": {
+          "battle": "63078",
+          "prayer": "63109"
+        },
+        "rationale": "Riven combat offers permanent ATK +4%, temporary ATK +4% and received damage -8%, physical AoE 12m and DEF -12% for 8s. Yone prayer ATK +8%, CRIT DMG +12%, STR/AGI +7%. Conditional alternative: Katarina prayer mobility +7%; Vi prayer physical damage received -9%; Aatrox +8% HP. Zed combat alternative for damage vulnerability +5%, crit damage +7%, crit/movement buff. Actual pet DPS/uptime and DEF-debuff stacking unknown."
+      },
+      "rotation": [
+        "Maintain Encourager (+15% double strike chance and STR +14 at rank1, 30s)",
+        "Maintain Démon de l'érable marks; use as ready, note mark duration and refresh behavior",
+        "Pluie d'épée with three marks, position >10m if safe",
+        "Cœur Remnant to replenish energy, heal, gain parry",
+        "Tornado at three marks when needed for sustain",
+        "Use Assaut de fantôme at 5 energy for 12s buff; reserve energy accordingly",
+        "Use Echo du tonnerre at >=4 energy when not reserving 5 for Assaut; resets Flash Sky",
+        "Flash Sky to hit packs / remove buffs and move safely; return as appropriate"
+      ],
+      "test": {
+        "baselineCritFactor": 1.373625,
+        "targetExampleCritFactor": 1.675,
+        "assumptions": "All hits crit eligible, same noncritical damage/hit rate, independent crit, ignores defense/procs/uptime. Illustrative only.",
+        "protocol": "Same solo Trial, same buffs/pets, 3 runs per configuration, record total clear time, boss time, deaths, potion use, hits/misses, damage."
+      }
     }
   },
   "historicalSources": [
@@ -14690,7 +14990,8 @@
     "Controlled test of fortification curve on Gauntlets; observed +8 Metal Club around +38% base weapon attack and +31 STR AGI, +2 Dagger around +6%; do not generalize until verified.",
     "Controlled duel: confirm both distinct cestus can be equipped and offhand proc triggers; confirm direct drops and sockets/prism pool; test Jala cleanse, Valmar mitigation, Kenny buff strip, Axe Moss disarm and immunity.",
     "Ninja: verify new class talent named effects and KP higher ranks; measure King vs non-King certificate, compare proc uptime and links, clarify shuriken ID and accessory double/triple stacking.",
-    "Latest Ninja skill video: confirm exact common skill max-rank effects, full flat skill damage coefficients, mark refresh/consumption, boss debuff applicability, skill energy cap and actual inter-skill lockouts. Match pet items IDs and exact physical vs magical pet attack damage."
+    "Latest Ninja skill video: confirm exact common skill max-rank effects, full flat skill damage coefficients, mark refresh/consumption, boss debuff applicability, skill energy cap and actual inter-skill lockouts. Match pet items IDs and exact physical vs magical pet attack damage.",
+    "Weapon 9441 matched by index; 9443 and 9445 web lookup unavailable. Do not infer their stats. New solo-trial recommendation is experimental; compare complete actual sets and measured clear times."
   ],
   "npcs": [
     {
@@ -16939,7 +17240,7 @@
       },
       "equipment": {
         "weapon": {
-          "id": null,
+          "id": "9441",
           "name": "Sanctuaire: Cinder Fang Démon Dart",
           "type": "Shuriken",
           "hands": 2,
@@ -16962,7 +17263,8 @@
             "PCRIT": 42,
             "ATKSPD": 70
           },
-          "timeSec": 49.5
+          "timeSec": 49.5,
+          "idEvidence": "Matching English item name and level in public builder index."
         },
         "trophies": [
           {
@@ -17605,7 +17907,8 @@
       "glyphs": {
         "equipped": [],
         "source": "player confirmation"
-      }
+      },
+      "classId": "68"
     }
   }
 }
